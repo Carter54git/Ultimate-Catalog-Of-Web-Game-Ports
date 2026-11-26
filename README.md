@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1074-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-605-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-740-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-278-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--24-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1077-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-606-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-743-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-279-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--26-555?style=for-the-badge)
 
 </div>
 
@@ -164,7 +164,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 83</sub>
+## C <sub>· 84</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -241,6 +241,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Cross Hermit: Welcome to the Farthest (OpenCrossHermit) |  | [📦 freeze-man-1/OpenCrossHermit](https://github.com/freeze-man-1/OpenCrossHermit) |
 | ⭐ Cruelty Squad | [▶ gn-math.dev](https://gn-math.dev/?id=825) | [📦 imt00dizzy/cruelty-squad](https://github.com/imt00dizzy/cruelty-squad) |
 | Cruelty Squad (2) |  | [📦 web-ports/cruelty-squad](https://github.com/web-ports/cruelty-squad) |
+| ⭐ Cry of Fear (Web alpha) | [▶ putrefacto669.github.io](https://putrefacto669.github.io/Cry-Of-Fear-PortWeb/) | [📦 Putrefacto669/Cry-Of-Fear-PortWeb](https://github.com/Putrefacto669/Cry-Of-Fear-PortWeb) |
 | ⭐ Cube 2: Sauerbraten (BananaBread demo) | [▶ kripken.github.io](https://kripken.github.io/BananaBread/cube2/bb.html) | [📦 kripken/BananaBread](https://github.com/kripken/BananaBread) |
 | Cultures: 8th Wonder of the World / Northland (cultures-saga-wasm) |  | [📦 cyberneticangel/cultures-saga-wasm](https://github.com/cyberneticangel/cultures-saga-wasm) |
 | ⭐ Cuphead | [▶ gn-math.github.io](https://gn-math.github.io/web-port/cuphead/) | [📦 genizy/web-port/tree/main/cuphead](https://github.com/genizy/web-port/tree/main/cuphead) |
@@ -256,7 +257,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 85</sub>
+## D <sub>· 86</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -297,6 +298,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Don't Bite Me Bro |  | [📦 usheje883-maker/Dont-Bite-Me-Bro-Web](https://github.com/usheje883-maker/Dont-Bite-Me-Bro-Web) |
 | Don't Sleep With The Fishes |  | [📦 AlexBoops/DSWTF-Port](https://github.com/AlexBoops/DSWTF-Port) |
 | Donald Duck: Goin' Quackers (n64hub recomp) |  | [📦 n64hub/donald-duck-goin-quackers-recomp](https://github.com/n64hub/donald-duck-goin-quackers-recomp) |
+| Donkey Kong Country (DKC1R Web) |  | [📦 pipebrain/DKC1RecompWeb](https://github.com/pipebrain/DKC1RecompWeb) |
 | ⭐ Doom | [▶ raz0red.github.io](https://raz0red.github.io/webprboom/) | [📦 midzer/chocolate-doom](https://github.com/midzer/chocolate-doom) |
 | Doom (cssDOOM) |  | [📦 NielsLeenheer/cssDOOM](https://github.com/NielsLeenheer/cssDOOM) |
 | Doom (doom-wasm) |  | [📦 cloudflare/doom-wasm](https://github.com/cloudflare/doom-wasm) |
@@ -510,7 +512,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 48</sub>
+## H <sub>· 49</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -558,6 +560,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | The House of the Dead (PC 1998, recomp web) |  | [📦 un4ckn0wl3z/house-of-the-dead-recomp-web](https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web) |
 | Hover! (Hover-web-port; in development) |  | [📦 oakridge-rgb/Hover-web-port](https://github.com/oakridge-rgb/Hover-web-port) |
 | ⭐ How to Fish | [▶ wasm.rip](https://wasm.rip/files/HowToFish/HowToFish.html) | [📦 NotRexed/HowToFishPort](https://github.com/NotRexed/HowToFishPort) |
+| Hoyle Casino (1999, Moreno.Hoyle4) |  | [📦 MorenoLand/Moreno.Hoyle4](https://github.com/MorenoLand/Moreno.Hoyle4) |
 | Hugo (hugo_js) |  | [📦 cyxx/hugo_js](https://github.com/cyxx/hugo_js) |
 | ⭐ Human Expenditure Program | [▶ gn-math.github.io](https://gn-math.github.io/web-port/human-expenditure-program/) | [📦 genizy/web-port/tree/main/human-expenditure-program](https://github.com/genizy/web-port/tree/main/human-expenditure-program) |
 | Hurrican |  | [📦 midzer/hurrican](https://github.com/midzer/hurrican) |
