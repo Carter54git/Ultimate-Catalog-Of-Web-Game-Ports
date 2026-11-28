@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1077-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-606-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-743-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-279-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--26-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1079-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-606-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-745-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-279-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--28-555?style=for-the-badge)
 
 </div>
 
@@ -370,7 +370,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 67</sub>
+## F <sub>· 68</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -407,6 +407,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Five Nights at Candy's 2 | [▶ gn-math.dev](https://gn-math.dev/?id=504) | [📦 web-ports/fnac/tree/main/2](https://github.com/web-ports/fnac/tree/main/2) |
 | ⭐ Five Nights at Epstein's | [▶ gn-math.dev](https://gn-math.dev/?id=710) | [📦 web-ports/fnae](https://github.com/web-ports/fnae) |
 | Five Nights at Freddy's | [▶ gn-math.dev](https://gn-math.dev/?id=38) |  |
+| Five Nights at Freddy's (SkyExploreWasTaken) |  | [📦 SkyExploreWasTaken/fnaf1-browser](https://github.com/SkyExploreWasTaken/fnaf1-browser) |
 | Five Nights at Freddy's 1 |  | [📦 irv77/hd_fnaf/tree/main/1](https://github.com/irv77/hd_fnaf/tree/main/1) |
 | ⭐ Five Nights at Freddy's 2 | [▶ gn-math.dev](https://gn-math.dev/?id=39) | [📦 irv77/hd_fnaf/tree/main/2](https://github.com/irv77/hd_fnaf/tree/main/2) |
 | ⭐ Five Nights at Freddy's 3 | [▶ gn-math.dev](https://gn-math.dev/?id=40) | [📦 irv77/hd_fnaf/tree/main/3](https://github.com/irv77/hd_fnaf/tree/main/3) |
@@ -446,7 +447,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 57</sub>
+## G <sub>· 58</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -495,6 +496,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Granny 3 |  | [📦 mynamescrax/gamesforaetheris/tree/main/granny3](https://github.com/mynamescrax/gamesforaetheris/tree/main/granny3) |
 | Gravity Circuit |  | [📦 TheChillVideoGameNerd/Gravity-Circuit-Web-Port](https://github.com/TheChillVideoGameNerd/Gravity-Circuit-Web-Port) |
 | ⭐ Gravity Defied (gravity-defied-web) | [▶ litomore.github.io](https://litomore.github.io/gravity-defied-web/) | [📦 LitoMore/gravity-defied-web](https://github.com/LitoMore/gravity-defied-web) |
+| Gravity Defied (VladislavEkimtcov fork) |  | [📦 VladislavEkimtcov/gravity-defied-web](https://github.com/VladislavEkimtcov/gravity-defied-web) |
 | GTA 3 |  | [📦 larpinguser/HelloWorldScriptBasicFunctionCSharpIsCool](https://github.com/larpinguser/HelloWorldScriptBasicFunctionCSharpIsCool/) |
 | GTA 3 (2) |  | [📦 woahhcrackers/GTA3Web](https://github.com/woahhcrackers/GTA3Web) |
 | GTA 3 (3) | [▶ wasmarcade.com](https://wasmarcade.com/gta3) |  |
