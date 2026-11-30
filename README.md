@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1079-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-606-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-745-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-279-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--28-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1095-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-612-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-761-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-285-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--30-555?style=for-the-badge)
 
 </div>
 
@@ -28,7 +28,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="num"></a>
 
-## # <sub>· 8</sub>
+## # <sub>· 9</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -40,15 +40,17 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ 20 Minutes Till Dawn | [▶ gn-math.dev](https://gn-math.dev/?id=819) | [📦 web-ports/20-minutes](https://github.com/web-ports/20-minutes) |
 | ⭐ 3D Pinball for Windows - Space Cadet | [▶ ksylvestre.itch.io](https://ksylvestre.itch.io/space-cadet-pinball) | [📦 k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball) |
 | 60 Seconds! |  | [📦 usheje883-maker/60-Seconds-Webport](https://github.com/usheje883-maker/60-Seconds-Webport) |
+| ⭐ Я — Це Ти (Web port) | [▶ santoni-star.github.io](https://santoni-star.github.io/ya-eto-ty-web/) | [📦 santoni-star/ya-eto-ty-web](https://github.com/santoni-star/ya-eto-ty-web) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
 <a id="a"></a>
 
-## A <sub>· 36</sub>
+## A <sub>· 37</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
+| A2 Racer II |  | [📦 berobloom/a2racer2-re](https://github.com/berobloom/a2racer2-re) |
 | A2 Racer IV: De Politie slaat terug |  | [📦 NostalgiaRealm/A2-Racer-4](https://github.com/NostalgiaRealm/A2-Racer-4) |
 | Abuse |  | [📦 midzer/abuse](https://github.com/midzer/abuse) |
 | Ages of Conflict | [▶ wasm.rip](https://wasm.rip/files/aoc/index.html) |  |
@@ -90,7 +92,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 65</sub>
+## B <sub>· 66</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -105,6 +107,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Baldi's Basics: Minus 3 |  | [📦 aukak/-3](https://github.com/aukak/-3) |
 | Ballerburg SDL | [▶ baller.tuxfamily.org](https://baller.tuxfamily.org/) |  |
 | Banished (unbanished) |  | [📦 tanepiper/unbanished](https://github.com/tanepiper/unbanished) |
+| Barnyard (BarnyardWeb) |  | [📦 TaronJar/BarnyardWeb](https://github.com/TaronJar/BarnyardWeb) |
 | Bat to Bed Demo |  | [📦 gays-studio/BatToBed-DEMO-webport](https://github.com/gays-studio/BatToBed-DEMO-webport) |
 | Bat to the Heavens |  | [📦 gays-studio/bat-to-the-heavens](https://github.com/gays-studio/bat-to-the-heavens) |
 | ⭐ Battle City | [▶ battle-city.berrry.app](https://battle-city.berrry.app) | [📦 vgrichina/battlecity](https://github.com/vgrichina/battlecity) |
@@ -164,7 +167,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 84</sub>
+## C <sub>· 86</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -199,6 +202,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Cheese Rolling | [▶ gn-math.dev](https://gn-math.dev/?id=762) |  |
 | Cheese Rolling | [▶ wasm.rip](https://wasm.rip/files/cheese-rolling/index.html) |  |
 | Cheesed Up 1.3.1 |  | [📦 burnedpopcorn/Cheesed-Up-1.3.1-Web-Port](https://github.com/burnedpopcorn/Cheesed-Up-1.3.1-Web-Port) |
+| Chicken Run (PC and WebAssembly port) |  | [📦 the-dharex/Chicken_Run](https://github.com/the-dharex/Chicken_Run) |
 | Chip's Challenge (chipdx) |  | [📦 CasualX/chipdx](https://github.com/CasualX/chipdx) |
 | ⭐ Christmas Massacre | [▶ gn-math.dev](https://gn-math.dev/?id=734) | [📦 web-ports/christmas-massacre](https://github.com/web-ports/christmas-massacre) |
 | ⭐ Chromium B.S.U. | [▶ midzer.de](https://midzer.de/wasm/chromium-bsu/) | [📦 midzer/chromium-bsu](https://github.com/midzer/chromium-bsu) |
@@ -236,6 +240,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Crashout Crew | [▶ wasm.rip](https://wasm.rip/files/cc/index.html) |  |
 | Crazy Cattle 3D | [▶ gn-math.dev](https://gn-math.dev/?id=164) |  |
 | Createrria | [▶ nomadic-ua.itch.io](https://nomadic-ua.itch.io/createrria) |  |
+| ⭐ Cripple Smash | [▶ atkins.github.io](https://atkins.github.io/cripple-smash/) | [📦 atkins/cripple-smash](https://github.com/atkins/cripple-smash) |
 | Crisis Core: Final Fantasy VII | [▶ crisiscorefinalfantasy7.online](https://crisiscorefinalfantasy7.online/) |  |
 | ⭐ Cro-Mag Rally | [▶ midzer.de](https://midzer.de/wasm/cromagrally/) | [📦 midzer/CroMagRally](https://github.com/midzer/CroMagRally) |
 | Cross Hermit: Welcome to the Farthest (OpenCrossHermit) |  | [📦 freeze-man-1/OpenCrossHermit](https://github.com/freeze-man-1/OpenCrossHermit) |
@@ -352,7 +357,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="e"></a>
 
-## E <sub>· 9</sub>
+## E <sub>· 10</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -365,6 +370,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Endacopia |  | [📦 linkawaken1979-alt/endacopia-](https://github.com/linkawaken1979-alt/endacopia-) |
 | Endoparasitic | [▶ gn-math.dev](https://gn-math.dev/?id=286) |  |
 | Endoparasitic 2 | [▶ gn-math.dev](https://gn-math.dev/?id=724) |  |
+| ⭐ Extreme Tux Racer (Iceline) | [▶ iceline-nine.vercel.app](https://iceline-nine.vercel.app/) | [📦 mardybum/iceline](https://github.com/mardybum/iceline) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
@@ -572,7 +578,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="i"></a>
 
-## I <sub>· 10</sub>
+## I <sub>· 11</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -584,6 +590,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | In Stars and Time (2) |  | [📦 web-ports/in-stars-and-time](https://github.com/web-ports/in-stars-and-time) |
 | Incubation: Time Is Running Out (Remake) |  | [📦 n0madic/IncubationRemake](https://github.com/n0madic/IncubationRemake) |
 | ⭐ Inscryption | [▶ wasm.rip](https://wasm.rip/files/inscryption/index.html) | [📦 Reeyuki/InscryptionWebport](https://github.com/Reeyuki/InscryptionWebport) |
+| ⭐ Invasiones | [▶ luciavmf.github.io](https://luciavmf.github.io/invasiones-web/) | [📦 luciavmf/invasiones-web](https://github.com/luciavmf/invasiones-web) |
 | ⭐ Iron Lung | [▶ gn-math.dev](https://gn-math.dev/?id=705) | [📦 web-ports/iron-lung](https://github.com/web-ports/iron-lung) |
 | IS THAT A GUBBY? |  | [📦 xxskidxx69420-ai/isthatagubbywebportheh](https://github.com/xxskidxx69420-ai/isthatagubbywebportheh) |
 
@@ -686,7 +693,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 71</sub>
+## M <sub>· 72</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -712,6 +719,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ MechCommander 2 (mc2-rust) | [▶ justinbukoski.github.io](https://justinbukoski.github.io/mc2-rust/) | [📦 justinbukoski/mc2-rust](https://github.com/justinbukoski/mc2-rust) |
 | Medabots AX | [▶ medabots-ax.meme.ar](https://medabots-ax.meme.ar/) |  |
 | Mega Mario |  | [📦 midzer/megamario](https://github.com/midzer/megamario) |
+| Melty Blood Re-Act Final Tuned (Web port) |  | [📦 waifwu/meltyreact](https://github.com/waifwu/meltyreact) |
 | Meowdoku! |  | [📦 c00lkiddtech/md-](https://github.com/c00lkiddtech/md-) |
 | The Message From Deep Space |  | [📦 dashiellbenton/ports/tree/main/tmfds](https://github.com/dashiellbenton/ports/tree/main/tmfds) |
 | ⭐ Metal Gear Solid (Shadow Moses Web) | [▶ mgs.ravenlight.net](https://mgs.ravenlight.net/) | [📦 vjravenlight/shadow-moses-web](https://github.com/vjravenlight/shadow-moses-web) |
@@ -766,7 +774,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="n"></a>
 
-## N <sub>· 38</sub>
+## N <sub>· 41</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -797,10 +805,13 @@ Many ports need your own game files (they ask you to upload the original data). 
 | New Super Mario Bros. Wii |  | [📦 teaserlua/nsmbw-web-port](https://github.com/teaserlua/nsmbw-web-port) |
 | NFL Street | [▶ nflstreet.online](https://nflstreet.online/) |  |
 | NFL Street 2 (NIL Street) | [▶ nilstreet.playthecombine.com](https://nilstreet.playthecombine.com/) |  |
+| NGU Idle (nguidle-web) |  | [📦 vallfrr/nguidle-web](https://github.com/vallfrr/nguidle-web) |
 | NHL '94 | [▶ kingof94.web.app](https://kingof94.web.app/) |  |
 | Night in the Woods |  | [📦 reeyuki/NightInTheWoods](https://github.com/reeyuki/NightInTheWoods/) |
 | Night of the Consumers |  | [📦 linkawaken1979-alt/night-of-the-consumers-web-port](https://github.com/linkawaken1979-alt/night-of-the-consumers-web-port) |
 | Nikwi |  | [📦 midzer/nikwi](https://github.com/midzer/nikwi) |
+| Nina Agent Chronicles (WebAssembly port) |  | [📦 R1y3n/nina-agent-chronicles-web](https://github.com/R1y3n/nina-agent-chronicles-web) |
+| Nitro Racers (re-nitroracers) |  | [📦 VorticonCmdr/re-nitroracers](https://github.com/VorticonCmdr/re-nitroracers) |
 | No One Lives Forever | [▶ playnolf.com](https://playnolf.com/) |  |
 | Nodebuster |  | [📦 degloved-net/nodebuster](https://github.com/degloved-net/nodebuster) |
 | Nothing |  | [📦 gays-studio/nothing-wasm-web](https://github.com/gays-studio/nothing-wasm-web) |
@@ -938,7 +949,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 40</sub>
+## R <sub>· 42</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -952,12 +963,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Raldi's Crackhouse | [▶ gn-math.dev](https://gn-math.dev/?id=670) | [📦 woahhcrackers/RaldiWeb-LEGACY](https://github.com/woahhcrackers/RaldiWeb-LEGACY) |
 | Raptor - Call of the Shadows |  | [📦 midzer/raptor](https://github.com/midzer/raptor) |
 | ⭐ Ratchet & Clank | [▶ re-rac.github.io](https://re-rac.github.io/) | [📦 re-rac/rerac](https://github.com/re-rac/rerac) |
+| Ratchet & Clank (WebRAC) |  | [📦 someoniddk/WebRAC](https://github.com/someoniddk/WebRAC) |
 | Ratchet & Clank: Size Matters | [▶ ratchetclanksizematters.online](https://ratchetclanksizematters.online/) |  |
 | Ravenfield |  | [📦 degloved-net/Ravenfield](https://github.com/degloved-net/Ravenfield) |
 | Rayman 2: The Great Escape (n64hub recomp) |  | [📦 n64hub/rayman-2-recomp](https://github.com/n64hub/rayman-2-recomp) |
 | ⭐ RE:RUN | [▶ gn-math.dev](https://gn-math.dev/?id=260) | [📦 aukak/RE-RUN](https://github.com/aukak/RE-RUN) |
 | Rec Room |  | [📦 98corbins](https://github.com/98corbins) |
 | Red Stone Online (redstone-js) |  | [📦 LostMyCode/redstone-js](https://github.com/LostMyCode/redstone-js) |
+| RedCat's Razende Rekenrace |  | [📦 berobloom/redcat-rrr-re](https://github.com/berobloom/redcat-rrr-re) |
 | Redneck Rampage | [▶ rgc.zone](https://rgc.zone/ports/redneckrweb/run.html) |  |
 | Redneck Rampage: Rides Again | [▶ rgc.zone](https://rgc.zone/ports/rrridesagain/run.html) |  |
 | Redneck Rampage: Route 66 | [▶ rgc.zone](https://rgc.zone/ports/rrroute66/run.html) |  |
@@ -987,7 +1000,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 155</sub>
+## S <sub>· 157</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1061,6 +1074,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Sonic CD (Sonic-CD-WASM) | [▶ tws2401.github.io](https://tws2401.github.io/Sonic-CD-WASM/) |  |
 | Sonic GDevelop |  | [📦 burnedpopcorn/Sonic-GDevelop-Web-Port](https://github.com/burnedpopcorn/Sonic-GDevelop-Web-Port) |
 | ⭐ Sonic Mania | [▶ gn-math.dev](https://gn-math.dev/?id=590) | [📦 VinMannie/SonicManiaWeb](https://github.com/VinMannie/SonicManiaWeb) |
+| ⭐ Sonic Mania (Mania Mobile) | [▶ awkto.github.io](https://awkto.github.io/sonicmania-mobile/) | [📦 awkto/sonicmania-mobile](https://github.com/awkto/sonicmania-mobile) |
 | ⭐ Sonic Robo Blast 2 | [▶ afd2025.srb2.org](https://afd2025.srb2.org/) | [📦 chromaticpipe/SRB2-WASM](https://github.com/chromaticpipe/SRB2-WASM) |
 | Sonic Robo Blast 2 (2) |  | [📦 web-ports/srb2](https://github.com/web-ports/srb2) |
 | Sonic Robo Blast 2 Kart | [▶ skyleite.github.io](https://skyleite.github.io/Kart-Public-WASM/) |  |
@@ -1135,6 +1149,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Super Mario War |  | [📦 mmatyas/supermariowar](https://github.com/mmatyas/supermariowar) |
 | Super Mario Zombies | [▶ smz.fun](https://smz.fun/) |  |
 | Super Monkey Ball | [▶ monkeyball-online.pages.dev](https://monkeyball-online.pages.dev/) |  |
+| Super Monkey Ball (monkey-ball-rs) |  | [📦 rmesek/monkey-ball-rs](https://github.com/rmesek/monkey-ball-rs) |
 | Super Monkey Ball Jr. (supermonkeyballjr-recomp) |  | [📦 gusdslara/supermonkeyballjr-recomp](https://github.com/gusdslara/supermonkeyballjr-recomp) |
 | Super Smash Bros. (n64hub recomp) |  | [📦 n64hub/super-smash-bros-recomp](https://github.com/n64hub/super-smash-bros-recomp) |
 | ⭐ Super Smash Bros. (smash.fun) | [▶ smash.fun](https://smash.fun/) | [📦 turtlesoupy/opensmash](https://github.com/turtlesoupy/opensmash) |
@@ -1236,7 +1251,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="v"></a>
 
-## V <sub>· 10</sub>
+## V <sub>· 11</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1245,6 +1260,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Vega Strike (Vega Strike Web Port) |  | [📦 oakridge-rgb/Vega-Strike-web-port](https://github.com/oakridge-rgb/Vega-Strike-web-port) |
 | Very Realistic Game Dev Simulator |  | [📦 UMMMM-GUYSSS/Very-Realistic-Game-Dev-Simulator](https://github.com/UMMMM-GUYSSS/Very-Realistic-Game-Dev-Simulator) |
 | Violetland |  | [📦 midzer/violetland](https://github.com/midzer/violetland) |
+| ⭐ Virtua Cop 2 (awkto) | [▶ awkto.github.io](https://awkto.github.io/virtua-cop-2-decomp/) | [📦 awkto/virtua-cop-2-decomp](https://github.com/awkto/virtua-cop-2-decomp) |
 | ⭐ Virtua Fighter | [▶ vf1-recomp.pages.dev](https://vf1-recomp.pages.dev/) | [📦 mr-finster/vf1-recomp](https://github.com/mr-finster/vf1-recomp) |
 | Virtua Tennis 2 | [▶ virtuatennis2.online](https://virtuatennis2.online/) |  |
 | Virtual On: Cyber Troopers | [▶ solid7s.github.io](https://solid7s.github.io/Virtual-On-Web/) |  |
