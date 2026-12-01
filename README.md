@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1095-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-612-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-761-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-285-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--11--30-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1102-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-615-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-768-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-288-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--01-555?style=for-the-badge)
 
 </div>
 
@@ -46,7 +46,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 37</sub>
+## A <sub>· 38</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Angry Birds Epic v3.0.1 |  | [📦 DarkTerraYT/EpicWeb](https://github.com/DarkTerraYT/EpicWeb) |
 | ⭐ Animal Crossing | [▶ rgc.zone](https://rgc.zone/ports/ac-webport-main/index.html) | [📦 web-ports/ac-gamecube](https://github.com/web-ports/ac-gamecube) |
 | Animal Crossing (GAMECUBE) | [▶ gn-math.dev](https://gn-math.dev/?id=828) |  |
+| Animal Crossing: City Folk (CrossingWASM) |  | [📦 vmbrz/CrossingWASM](https://github.com/vmbrz/CrossingWASM) |
 | Another World (another-world-suite) |  | [📦 malandrin/another-world-suite](https://github.com/malandrin/another-world-suite) |
 | Anton Blast Demo |  | [📦 burnedpopcorn/Anton-Blast-Demo-Web-Port](https://github.com/burnedpopcorn/Anton-Blast-Demo-Web-Port) |
 | ⭐ Antonblast | [▶ gn-math.dev](https://gn-math.dev/?id=711) | [📦 web-ports/antonblast](https://github.com/web-ports/antonblast) |
@@ -365,7 +366,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Eaglercraft | [▶ rgc.zone](https://rgc.zone/ports/eaglecarftg/index.html) |  |
 | Egg Fried Rice |  |  |
 | ⭐ The Elder Scrolls Adventures: Redguard (Cyrus) | [▶ michidk.github.io](https://michidk.github.io/cyrus/game/) | [📦 michidk/cyrus](https://github.com/michidk/cyrus) |
-| ⭐ The Elder Scrolls III: Morrowind (OpenMW) | [▶ morrowind.virtastic.app](https://morrowind.virtastic.app/) | [📦 Virtastic/openmw-web](https://github.com/Virtastic/openmw-web) |
+| ⭐ The Elder Scrolls III: Morrowind (OpenTES3) | [▶ play.opentes3.com](https://play.opentes3.com/) | [📦 Virtastic/OpenTES3](https://github.com/Virtastic/OpenTES3) |
 | Empty Clip |  | [📦 midzer/empty-clip](https://github.com/midzer/empty-clip) |
 | Endacopia |  | [📦 linkawaken1979-alt/endacopia-](https://github.com/linkawaken1979-alt/endacopia-) |
 | Endoparasitic | [▶ gn-math.dev](https://gn-math.dev/?id=286) |  |
@@ -693,7 +694,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 72</sub>
+## M <sub>· 73</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -743,6 +744,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Minecraft LCE |  |  |
 | Minecraft Pocket Edition | [▶ gn-math.dev](https://gn-math.dev/?id=754) |  |
 | Minecraft Story Mode | [▶ mcsm-web.pages.dev](https://mcsm-web.pages.dev/) |  |
+| Minecraft: Java Edition (webcraft) |  | [📦 chiikabu/webcraft](https://github.com/chiikabu/webcraft) |
 | ⭐ Minesweeper Plus | [▶ gn-math.github.io](https://gn-math.github.io/web-port/minesweeperplus/) | [📦 genizy/web-port/tree/main/minesweeperplus](https://github.com/genizy/web-port/tree/main/minesweeperplus) |
 | Mini DayZ | [▶ rgc.zone](https://rgc.zone/ports/minidayz/index.html) |  |
 | MiniSlug |  | [📦 midzer/minislug](https://github.com/midzer/minislug) |
@@ -774,7 +776,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="n"></a>
 
-## N <sub>· 41</sub>
+## N <sub>· 42</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -795,6 +797,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Need for Speed: Most Wanted (2005) (NFSMW Online) | [▶ nfsmwonline.com](https://nfsmwonline.com) |  |
 | Need for Speed: Most Wanted (Most Wanted Revived) | [▶ nfsmw-web.xyz](https://nfsmw-web.xyz/) |  |
 | ⭐ Need for Speed: Most Wanted (nfsmw-webport) | [▶ iker3329.github.io](https://iker3329.github.io/nfsmw-webport/) | [📦 Iker3329/nfsmw-webport](https://github.com/Iker3329/nfsmw-webport) |
+| ⭐ Need for Speed: Porsche Unleashed (NFS5 Reforged) | [▶ nfs5-reforged.duckdns.org](https://nfs5-reforged.duckdns.org/) | [📦 12dm1/nfs5-web](https://github.com/12dm1/nfs5-web) |
 | Need for Speed: ProStreet (NFSProStreet_online) |  | [📦 uvindusl/NFSProStreet_online](https://github.com/uvindusl/NFSProStreet_online) |
 | Need for Speed: Underground (nfsu1web) |  | [📦 yurasmetanka/nfsu1web](https://github.com/yurasmetanka/nfsu1web) |
 | Need for Speed: Underground 2 | [▶ nfsu2.xyz](https://nfsu2.xyz/) |  |
@@ -849,7 +852,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="p"></a>
 
-## P <sub>· 68</sub>
+## P <sub>· 69</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -907,6 +910,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Prehistorik (prehistorik_js) |  | [📦 cyxx/prehistorik_js](https://github.com/cyxx/prehistorik_js) |
 | Pretend it's not there |  |  |
 | ⭐ Prince of Persia | [▶ princejs.com](https://princejs.com/) | [📦 midzer/SDLPoP](https://github.com/midzer/SDLPoP) |
+| Priston Tale (WebAssembly client) |  | [📦 sungam3d/priston-tale-web](https://github.com/sungam3d/priston-tale-web) |
 | Pro Evolution Soccer 2011 | [▶ pes11.optijuegos.net](https://pes11.optijuegos.net/) |  |
 | Pro Evolution Soccer 2012 | [▶ pes12.online](https://pes12.online/) |  |
 | Pro Evolution Soccer 2014 (PSP) | [▶ pes14.online](https://pes14.online/) |  |
@@ -949,7 +953,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 42</sub>
+## R <sub>· 43</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -987,6 +991,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Rockbot |  | [📦 midzer/rockbot](https://github.com/midzer/rockbot) |
 | Rocks'n'Diamonds | [▶ artsoft.org](https://www.artsoft.org/rocksndiamonds/) |  |
 | RollerCoaster Tycoon 2 (OpenRCT2) | [▶ rgc.zone](https://rgc.zone/ports/openrct2/index.html) |  |
+| ⭐ Rolling Rob | [▶ advies-ruit.github.io](https://advies-ruit.github.io/rolling-rob/) | [📦 advies-ruit/rolling-rob](https://github.com/advies-ruit/rolling-rob) |
 | ⭐ Rolling Sky (web port) | [▶ rollingsky.3kh0.net](https://rollingsky.3kh0.net) | [📦 3kh0/rolling-sky](https://github.com/3kh0/rolling-sky) |
 | ROUNDS |  | [📦 Nawsif/host/tree/main/ROUNDS](https://github.com/Nawsif/host/tree/main/ROUNDS) |
 | ⭐ Rugby 08 (mitchivin) | [▶ mitchivin.github.io](https://mitchivin.github.io/rugby08/) | [📦 mitchivin/rugby08](https://github.com/mitchivin/rugby08) |
@@ -1000,7 +1005,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 157</sub>
+## S <sub>· 159</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1018,6 +1023,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Scritchy Scratchy |  | [📦 c00lkiddtech/scratchy](https://github.com/c00lkiddtech/scratchy) |
 | SDL Sopwith |  | [📦 fragglet/sdl-sopwith](https://github.com/fragglet/sdl-sopwith) |
 | SDL-Ball |  | [📦 midzer/sdl-ball](https://github.com/midzer/sdl-ball) |
+| Seafarers of SPLORR!! (Odin port) |  | [📦 playdeezgames/seafarers-of-splorr](https://github.com/playdeezgames/seafarers-of-splorr) |
 | Serial Experiments Lain (lainTSX) |  | [📦 ad044/lainTSX](https://github.com/ad044/lainTSX) |
 | Sesame Street: Elmo’s Letter Adventure (Source64) | [▶ source64.dev](https://source64.dev/) |  |
 | Sesame Street: Elmo’s Number Journey (Source64) | [▶ source64.dev](https://source64.dev/) |  |
@@ -1122,6 +1128,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Stunt Car Racer (Stunt Car Remake) |  | [📦 ptitSeb/stuntcarremake](https://github.com/ptitSeb/stuntcarremake) |
 | Stunts (PlayStunts) | [▶ playstunts.com](https://playstunts.com/) |  |
 | Stunts (stunts-hd) |  | [📦 mr-finster/stunts-hd](https://github.com/mr-finster/stunts-hd) |
+| ⭐ SubSpace (dare-client) | [▶ subspacefoundation.com](https://subspacefoundation.com/play) | [📦 subspace-foundation/dare-client](https://github.com/subspace-foundation/dare-client) |
 | Subway Surfers: Las Vegas |  | [📦 Toastiest64/Las-Vegas](https://github.com/Toastiest64/Las-Vegas) |
 | Sugary Spire |  | [📦 burnedpopcorn/Sugary-Spire-Web-Port](https://github.com/burnedpopcorn/Sugary-Spire-Web-Port) |
 | Suicide Guy Deluxe |  | [📦 Reeyuki/SuicideGuyDeluxe](https://github.com/Reeyuki/SuicideGuyDeluxe) |
