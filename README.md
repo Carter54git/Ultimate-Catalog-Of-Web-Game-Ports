@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1102-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-615-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-768-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-288-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--01-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1105-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-617-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-771-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-290-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--02-555?style=for-the-badge)
 
 </div>
 
@@ -46,13 +46,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 38</sub>
+## A <sub>· 40</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | A2 Racer II |  | [📦 berobloom/a2racer2-re](https://github.com/berobloom/a2racer2-re) |
 | A2 Racer IV: De Politie slaat terug |  | [📦 NostalgiaRealm/A2-Racer-4](https://github.com/NostalgiaRealm/A2-Racer-4) |
 | Abuse |  | [📦 midzer/abuse](https://github.com/midzer/abuse) |
+| The Ace of Penguins (ace-online) |  | [📦 wooky/ace-online](https://github.com/wooky/ace-online) |
 | Ages of Conflict | [▶ wasm.rip](https://wasm.rip/files/aoc/index.html) |  |
 | Albion |  | [📦 IS4Code/Albion](https://github.com/IS4Code/Albion) |
 | ⭐ Alley Cat | [▶ petarov.github.io](https://petarov.github.io/alleycat.exe/) | [📦 petarov/alleycat.exe](https://github.com/petarov/alleycat.exe) |
@@ -78,6 +79,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Apotris |  | [📦 akouzoukos/apotris](https://gitea.com/akouzoukos/apotris) |
 | Arcade games (arcade-js) |  | [📦 qarl/arcade-js](https://github.com/qarl/arcade-js) |
 | Arco |  | [📦 degloved-net/arco](https://github.com/degloved-net/arco) |
+| ⭐ Armagetron Advanced (armagetronad-web) | [▶ escapedcat.github.io](https://escapedcat.github.io/armagetronad-web/) | [📦 escapedcat/armagetronad-web](https://github.com/escapedcat/armagetronad-web) |
 | Arthur's Nightmare | [▶ gn-math.dev](https://gn-math.dev/?id=645) |  |
 | Arx Fatalis (Arxwasm Demo) | [▶ wasm.continuation-labs.com](https://wasm.continuation-labs.com/arxdemo/) |  |
 | Arx Fatalis (rgc.zone) | [▶ rgc.zone](https://rgc.zone/ports/arxweb/index.html) |  |
@@ -1005,7 +1007,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 159</sub>
+## S <sub>· 160</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1054,6 +1056,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Simutrans |  | [📦 midzer/simutrans](https://github.com/midzer/simutrans) |
 | Skate × Rust (Global Terror) | [▶ global-terror.net](https://global-terror.net/) |  |
 | Skate 3 | [▶ skate.aaddpp.lol](http://skate.aaddpp.lol) |  |
+| ⭐ SkiFree (skifree-wasm) | [▶ ski.becker.foo](https://ski.becker.foo/) | [📦 Cbeck527/skifree-wasm](https://github.com/Cbeck527/skifree-wasm) |
 | Slay the Spire | [▶ truffled.lol](https://truffled.lol/games/sts/index.html) |  |
 | Slender: The 8 Pages | [▶ gn-math.dev](https://gn-math.dev/?id=451) |  |
 | ⭐ Slender: The Eight Pages | [▶ gn-math.github.io](https://gn-math.github.io/web-port/slender/) | [📦 genizy/web-port/tree/main/slender](https://github.com/genizy/web-port/tree/main/slender) |
