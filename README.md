@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1105-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-617-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-771-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-290-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--02-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1108-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-620-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-774-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-293-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--03-555?style=for-the-badge)
 
 </div>
 
@@ -1261,7 +1261,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="v"></a>
 
-## V <sub>· 11</sub>
+## V <sub>· 12</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1273,6 +1273,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Virtua Cop 2 (awkto) | [▶ awkto.github.io](https://awkto.github.io/virtua-cop-2-decomp/) | [📦 awkto/virtua-cop-2-decomp](https://github.com/awkto/virtua-cop-2-decomp) |
 | ⭐ Virtua Fighter | [▶ vf1-recomp.pages.dev](https://vf1-recomp.pages.dev/) | [📦 mr-finster/vf1-recomp](https://github.com/mr-finster/vf1-recomp) |
 | Virtua Tennis 2 | [▶ virtuatennis2.online](https://virtuatennis2.online/) |  |
+| ⭐ Virtual Boy Wario Land (WarioLandVirtualBoyRecomp) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/WarioLandVirtualBoyRecomp/) | [📦 GameRecomp/WarioLandVirtualBoyRecomp](https://github.com/GameRecomp/WarioLandVirtualBoyRecomp) |
 | Virtual On: Cyber Troopers | [▶ solid7s.github.io](https://solid7s.github.io/Virtual-On-Web/) |  |
 | Void Whispers |  | [📦 degloved-net/void-whispers](https://github.com/degloved-net/void-whispers) |
 | ⭐ VVVVVV | [▶ stelight.games](https://stelight.games/play/webports/stellite.games/stellite/vvvvvv/) | [📦 midzer/vvvvvv](https://github.com/midzer/vvvvvv) |
@@ -1281,13 +1282,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="w"></a>
 
-## W <sub>· 36</sub>
+## W <sub>· 37</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | WadCMD | [▶ wadcmd.com](https://wadcmd.com/) |  |
 | Warcraft II (Wargus) | [▶ rgc.zone](https://rgc.zone/ports/Warcraft2web/index.html) |  |
 | Warcraft III: Reign of Chaos / The Frozen Throne (wc3-wasm) |  | [📦 rgnv/wc3-wasm](https://github.com/rgnv/wc3-wasm) |
+| ⭐ Wario Land 3 (WarioLand3Recomp) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/WarioLand3Recomp/) | [📦 GameRecomp/WarioLand3Recomp](https://github.com/GameRecomp/WarioLand3Recomp) |
 | The Warriors | [▶ thewarriors.online](https://thewarriors.online/) |  |
 | Warzone 2100 (Web Edition) | [▶ wz2100.net](https://wz2100.net/news/warzone-2100-web-edition/) |  |
 | WASM Arcade | [▶ wasmarcade.com](https://wasmarcade.com/) |  |
@@ -1362,7 +1364,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="z"></a>
 
-## Z <sub>· 5</sub>
+## Z <sub>· 6</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1370,6 +1372,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Zato |  | [📦 z4laxis/ZatoWebport](https://github.com/z4laxis/ZatoWebport) |
 | ⭐ Zelda II: The Adventure of Link (z2rs) | [▶ z2rs.com](https://z2rs.com/) | [📦 troyedwardsjr/z2rs](https://github.com/troyedwardsjr/z2rs) |
 | Zeliard |  | [📦 nolanvenhola/zeliard](https://github.com/nolanvenhola/zeliard) |
+| ⭐ Zoeken naar Robot Spot | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/zoekennaarrobotspot/) | [📦 NostalgiaRealm/Zoeken-naar-Robot-Spot](https://github.com/NostalgiaRealm/Zoeken-naar-Robot-Spot) |
 | Zuma Deluxe (ZumaTAS) |  | [📦 9933fa/Zuma-Deluxe-TAS](https://github.com/9933fa/Zuma-Deluxe-TAS) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
