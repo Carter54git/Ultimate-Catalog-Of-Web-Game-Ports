@@ -6,7 +6,7 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1108-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-620-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-774-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-293-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--03-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1110-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-622-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-776-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-295-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--04-555?style=for-the-badge)
 
 </div>
 
@@ -1007,7 +1007,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 160</sub>
+## S <sub>· 161</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1035,6 +1035,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Shadow Warrior | [▶ rgc.zone](https://rgc.zone/ports/8775-swarrior/run.html) | [📦 midzer/jfsw](https://github.com/midzer/jfsw) |
 | Shadow Warrior: Twin Dragon | [▶ rgc.zone](https://rgc.zone/ports/8787-sw-twindragon/run.html) |  |
 | Shadow Warrior: Wanton Destruction | [▶ rgc.zone](https://rgc.zone/ports/8788-sw-wanton/run.html) |  |
+| ⭐ Shenmue I & II (New Yokosuka) | [▶ www.newyokosuka.com](https://www.newyokosuka.com/) | [📦 brynnb/new-yokosuka](https://github.com/brynnb/new-yokosuka) |
 | ⭐ Shift at Midnight | [▶ gn-math.dev](https://gn-math.dev/?id=721) | [📦 webporting/Shift-At-Midnight](https://github.com/webporting/Shift-At-Midnight) |
 | Shift at Midnight |  | [📦 slqntdevss/ShiftAtMidnightPort](https://github.com/slqntdevss/ShiftAtMidnightPort) |
 | Shiromino |  | [📦 midzer/shiromino](https://github.com/midzer/shiromino) |
@@ -1176,7 +1177,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 43</sub>
+## T <sub>· 44</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1197,6 +1198,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Turok 2: Seeds of Evil (turok-2-recomp) |  | [📦 n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) |
 | Turok 3: Shadow of Oblivion (turok-3-recomp) |  | [📦 n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) |
 | Turok: Dinosaur Hunter (turok-recomp) |  | [📦 n64hub/turok-recomp](https://github.com/n64hub/turok-recomp) |
+| ⭐ Twisted Metal 4 (Rusty Metal 4) | [▶ rustymetal4.com](https://rustymetal4.com/) | [📦 ediskandarov/rusty-metal-4](https://github.com/ediskandarov/rusty-metal-4) |
 | t³ (T cubed) | [▶ gn-math.dev](https://gn-math.dev/?id=818) |  |
 | Taiko no Tatsujin | [▶ cjdgrevival.com](https://cjdgrevival.com/) |  |
 | ⭐ Tattletail | [▶ gn-math.github.io](https://gn-math.github.io/web-port/tattletail/) | [📦 genizy/web-port/tree/main/tattletail](https://github.com/genizy/web-port/tree/main/tattletail) |
