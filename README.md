@@ -6,9 +6,18 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1110-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-622-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-776-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-295-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--04-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1114-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-626-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-779-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-298-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--05-555?style=for-the-badge)
 
 </div>
+
+## Latest additions
+
+> **December 5, 2026** · **+4 games**
+
+- **FlatOut 2 Derby** · [Play](https://fo2derby.ru/)
+- **Ashes Cricket 2009** · [Play](https://games.mickykharbanda.com/ashes/play/) · [Source](https://github.com/mickykharbanda/ashes-cricket-2009-browser)
+- **Brian Lara International Cricket 2007** · [Play](https://games.mickykharbanda.com/brian-lara/play/) · [Source](https://github.com/mickykharbanda/brian-lara-2007-browser)
+- **Space Trader (Space Peddlers of SPLORR!!)** · [Play](https://playdeezgames.github.io/space-peddlers-of-splorr/) · [Source](https://github.com/playdeezgames/space-peddlers-of-splorr)
 
 ## How to read this list
 
@@ -46,7 +55,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 40</sub>
+## A <sub>· 41</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -83,6 +92,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Arthur's Nightmare | [▶ gn-math.dev](https://gn-math.dev/?id=645) |  |
 | Arx Fatalis (Arxwasm Demo) | [▶ wasm.continuation-labs.com](https://wasm.continuation-labs.com/arxdemo/) |  |
 | Arx Fatalis (rgc.zone) | [▶ rgc.zone](https://rgc.zone/ports/arxweb/index.html) |  |
+| ⭐ Ashes Cricket 2009 | [▶ games.mickykharbanda.com](https://games.mickykharbanda.com/ashes/play/) | [📦 mickykharbanda/ashes-cricket-2009-browser](https://github.com/mickykharbanda/ashes-cricket-2009-browser) |
 | ⭐ Astral Siege | [▶ cel23010997.github.io](https://cel23010997.github.io/astral-siege/) | [📦 Cel23010997/astral-siege](https://github.com/Cel23010997/astral-siege) |
 | AstroMenace |  | [📦 midzer/astromenace](https://github.com/midzer/astromenace) |
 | Asylum |  | [📦 GMH-Code/Asylum](https://github.com/GMH-Code/Asylum) |
@@ -95,7 +105,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 66</sub>
+## B <sub>· 67</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -151,6 +161,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Brawlhalla | [▶ truffled.lol](https://truffled.lol/games/brawlhalla/index.html) |  |
 | breadbb/genizy |  | [📦 genizy](https://github.com/genizy) |
 | BreakHack |  | [📦 midzer/breakhack](https://github.com/midzer/breakhack) |
+| ⭐ Brian Lara International Cricket 2007 | [▶ games.mickykharbanda.com](https://games.mickykharbanda.com/brian-lara/play/) | [📦 mickykharbanda/brian-lara-2007-browser](https://github.com/mickykharbanda/brian-lara-2007-browser) |
 | Brogue |  | [📦 midzer/BrogueCE](https://github.com/midzer/BrogueCE) |
 | ⭐ Brotato | [▶ gn-math.dev](https://gn-math.dev/?id=723) | [📦 BlueGameMC/BrotatoWeb](https://github.com/BlueGameMC/BrotatoWeb) |
 | ⭐ Brotato (2) | [▶ wasm.rip](https://wasm.rip/files/bpac/index.html) | [📦 gays-studio/brotato-webport](https://github.com/gays-studio/brotato-webport/) |
@@ -379,7 +390,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 68</sub>
+## F <sub>· 69</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -435,6 +446,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Flare |  | [📦 midzer/flare-engine](https://github.com/midzer/flare-engine) |
 | Flashback |  | [📦 midzer/reminiscence](https://github.com/midzer/reminiscence) |
 | FlatOut 2 (dezm0n web port) | [▶ itch.io](https://itch.io/event/46481004) |  |
+| FlatOut 2 Derby | [▶ fo2derby.ru](https://fo2derby.ru/) |  |
 | Flight of the Amazon Queen (ScummWeb) | [▶ scummweb.tsilva.eu](https://scummweb.tsilva.eu/#game-flight-of-the-amazon-queen) |  |
 | Flying Gorilla |  | [📦 web-ports/flying-gorilla](https://github.com/web-ports/flying-gorilla) |
 | ⭐ Flying Gorilla 3D | [▶ gn-math.dev](https://gn-math.dev/?id=763) | [📦 web-ports/flying-gorilla](https://github.com/web-ports/flying-gorilla) |
@@ -1007,7 +1019,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 161</sub>
+## S <sub>· 162</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1105,6 +1117,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Space Cadet |  | [📦 k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball) |
 | Space Rangers: Quests | [▶ spacerangers.gitlab.io](https://spacerangers.gitlab.io/) |  |
 | ⭐ Space Station 13 (ss13.live) | [▶ ss13.live](https://ss13.live) | [📦 Greytide-inc/ss13.live](https://github.com/Greytide-inc/ss13.live) |
+| ⭐ Space Trader (Space Peddlers of SPLORR!!) | [▶ playdeezgames.github.io](https://playdeezgames.github.io/space-peddlers-of-splorr/) | [📦 playdeezgames/space-peddlers-of-splorr](https://github.com/playdeezgames/space-peddlers-of-splorr) |
 | ⭐ Spaceflight Simulator | [▶ gn-math.dev](https://gn-math.dev/?id=808) | [📦 web-ports/spaceflight-simulator](https://github.com/web-ports/spaceflight-simulator) |
 | ⭐ The Specialists (Half-Life mod, specialists-browser) | [▶ bulletballet.dev](https://bulletballet.dev/) | [📦 klampatech/specialists-browser](https://github.com/klampatech/specialists-browser) |
 | ⭐ Speed Stars | [▶ gn-math.github.io](https://gn-math.github.io/web-port/speed-stars/) | [📦 genizy/web-port/tree/main/speed-stars](https://github.com/genizy/web-port/tree/main/speed-stars) |
