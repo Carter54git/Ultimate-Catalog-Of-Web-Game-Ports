@@ -6,19 +6,22 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1119-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-628-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-784-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-300-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--06-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1126-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-636-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-786-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-303-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--07-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 6, 2026** · **+5 games**
+> **December 7, 2026** · **+7 games, 1 new play link**
 
-- **FreeRCT (PlayChive)** · [Play](https://playchive.ir/freerct.html) · [Source](https://github.com/MahanKenway/PlayChive/blob/main/freerct.html)
-- **Dink Smallwood (GNU FreeDink on PlayChive)** · [Play](https://playchive.ir/freedink.html) · [Source](https://github.com/MahanKenway/PlayChive/blob/main/freedink.html)
-- **Max Payne 2 (Max Payne 2 Web)** · [Source](https://github.com/tanmayhutt/max-payne-2-web) · Local build
-- **Mindustry (fyttt7893 browser port)** · [Source](https://github.com/fyttt7893/mindustry-web) · Local build
-- **Minecraft 26.2 (WebCraft26)** · [Source](https://github.com/zht1232/web_mc) · Local build
+- **Patrician III: Rise of the Hanse (requires GOG game files)** · [Play](https://pat3.online/)
+- **Rage of Mages 1–2 (Аллоды 1–2)** · [Play](https://rgc.zone/ports/allodsweb/index.html)
+- **Gorky 17 (Горький 17)** · [Play](https://rgc.zone/ports/gorkyweb/index.html)
+- **Konung (Князь: Легенды лесной страны)** · [Play](https://rgc.zone/ports/konungweb/index.html)
+- **Overboard! / Shipwreckers! (RecOverboard!, requires game files)** · [Play](https://recoverboard.pebkac.me/)
+- **Poudre Trail** · [Play](https://waywardtech.github.io/Web-Poudre-Trail/) · [Source](https://github.com/waywardtech/Web-Poudre-Trail)
+- **Fallout 2 (F2 Touch, requires game files)** · [Play](https://play.f2touch.com/) · [Source](https://github.com/imbaner/fallout2-ce-mobile)
+- **Need for Speed: ProStreet (NFSProStreet_online)** · [Play](https://uvindusl.github.io/NFSProStreet_online/) · [Source](https://github.com/uvindusl/NFSProStreet_online) · New play link
 
 ## How to read this list
 
@@ -392,7 +395,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 70</sub>
+## F <sub>· 71</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -401,6 +404,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Fade To Black |  | [📦 midzer/f2bgl](https://github.com/midzer/f2bgl) |
 | ⭐ Fallout | [▶ gn-math.dev](https://gn-math.dev/?id=585) | [📦 midzer/fallout1-ce](https://github.com/midzer/fallout1-ce) |
 | Fallout 2 |  | [📦 roginvs/fallout2-ce](https://github.com/roginvs/fallout2-ce) |
+| ⭐ Fallout 2 (F2 Touch, requires game files) | [▶ play.f2touch.com](https://play.f2touch.com/) | [📦 imbaner/fallout2-ce-mobile](https://github.com/imbaner/fallout2-ce-mobile) |
 | Fallout: Nevada / Sonora | [▶ fallout-nevada.ru](https://fallout-nevada.ru/#/en) |  |
 | ⭐ Fallout: New Vegas (fnv-web-recomp) | [▶ falloutnewvegasweb.com](https://falloutnewvegasweb.com/) | [📦 SgtMetz/fnv-web-recomp](https://github.com/SgtMetz/fnv-web-recomp) |
 | Faster Than Light: Demo | [▶ rgc.zone](https://rgc.zone/ports/ftldemo/index.html) |  |
@@ -471,7 +475,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 58</sub>
+## G <sub>· 59</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -502,6 +506,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | GoldenEye 007 (GoldenWeb64) | [▶ goldenweb64.com](https://goldenweb64.com/) |  |
 | ⭐ Gorilla Tag | [▶ gn-math.dev](https://gn-math.dev/?id=668) | [📦 web-ports/gorilla-tag](https://github.com/web-ports/gorilla-tag) |
 | Gorilla Tag (2) |  | [📦 aukak/gorrila-tag](https://github.com/aukak/gorrila-tag) |
+| Gorky 17 (Горький 17) | [▶ rgc.zone](https://rgc.zone/ports/gorkyweb/index.html) |  |
 | Gran Turismo 2 | [▶ ydubr-gt2.surge.sh](https://ydubr-gt2.surge.sh/) |  |
 | Gran Turismo 2 (gt-2-pc) |  | [📦 dubrovskiy-yevhen-stakelogic/gt-2-pc](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) |
 | Gran Turismo 4 | [▶ granturismo4.online](https://granturismo4.online/) |  |
@@ -637,7 +642,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="k"></a>
 
-## K <sub>· 24</sub>
+## K <sub>· 25</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -665,6 +670,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | KisakCOD |  | [📦 slqntdevss/kisakcod-port](https://github.com/slqntdevss/kisakcod-port) |
 | Klifur |  | [📦 aukak/klifur](https://github.com/aukak/klifur) |
 | koi/_flixel | [▶ oldgrounds.xyz](https://oldgrounds.xyz/) |  |
+| Konung (Князь: Легенды лесной страны) | [▶ rgc.zone](https://rgc.zone/ports/konungweb/index.html) |  |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
@@ -818,7 +824,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Need for Speed: Most Wanted (Most Wanted Revived) | [▶ nfsmw-web.xyz](https://nfsmw-web.xyz/) |  |
 | ⭐ Need for Speed: Most Wanted (nfsmw-webport) | [▶ iker3329.github.io](https://iker3329.github.io/nfsmw-webport/) | [📦 Iker3329/nfsmw-webport](https://github.com/Iker3329/nfsmw-webport) |
 | ⭐ Need for Speed: Porsche Unleashed (NFS5 Reforged) | [▶ nfs5-reforged.duckdns.org](https://nfs5-reforged.duckdns.org/) | [📦 12dm1/nfs5-web](https://github.com/12dm1/nfs5-web) |
-| Need for Speed: ProStreet (NFSProStreet_online) |  | [📦 uvindusl/NFSProStreet_online](https://github.com/uvindusl/NFSProStreet_online) |
+| ⭐ Need for Speed: ProStreet (NFSProStreet_online) | [▶ uvindusl.github.io](https://uvindusl.github.io/NFSProStreet_online/) | [📦 uvindusl/NFSProStreet_online](https://github.com/uvindusl/NFSProStreet_online) |
 | Need for Speed: Underground (nfsu1web) |  | [📦 yurasmetanka/nfsu1web](https://github.com/yurasmetanka/nfsu1web) |
 | Need for Speed: Underground 2 | [▶ nfsu2.xyz](https://nfsu2.xyz/) |  |
 | Need for Speed: Underground 2 (nfsunderground2.site) | [▶ nfsunderground2.site](https://nfsunderground2.site/) |  |
@@ -847,7 +853,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 16</sub>
+## O <sub>· 17</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -866,13 +872,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ OpenTTD | [▶ openttdonline.com](https://openttdonline.com/play/) | [📦 OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) |
 | OpenTTD (OpenTTD Online) |  | [📦 swords02/openttd-online](https://github.com/swords02/openttd-online) |
 | OpenTyrian |  | [📦 midzer/opentyrian](https://github.com/midzer/opentyrian) |
+| Overboard! / Shipwreckers! (RecOverboard!, requires game files) | [▶ recoverboard.pebkac.me](https://recoverboard.pebkac.me/) |  |
 | Overburden | [▶ gn-math.dev](https://gn-math.dev/?id=760) |  |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
 <a id="p"></a>
 
-## P <sub>· 69</sub>
+## P <sub>· 71</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -881,6 +888,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Pang (pang-web) |  | [📦 ray77/pang-web](https://github.com/ray77/pang-web) |
 | Paper Mario (n64hub recomp) |  | [📦 n64hub/paper-mario-recomp](https://github.com/n64hub/paper-mario-recomp) |
 | ⭐ Passage | [▶ judooochp.github.io](https://judooochp.github.io/Passage/) | [📦 judooochp/Passage](https://github.com/judooochp/Passage) |
+| Patrician III: Rise of the Hanse (requires GOG game files) | [▶ pat3.online](https://pat3.online/) |  |
 | Patrick’s Parabox |  | [📦 puffrs/patrickparaboxweb](https://github.com/puffrs/patrickparaboxweb) |
 | ⭐ PEAK (VERY wip) | [▶ wasm.rip](https://wasm.rip/files/peak/PEAK.html) | [📦 wasmdotrip/Peak-Port](https://github.com/wasmdotrip/Peak-Port) |
 | ⭐ Peaks of Yore | [▶ gn-math.dev](https://gn-math.dev/?id=717) | [📦 web-ports/peaks-of-yore](https://github.com/web-ports/peaks-of-yore) |
@@ -924,6 +932,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | POSTAL |  | [📦 leahanderson1/POSTAL-WASM](https://github.com/leahanderson1/POSTAL-WASM) |
 | POSTAL 2 (KahnStation) | [▶ kahn.lol](https://kahn.lol/gopostal) |  |
 | Potion Craft: Alchemist Simulator |  | [📦 GrassPorts/Potion-Craft-Alchemy-Simulator](https://github.com/GrassPorts/Potion-Craft-Alchemy-Simulator) |
+| ⭐ Poudre Trail | [▶ waywardtech.github.io](https://waywardtech.github.io/Web-Poudre-Trail/) | [📦 waywardtech/Web-Poudre-Trail](https://github.com/waywardtech/Web-Poudre-Trail) |
 | ⭐ Power Hover | [▶ gn-math.dev](https://gn-math.dev/?id=743) | [📦 web-ports/power-hover](https://github.com/web-ports/power-hover) |
 | Powermanga |  | [📦 midzer/Powermanga](https://github.com/midzer/Powermanga) |
 | Powerslave | [▶ rgc.zone](https://rgc.zone/ports/8774-powerslave/run.html) |  |
@@ -973,7 +982,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 43</sub>
+## R <sub>· 44</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -981,6 +990,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Rabbids Go Home |  | [📦 teaserlua/rabbids-go-home-web-port](https://github.com/teaserlua/rabbids-go-home-web-port) |
 | ⭐ RAFT | [▶ gn-math.github.io](https://gn-math.github.io/web-port/raft/) | [📦 genizy/web-port/tree/main/raft](https://github.com/genizy/web-port/tree/main/raft) |
 | Raft Wars 2 | [▶ wasmarcade.app](https://wasmarcade.app/play/raft-wars-2) |  |
+| Rage of Mages 1–2 (Аллоды 1–2) | [▶ rgc.zone](https://rgc.zone/ports/allodsweb/index.html) |  |
 | Ragnarok Online (roBrowser) |  | [📦 vthibault/roBrowser](https://github.com/vthibault/roBrowser) |
 | Raiden II (Raiden Project Web; hybrid runtime) |  | [📦 carlhako/raidenproject-web](https://github.com/carlhako/raidenproject-web) |
 | Rain World | [▶ stelight.games](https://stelight.games/play/webports/stellite.games/stellite/rain-world/) |  |
