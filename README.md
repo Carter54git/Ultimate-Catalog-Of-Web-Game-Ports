@@ -6,22 +6,17 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1126-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-636-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-786-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-303-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--07-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1129-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-639-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-789-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-306-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--09-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 7, 2026** · **+7 games, 1 new play link**
+> **December 9, 2026** · **+3 games**
 
-- **Patrician III: Rise of the Hanse (requires GOG game files)** · [Play](https://pat3.online/)
-- **Rage of Mages 1–2 (Аллоды 1–2)** · [Play](https://rgc.zone/ports/allodsweb/index.html)
-- **Gorky 17 (Горький 17)** · [Play](https://rgc.zone/ports/gorkyweb/index.html)
-- **Konung (Князь: Легенды лесной страны)** · [Play](https://rgc.zone/ports/konungweb/index.html)
-- **Overboard! / Shipwreckers! (RecOverboard!, requires game files)** · [Play](https://recoverboard.pebkac.me/)
-- **Poudre Trail** · [Play](https://waywardtech.github.io/Web-Poudre-Trail/) · [Source](https://github.com/waywardtech/Web-Poudre-Trail)
-- **Fallout 2 (F2 Touch, requires game files)** · [Play](https://play.f2touch.com/) · [Source](https://github.com/imbaner/fallout2-ce-mobile)
-- **Need for Speed: ProStreet (NFSProStreet_online)** · [Play](https://uvindusl.github.io/NFSProStreet_online/) · [Source](https://github.com/uvindusl/NFSProStreet_online) · New play link
+- **Kao the Kangaroo (NostalgiaRealm)** · [Play](https://games.nostalgiarealm.com/kao/) · [Source](https://github.com/NostalgiaRealm/KAO-the-Kangaroo)
+- **Assetto Corsa (rustyAC)** · [Play](https://rustyac.com/play/app/) · [Source](https://github.com/thesupersupersigma/rustyAC)
+- **Lumentera (Rust/WASM port)** · [Play](https://lum.livive.net/) · [Source](https://github.com/jpeckenpaugh/lumentera)
 
 ## How to read this list
 
@@ -59,7 +54,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 41</sub>
+## A <sub>· 42</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -97,6 +92,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Arx Fatalis (Arxwasm Demo) | [▶ wasm.continuation-labs.com](https://wasm.continuation-labs.com/arxdemo/) |  |
 | Arx Fatalis (rgc.zone) | [▶ rgc.zone](https://rgc.zone/ports/arxweb/index.html) |  |
 | ⭐ Ashes Cricket 2009 | [▶ games.mickykharbanda.com](https://games.mickykharbanda.com/ashes/play/) | [📦 mickykharbanda/ashes-cricket-2009-browser](https://github.com/mickykharbanda/ashes-cricket-2009-browser) |
+| ⭐ Assetto Corsa (rustyAC) | [▶ rustyac.com](https://rustyac.com/play/app/) | [📦 thesupersupersigma/rustyAC](https://github.com/thesupersupersigma/rustyAC) |
 | ⭐ Astral Siege | [▶ cel23010997.github.io](https://cel23010997.github.io/astral-siege/) | [📦 Cel23010997/astral-siege](https://github.com/Cel23010997/astral-siege) |
 | AstroMenace |  | [📦 midzer/astromenace](https://github.com/midzer/astromenace) |
 | Asylum |  | [📦 GMH-Code/Asylum](https://github.com/GMH-Code/Asylum) |
@@ -642,11 +638,12 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="k"></a>
 
-## K <sub>· 25</sub>
+## K <sub>· 26</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | ⭐ Kagetsu Tohya | [▶ kagetsu.pages.dev](https://kagetsu.pages.dev/) | [📦 waifwu/KageTStream](https://github.com/waifwu/KageTStream) |
+| ⭐ Kao the Kangaroo (NostalgiaRealm) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/kao/) | [📦 NostalgiaRealm/KAO-the-Kangaroo](https://github.com/NostalgiaRealm/KAO-the-Kangaroo) |
 | ⭐ Karlson | [▶ gn-math.github.io](https://gn-math.github.io/web-port/karlson/) | [📦 genizy/web-port/tree/main/karlson](https://github.com/genizy/web-port/tree/main/karlson) |
 | Karlson (2) |  | [📦 thecheetoman/KarlsonWebPort](https://github.com/thecheetoman/KarlsonWebPort) |
 | Karlson 2D | [▶ truffled.lol](https://truffled.lol/games/karlson2d/truffledkarlson2d/index.html) |  |
@@ -676,7 +673,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 32</sub>
+## L <sub>· 33</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -712,6 +709,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Luanti (Minetest) | [▶ wasmga.me](https://wasmga.me/games/luanti) | [📦 wasmga-me/luanti-wasm](https://github.com/wasmga-me/luanti-wasm) |
 | ⭐ Lugaru | [▶ loganwalkerdev.github.io](https://loganwalkerdev.github.io/lugaru-web/) | [📦 loganwalkerdev/lugaru-web](https://github.com/loganwalkerdev/lugaru-web) |
 | Luigi's Picture Poker | [▶ marcy4000.itch.io](https://marcy4000.itch.io/luigis-picture-poker) |  |
+| ⭐ Lumentera (Rust/WASM port) | [▶ lum.livive.net](https://lum.livive.net/) | [📦 jpeckenpaugh/lumentera](https://github.com/jpeckenpaugh/lumentera) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
