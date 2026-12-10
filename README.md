@@ -6,17 +6,18 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1129-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-639-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-789-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-306-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--09-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1133-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-641-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-793-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-308-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--10-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 9, 2026** · **+3 games**
+> **December 10, 2026** · **+4 games**
 
-- **Kao the Kangaroo (NostalgiaRealm)** · [Play](https://games.nostalgiarealm.com/kao/) · [Source](https://github.com/NostalgiaRealm/KAO-the-Kangaroo)
-- **Assetto Corsa (rustyAC)** · [Play](https://rustyac.com/play/app/) · [Source](https://github.com/thesupersupersigma/rustyAC)
-- **Lumentera (Rust/WASM port)** · [Play](https://lum.livive.net/) · [Source](https://github.com/jpeckenpaugh/lumentera)
+- **BLACK (BLACK Web)** · [Source](https://github.com/GuiSilva011/black-web) · Local build
+- **Civilization II: Multiplayer Gold Edition (OpenCiv2)** · [Play](https://openciv2.github.io/openciv2/) · [Source](https://github.com/openciv2/openciv2)
+- **Oxyd (re-oxyd, requires game data)** · [Play](http://www.decompile.tools/re-oxyd/) · [Source](https://github.com/VorticonCmdr/re-oxyd)
+- **Quake (Qrusty Quake)** · [Source](https://github.com/cyanbun96/qrustyquake) · Public demo unverified
 
 ## How to read this list
 
@@ -105,7 +106,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 67</sub>
+## B <sub>· 68</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -144,6 +145,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ The Binding of Isaac: Repentance | [▶ tboi.online](https://tboi.online/) | [📦 chiikabu/the-browsing-of-isaac](https://github.com/chiikabu/the-browsing-of-isaac) |
 | Biolab Disaster |  | [📦 phoboslab/high_biolab](https://github.com/phoboslab/high_biolab) |
 | ⭐ A Bite at Freddy's | [▶ gn-math.dev](https://gn-math.dev/?id=258) | [📦 freebuisness/assets/tree/main/258](https://github.com/freebuisness/assets/tree/main/258) |
+| BLACK (BLACK Web) |  | [📦 GuiSilva011/black-web](https://github.com/GuiSilva011/black-web) |
 | Black Hole Fishing |  | [📦 mynamescrax/gamesforaetheris/tree/main/blackholefishing](https://github.com/mynamescrax/gamesforaetheris/tree/main/blackholefishing) |
 | ⭐ Blast Corps (DozerEncore) | [▶ doridian.github.io](https://doridian.github.io/DozerEncore/) | [📦 Doridian/DozerEncore](https://github.com/Doridian/DozerEncore) |
 | Blobby Volley 2 |  | [📦 danielknobe/blobbyvolley2](https://github.com/danielknobe/blobbyvolley2) |
@@ -181,7 +183,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 86</sub>
+## C <sub>· 87</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -221,6 +223,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Christmas Massacre | [▶ gn-math.dev](https://gn-math.dev/?id=734) | [📦 web-ports/christmas-massacre](https://github.com/web-ports/christmas-massacre) |
 | ⭐ Chromium B.S.U. | [▶ midzer.de](https://midzer.de/wasm/chromium-bsu/) | [📦 midzer/chromium-bsu](https://github.com/midzer/chromium-bsu) |
 | Circus Linux! |  | [📦 ICTylor/circuslinux](https://github.com/ICTylor/circuslinux) |
+| ⭐ Civilization II: Multiplayer Gold Edition (OpenCiv2) | [▶ openciv2.github.io](https://openciv2.github.io/openciv2/) | [📦 openciv2/openciv2](https://github.com/openciv2/openciv2) |
 | ⭐ Class of '09 | [▶ gn-math.github.io](https://gn-math.github.io/web-port/class-of-09/) | [📦 genizy/web-port/tree/main/class-of-09](https://github.com/genizy/web-port/tree/main/class-of-09) |
 | Class of '09: The Flip Side |  | [📦 AlexBoops/TFS](https://github.com/AlexBoops/TFS) |
 | Class of '09: The Re-Up |  | [📦 AlexBoops/tru](https://github.com/AlexBoops/tru) |
@@ -851,7 +854,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 17</sub>
+## O <sub>· 18</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -872,6 +875,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | OpenTyrian |  | [📦 midzer/opentyrian](https://github.com/midzer/opentyrian) |
 | Overboard! / Shipwreckers! (RecOverboard!, requires game files) | [▶ recoverboard.pebkac.me](https://recoverboard.pebkac.me/) |  |
 | Overburden | [▶ gn-math.dev](https://gn-math.dev/?id=760) |  |
+| ⭐ Oxyd (re-oxyd, requires game data) | [▶ www.decompile.tools](http://www.decompile.tools/re-oxyd/) | [📦 VorticonCmdr/re-oxyd](https://github.com/VorticonCmdr/re-oxyd) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
@@ -957,11 +961,12 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="q"></a>
 
-## Q <sub>· 14</sub>
+## Q <sub>· 15</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | ⭐ Quake | [▶ qwasm.m-h.org.uk](https://qwasm.m-h.org.uk/) | [📦 GMH-Code/Qwasm](https://github.com/GMH-Code/Qwasm) |
+| Quake (Qrusty Quake) |  | [📦 cyanbun96/qrustyquake](https://github.com/cyanbun96/qrustyquake) |
 | Quake 2 |  | [📦 GMH-Code/Qwasm2](https://github.com/GMH-Code/Qwasm2) |
 | Quake 3 |  | [📦 lrusso/Quake3](https://github.com/lrusso/Quake3) |
 | Quake II | [▶ rgc.zone](https://rgc.zone/ports/Q2web/index.html) |  |
