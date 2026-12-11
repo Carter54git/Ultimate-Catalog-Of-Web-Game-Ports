@@ -6,18 +6,18 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1133-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-641-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-793-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-308-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--10-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1137-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-643-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-797-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-310-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 10, 2026** · **+4 games**
+> **December 12, 2026** · **+4 games**
 
-- **BLACK (BLACK Web)** · [Source](https://github.com/GuiSilva011/black-web) · Local build
-- **Civilization II: Multiplayer Gold Edition (OpenCiv2)** · [Play](https://openciv2.github.io/openciv2/) · [Source](https://github.com/openciv2/openciv2)
-- **Oxyd (re-oxyd, requires game data)** · [Play](http://www.decompile.tools/re-oxyd/) · [Source](https://github.com/VorticonCmdr/re-oxyd)
-- **Quake (Qrusty Quake)** · [Source](https://github.com/cyanbun96/qrustyquake) · Public demo unverified
+- **Hollow Knight: Silksong (30nnguyen web port)** · [Play](https://d1qh2ou2210k6v.cloudfront.net/) · [Source](https://github.com/30nnguyen/silksong-webport)
+- **RedCat Kleuter: In de Supermarkt** · [Play](https://games.nostalgiarealm.com/redcatsupermarkt/) · [Source](https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt)
+- **Dune (1992 CD edition, requires game files)** · [Source](https://github.com/Redzer88/dune-cd-web)
+- **Space Game for x64 (Canvas port)** · [Source](https://github.com/OtherShindo957/spacegamex64-web-port)
 
 ## How to read this list
 
@@ -279,7 +279,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 87</sub>
+## D <sub>· 88</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -366,6 +366,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Duke Nukem II |  | [📦 lethal-guitar/RigelEngine](https://github.com/lethal-guitar/RigelEngine) |
 | Duke: Nuclear Winter | [▶ rgc.zone](https://rgc.zone/ports/8781-duke-nwinter/run.html) |  |
 | Dumb Ways to Die (v1.6) |  | [📦 web-ports/dumb-ways-to-die](https://github.com/web-ports/dumb-ways-to-die) |
+| Dune (1992 CD edition, requires game files) |  | [📦 Redzer88/dune-cd-web](https://github.com/Redzer88/dune-cd-web) |
 | ⭐ Dune II | [▶ dune2js.com](https://dune2js.com/) | [📦 midzer/OpenDUNE](https://github.com/midzer/OpenDUNE) |
 | DUNE II TG | [▶ rgc.zone](https://rgc.zone/ports/dune2tg/index.html) |  |
 | Dungeon Keeper | [▶ dk-browser.tiiny.site](https://dk-browser.tiiny.site/) |  |
@@ -542,7 +543,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 49</sub>
+## H <sub>· 50</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -582,6 +583,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Hollow Knight (dezm0n web port) | [▶ dezm0n.itch.io](https://dezm0n.itch.io/hollow-knight-web-port) |  |
 | ⭐ Hollow Knight: Silksong | [▶ gn-math.dev](https://gn-math.dev/?id=771) | [📦 web-ports/hollow-knight-silksong](https://github.com/web-ports/hollow-knight-silksong) |
 | Hollow Knight: Silksong (2) |  | [📦 webporting/Hollow-Knight-Silksong](https://github.com/webporting/Hollow-Knight-Silksong) |
+| ⭐ Hollow Knight: Silksong (30nnguyen web port) | [▶ d1qh2ou2210k6v.cloudfront.net](https://d1qh2ou2210k6v.cloudfront.net/) | [📦 30nnguyen/silksong-webport](https://github.com/30nnguyen/silksong-webport) |
 | ⭐ Homeworld | [▶ gardens-of-kadesh.gitlab.io](https://gardens-of-kadesh.gitlab.io/gardens-of-kadesh/) | [📦 GardensOfKadesh/Homeworld](https://github.com/GardensOfKadesh/Homeworld) |
 | Horse Magnifier |  | [📦 AlexBoops/horse-magnifier-port](https://github.com/AlexBoops/horse-magnifier-port) |
 | Horsey Game |  | [📦 woahhcrackers/HorseyGameWeb](https://github.com/woahhcrackers/HorseyGameWeb) |
@@ -985,7 +987,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 44</sub>
+## R <sub>· 45</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1007,6 +1009,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ RE:RUN | [▶ gn-math.dev](https://gn-math.dev/?id=260) | [📦 aukak/RE-RUN](https://github.com/aukak/RE-RUN) |
 | Rec Room |  | [📦 98corbins](https://github.com/98corbins) |
 | Red Stone Online (redstone-js) |  | [📦 LostMyCode/redstone-js](https://github.com/LostMyCode/redstone-js) |
+| ⭐ RedCat Kleuter: In de Supermarkt | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/redcatsupermarkt/) | [📦 NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt](https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt) |
 | RedCat's Razende Rekenrace |  | [📦 berobloom/redcat-rrr-re](https://github.com/berobloom/redcat-rrr-re) |
 | Redneck Rampage | [▶ rgc.zone](https://rgc.zone/ports/redneckrweb/run.html) |  |
 | Redneck Rampage: Rides Again | [▶ rgc.zone](https://rgc.zone/ports/rrridesagain/run.html) |  |
@@ -1038,7 +1041,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 162</sub>
+## S <sub>· 163</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1134,6 +1137,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | SonicManiaPlusWebPort |  | [📦 burnedpopcorn/SonicManiaPlusWebPort](https://github.com/burnedpopcorn/SonicManiaPlusWebPort) |
 | ⭐ Soul of Darkness | [▶ jubayer-cmd.github.io](https://jubayer-cmd.github.io/sod-web-port/play/) | [📦 Jubayer-cmd/sod-web-port](https://github.com/Jubayer-cmd/sod-web-port) |
 | Space Cadet |  | [📦 k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball) |
+| Space Game for x64 (Canvas port) |  | [📦 OtherShindo957/spacegamex64-web-port](https://github.com/OtherShindo957/spacegamex64-web-port) |
 | Space Rangers: Quests | [▶ spacerangers.gitlab.io](https://spacerangers.gitlab.io/) |  |
 | ⭐ Space Station 13 (ss13.live) | [▶ ss13.live](https://ss13.live) | [📦 Greytide-inc/ss13.live](https://github.com/Greytide-inc/ss13.live) |
 | ⭐ Space Trader (Space Peddlers of SPLORR!!) | [▶ playdeezgames.github.io](https://playdeezgames.github.io/space-peddlers-of-splorr/) | [📦 playdeezgames/space-peddlers-of-splorr](https://github.com/playdeezgames/space-peddlers-of-splorr) |
