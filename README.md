@@ -6,18 +6,21 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1137-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-643-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-797-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-310-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1144-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-650-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-804-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-317-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 12, 2026** · **+4 games**
+> **December 12, 2026** · **+7 games**
 
-- **Hollow Knight: Silksong (30nnguyen web port)** · [Play](https://d1qh2ou2210k6v.cloudfront.net/) · [Source](https://github.com/30nnguyen/silksong-webport)
-- **RedCat Kleuter: In de Supermarkt** · [Play](https://games.nostalgiarealm.com/redcatsupermarkt/) · [Source](https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt)
-- **Dune (1992 CD edition, requires game files)** · [Source](https://github.com/Redzer88/dune-cd-web)
-- **Space Game for x64 (Canvas port)** · [Source](https://github.com/OtherShindo957/spacegamex64-web-port)
+- **Lemmings 2: The Tribes (requires game files)** · [Play](http://www.decompile.tools/re-lemmings2/) · [Source](https://github.com/VorticonCmdr/re-lemmings2)
+- **Fish Fillets (Fish Fillets 4ever)** · [Play](https://fishfillets.net/) · [Source](https://github.com/ff4e/ff4e.github.io)
+- **Alex Builds His Farm (Playmobil)** · [Play](https://games.nostalgiarealm.com/playmobil_alex/) · [Source](https://github.com/NostalgiaRealm/Alex-Builds-His-Farm)
+- **Critical Mass (Macintosh)** · [Play](https://yqnn.github.io/critical-mass-web-port/) · [Source](https://github.com/Yqnn/critical-mass-web-port)
+- **Jewelbox (Macintosh)** · [Play](https://yqnn.github.io/jewelbox-web-port/) · [Source](https://github.com/Yqnn/jewelbox-web-port)
+- **Shanghai 2.0 (Macintosh)** · [Play](https://yqnn.github.io/shanghai-web-port/) · [Source](https://github.com/Yqnn/shanghai-web-port)
+- **Tetris Max (Macintosh)** · [Play](https://yqnn.github.io/tetris-max-web-port/) · [Source](https://github.com/Yqnn/tetris-max-web-port)
 
 ## How to read this list
 
@@ -55,7 +58,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 42</sub>
+## A <sub>· 43</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -65,6 +68,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | The Ace of Penguins (ace-online) |  | [📦 wooky/ace-online](https://github.com/wooky/ace-online) |
 | Ages of Conflict | [▶ wasm.rip](https://wasm.rip/files/aoc/index.html) |  |
 | Albion |  | [📦 IS4Code/Albion](https://github.com/IS4Code/Albion) |
+| ⭐ Alex Builds His Farm (Playmobil) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/playmobil_alex/) | [📦 NostalgiaRealm/Alex-Builds-His-Farm](https://github.com/NostalgiaRealm/Alex-Builds-His-Farm) |
 | ⭐ Alley Cat | [▶ petarov.github.io](https://petarov.github.io/alleycat.exe/) | [📦 petarov/alleycat.exe](https://github.com/petarov/alleycat.exe) |
 | Alone in the Dark (aitd) |  | [📦 xesf/aitd](https://github.com/xesf/aitd) |
 | ⭐ Amanda The Adventurer | [▶ gn-math.github.io](https://gn-math.github.io/web-port/amanda-the-adventurer/) | [📦 genizy/web-port/tree/main/amanda-the-adventurer](https://github.com/genizy/web-port/tree/main/amanda-the-adventurer) |
@@ -183,7 +187,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 87</sub>
+## C <sub>· 88</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -259,6 +263,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Createrria | [▶ nomadic-ua.itch.io](https://nomadic-ua.itch.io/createrria) |  |
 | ⭐ Cripple Smash | [▶ atkins.github.io](https://atkins.github.io/cripple-smash/) | [📦 atkins/cripple-smash](https://github.com/atkins/cripple-smash) |
 | Crisis Core: Final Fantasy VII | [▶ crisiscorefinalfantasy7.online](https://crisiscorefinalfantasy7.online/) |  |
+| ⭐ Critical Mass (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/critical-mass-web-port/) | [📦 Yqnn/critical-mass-web-port](https://github.com/Yqnn/critical-mass-web-port) |
 | ⭐ Cro-Mag Rally | [▶ midzer.de](https://midzer.de/wasm/cromagrally/) | [📦 midzer/CroMagRally](https://github.com/midzer/CroMagRally) |
 | Cross Hermit: Welcome to the Farthest (OpenCrossHermit) |  | [📦 freeze-man-1/OpenCrossHermit](https://github.com/freeze-man-1/OpenCrossHermit) |
 | ⭐ Cruelty Squad | [▶ gn-math.dev](https://gn-math.dev/?id=825) | [📦 imt00dizzy/cruelty-squad](https://github.com/imt00dizzy/cruelty-squad) |
@@ -395,7 +400,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 71</sub>
+## F <sub>· 72</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -427,6 +432,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | FIFA Street 2 | [▶ fifastreet2.fun](https://fifastreet2.fun/) |  |
 | ⭐ Fih | [▶ gn-math.dev](https://gn-math.dev/?id=797) | [📦 InsayneBoko/fih-port/tree/main/port](https://github.com/InsayneBoko/fih-port/tree/main/port) |
 | ⭐ FISH | [▶ gn-math.dev](https://gn-math.dev/?id=761) | [📦 web-ports/fish](https://github.com/web-ports/fish) |
+| ⭐ Fish Fillets (Fish Fillets 4ever) | [▶ fishfillets.net](https://fishfillets.net/) | [📦 ff4e/ff4e.github.io](https://github.com/ff4e/ff4e.github.io) |
 | Five Nighs at Epstein's |  | [📦 web-ports/fnae](https://github.com/web-ports/fnae) |
 | Five Nights at Candy's | [▶ gn-math.dev](https://gn-math.dev/?id=503) |  |
 | Five Nights at Candy's 1 |  | [📦 web-ports/fnac/tree/main/1](https://github.com/web-ports/fnac/tree/main/1) |
@@ -622,7 +628,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="j"></a>
 
-## J <sub>· 12</sub>
+## J <sub>· 13</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -633,6 +639,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Jeffrey Epstein Basics In Education And Kidnapping | [▶ gn-math.dev](https://gn-math.dev/?id=751) | [📦 bubbls/ports/tree/main/jeffrey-epsteins-basics-in-education-and-kidnapping](https://github.com/bubbls/ports/tree/main/jeffrey-epsteins-basics-in-education-and-kidnapping) |
 | ⭐ Jelly Drift | [▶ gn-math.github.io](https://gn-math.github.io/web-port/jelly-drift/) | [📦 genizy/web-port/tree/main/jelly-drift](https://github.com/genizy/web-port/tree/main/jelly-drift) |
 | JENNY |  | [📦 MRVAPORWAVE25/JennyGameFiles](https://github.com/MRVAPORWAVE25/JennyGameFiles) |
+| ⭐ Jewelbox (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/jewelbox-web-port/) | [📦 Yqnn/jewelbox-web-port](https://github.com/Yqnn/jewelbox-web-port) |
 | JS-DOS |  | [📦 js-dos](https://github.com/js-dos/) |
 | Jumbo Mario | [▶ gn-math.dev](https://gn-math.dev/?id=712) |  |
 | Jump 'n Bump |  | [📦 midzer/jumpnbump](https://github.com/midzer/jumpnbump) |
@@ -678,7 +685,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 33</sub>
+## L <sub>· 34</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -700,6 +707,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ LEGO Star Wars: The Video Game | [▶ down1oads.github.io](https://down1oads.github.io/LSWWEB/) | [📦 Down1oads/LSWWEB](https://github.com/Down1oads/LSWWEB) |
 | LEGOLAND (1999) |  | [📦 facundosterzerforino/legoland-port](https://github.com/facundosterzerforino/legoland-port) |
 | Lemmings (ohmylemmings) |  | [📦 edwardkim/ohmylemmings](https://github.com/edwardkim/ohmylemmings) |
+| ⭐ Lemmings 2: The Tribes (requires game files) | [▶ www.decompile.tools](http://www.decompile.tools/re-lemmings2/) | [📦 VorticonCmdr/re-lemmings2](https://github.com/VorticonCmdr/re-lemmings2) |
 | Lenin: First Blood | [▶ rgc.zone](https://rgc.zone/ports/8770-blood-lenin/run.html) |  |
 | ⭐ Lethal Ape | [▶ gn-math.dev](https://gn-math.dev/?id=793) | [📦 web-ports/lethal-ape](https://github.com/web-ports/lethal-ape) |
 | Lethal Company | [▶ wasm.rip](https://wasm.rip/files/lethal/index.html) |  |
@@ -1041,7 +1049,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 163</sub>
+## S <sub>· 164</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1069,6 +1077,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Shadow Warrior | [▶ rgc.zone](https://rgc.zone/ports/8775-swarrior/run.html) | [📦 midzer/jfsw](https://github.com/midzer/jfsw) |
 | Shadow Warrior: Twin Dragon | [▶ rgc.zone](https://rgc.zone/ports/8787-sw-twindragon/run.html) |  |
 | Shadow Warrior: Wanton Destruction | [▶ rgc.zone](https://rgc.zone/ports/8788-sw-wanton/run.html) |  |
+| ⭐ Shanghai 2.0 (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/shanghai-web-port/) | [📦 Yqnn/shanghai-web-port](https://github.com/Yqnn/shanghai-web-port) |
 | ⭐ Shenmue I & II (New Yokosuka) | [▶ www.newyokosuka.com](https://www.newyokosuka.com/) | [📦 brynnb/new-yokosuka](https://github.com/brynnb/new-yokosuka) |
 | ⭐ Shift at Midnight | [▶ gn-math.dev](https://gn-math.dev/?id=721) | [📦 webporting/Shift-At-Midnight](https://github.com/webporting/Shift-At-Midnight) |
 | Shift at Midnight |  | [📦 slqntdevss/ShiftAtMidnightPort](https://github.com/slqntdevss/ShiftAtMidnightPort) |
@@ -1213,7 +1222,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 44</sub>
+## T <sub>· 45</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1226,6 +1235,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Tenchu: Shinobi Gaisen |  | [📦 Fuuzetsu/tenchu-shinobi-gaisen-pc](https://github.com/Fuuzetsu/tenchu-shinobi-gaisen-pc) |
 | ⭐ Tennis Game | [▶ kyleschichl0x16.github.io](https://kyleschichl0x16.github.io/tennis-online/) | [📦 KyleSchichl0x16/tennis-online](https://github.com/KyleSchichl0x16/tennis-online) |
 | Terraria (3) | [▶ playterraria.lol](https://playterraria.lol/) |  |
+| ⭐ Tetris Max (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/tetris-max-web-port/) | [📦 Yqnn/tetris-max-web-port](https://github.com/Yqnn/tetris-max-web-port) |
 | Tony Hawk's Pro Skater (thps1-web-port) |  | [📦 nascarfan03/thps1-web-port](https://github.com/nascarfan03/thps1-web-port) |
 | Tony Hawk's Pro Skater 3 | [▶ tonyhawkpro3.online](https://tonyhawkpro3.online/) |  |
 | Tony Hawk's Underground 2 | [▶ tonyhawksunderground2.online](https://tonyhawksunderground2.online/) |  |
