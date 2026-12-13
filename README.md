@@ -6,21 +6,16 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1144-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-650-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-804-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-317-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--12-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1146-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-651-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-806-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-318-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--13-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 12, 2026** · **+7 games**
+> **December 13, 2026** · **+2 games**
 
-- **Lemmings 2: The Tribes (requires game files)** · [Play](http://www.decompile.tools/re-lemmings2/) · [Source](https://github.com/VorticonCmdr/re-lemmings2)
-- **Fish Fillets (Fish Fillets 4ever)** · [Play](https://fishfillets.net/) · [Source](https://github.com/ff4e/ff4e.github.io)
-- **Alex Builds His Farm (Playmobil)** · [Play](https://games.nostalgiarealm.com/playmobil_alex/) · [Source](https://github.com/NostalgiaRealm/Alex-Builds-His-Farm)
-- **Critical Mass (Macintosh)** · [Play](https://yqnn.github.io/critical-mass-web-port/) · [Source](https://github.com/Yqnn/critical-mass-web-port)
-- **Jewelbox (Macintosh)** · [Play](https://yqnn.github.io/jewelbox-web-port/) · [Source](https://github.com/Yqnn/jewelbox-web-port)
-- **Shanghai 2.0 (Macintosh)** · [Play](https://yqnn.github.io/shanghai-web-port/) · [Source](https://github.com/Yqnn/shanghai-web-port)
-- **Tetris Max (Macintosh)** · [Play](https://yqnn.github.io/tetris-max-web-port/) · [Source](https://github.com/Yqnn/tetris-max-web-port)
+- **Command & Conquer: Generals - Zero Hour (GeneralsX for Web)** · [Play](https://generals.fadilabib.com/) · [Source](https://github.com/fadi-labib/generals-dx8wasm)
+- **IZMIR (WebGPU/WebGL2 port)** · [Source](https://github.com/idgmatrix/IZMIR-web)
 
 ## How to read this list
 
@@ -187,7 +182,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 88</sub>
+## C <sub>· 89</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -239,6 +234,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Clustertruck | [▶ wasm.rip](https://wasm.rip/files/ClusterTruck/clustertruck.html) | [📦 wasmdotrip/Clustertruck-Port](https://github.com/wasmdotrip/Clustertruck-Port) |
 | Command & Conquer |  | [📦 midzer/Vanilla-Conquer](https://github.com/midzer/Vanilla-Conquer) |
 | Command & Conquer: Generals (wasm.com.br) | [▶ generals.wasm.com.br](https://generals.wasm.com.br/) |  |
+| ⭐ Command & Conquer: Generals - Zero Hour (GeneralsX for Web) | [▶ generals.fadilabib.com](https://generals.fadilabib.com/) | [📦 fadi-labib/generals-dx8wasm](https://github.com/fadi-labib/generals-dx8wasm) |
 | ⭐ Command & Conquer: Generals Zero Hour | [▶ generals.wasm.ltd](https://generals.wasm.ltd) | [📦 origami-ltd/wasm-generals](https://github.com/origami-ltd/wasm-generals) |
 | Command & Conquer: Red Alert 2 | [▶ chronodivide.com](https://chronodivide.com/) |  |
 | ⭐ Command & Conquer: Renegade (Open Commando) | [▶ open-commando.netanelgilad.workers.dev](https://open-commando.netanelgilad.workers.dev) | [📦 netanelgilad/open-commando](https://github.com/netanelgilad/open-commando) |
@@ -608,7 +604,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="i"></a>
 
-## I <sub>· 11</sub>
+## I <sub>· 12</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -623,6 +619,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Invasiones | [▶ luciavmf.github.io](https://luciavmf.github.io/invasiones-web/) | [📦 luciavmf/invasiones-web](https://github.com/luciavmf/invasiones-web) |
 | ⭐ Iron Lung | [▶ gn-math.dev](https://gn-math.dev/?id=705) | [📦 web-ports/iron-lung](https://github.com/web-ports/iron-lung) |
 | IS THAT A GUBBY? |  | [📦 xxskidxx69420-ai/isthatagubbywebportheh](https://github.com/xxskidxx69420-ai/isthatagubbywebportheh) |
+| IZMIR (WebGPU/WebGL2 port) |  | [📦 idgmatrix/IZMIR-web](https://github.com/idgmatrix/IZMIR-web) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
