@@ -6,16 +6,16 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1146-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-651-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-806-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-318-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--13-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1148-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-653-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-808-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-320-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--14-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 13, 2026** · **+2 games**
+> **December 14, 2026** · **+2 games**
 
-- **Command & Conquer: Generals - Zero Hour (GeneralsX for Web)** · [Play](https://generals.fadilabib.com/) · [Source](https://github.com/fadi-labib/generals-dx8wasm)
-- **IZMIR (WebGPU/WebGL2 port)** · [Source](https://github.com/idgmatrix/IZMIR-web)
+- **Frozen Fruits (Frozen Fruits WASM)** · [Play](http://tmbpeter.com/FrozenFruitsWasm/) · [Source](https://github.com/Smart123s/FrozenFruitsWasm)
+- **OPEN WORLD (Game Boy web port)** · [Play](https://open-world.win/) · [Source](https://github.com/bradflaugher/open-world-web)
 
 ## How to read this list
 
@@ -396,7 +396,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 72</sub>
+## F <sub>· 73</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -469,6 +469,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ FreeRCT (PlayChive) | [▶ playchive.ir](https://playchive.ir/freerct.html) | [📦 MahanKenway/PlayChive/blob/main/freerct.html](https://github.com/MahanKenway/PlayChive/blob/main/freerct.html) |
 | Freeserf |  | [📦 midzer/freeserf](https://github.com/midzer/freeserf) |
 | FreeSiege |  | [📦 midzer/freesiege](https://github.com/midzer/freesiege) |
+| ⭐ Frozen Fruits (Frozen Fruits WASM) | [▶ tmbpeter.com](http://tmbpeter.com/FrozenFruitsWasm/) | [📦 Smart123s/FrozenFruitsWasm](https://github.com/Smart123s/FrozenFruitsWasm) |
 | ⭐ Fundamental Paper Novel | [▶ gn-math.dev](https://gn-math.dev/?id=746) | [📦 bubbls/ports/tree/main/fpn-FULLY_RECRAFTED-web](https://github.com/bubbls/ports/tree/main/fpn-FULLY_RECRAFTED-web) |
 | Fungiman |  | [📦 GrassPorts/Fungiman](https://github.com/GrassPorts/Fungiman) |
 | Fused 240 | [▶ gn-math.dev](https://gn-math.dev/?id=722) |  |
@@ -861,7 +862,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 18</sub>
+## O <sub>· 19</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -876,6 +877,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Oneshot: World Machine Edition | [▶ wasm.rip](https://wasm.rip/files/oneshot-wme/index.html) | [📦 MercuryWorkshop/webshot](https://github.com/MercuryWorkshop/webshot) |
 | Open Golf |  | [📦 mgerdes/Open-Golf](https://github.com/mgerdes/Open-Golf) |
 | Open Sonic | [▶ clarkeadg.github.io](https://clarkeadg.github.io/opensonic-js/) |  |
+| ⭐ OPEN WORLD (Game Boy web port) | [▶ open-world.win](https://open-world.win/) | [📦 bradflaugher/open-world-web](https://github.com/bradflaugher/open-world-web) |
 | OpenFodder |  | [📦 OpenFodder/openfodder](https://github.com/OpenFodder/openfodder) |
 | ⭐ OpenTTD | [▶ openttdonline.com](https://openttdonline.com/play/) | [📦 OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) |
 | OpenTTD (OpenTTD Online) |  | [📦 swords02/openttd-online](https://github.com/swords02/openttd-online) |
