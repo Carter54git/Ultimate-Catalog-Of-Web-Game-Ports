@@ -6,16 +6,18 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1148-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-653-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-808-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-320-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--14-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1152-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-656-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-812-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-323-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--14-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 14, 2026** · **+2 games**
+> **December 14, 2026** · **+4 games**
 
-- **Frozen Fruits (Frozen Fruits WASM)** · [Play](http://tmbpeter.com/FrozenFruitsWasm/) · [Source](https://github.com/Smart123s/FrozenFruitsWasm)
-- **OPEN WORLD (Game Boy web port)** · [Play](https://open-world.win/) · [Source](https://github.com/bradflaugher/open-world-web)
+- **IMA Traveller (SDL2 web port)** · [Play](https://erik-larsen.github.io/ima-traveller-sdl2-gles2/) · [Source](https://github.com/erik-larsen/ima-traveller-sdl2-gles2)
+- **LinCity-NG (WebAssembly port)** · [Source](https://github.com/jsckdao/lincity-ng-web)
+- **Oolite (WebGL port)** · [Play](https://antonvtr.github.io/oolite-browser/) · [Source](https://github.com/AntonVTR/oolite-browser)
+- **Warcraft III (OpenRealm mobile web build, requires game files)** · [Play](https://superoles-red.github.io/warcraft3-mobile-web/) · [Source](https://github.com/superoles-red/warcraft3-mobile-web)
 
 ## How to read this list
 
@@ -605,7 +607,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="i"></a>
 
-## I <sub>· 12</sub>
+## I <sub>· 13</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -613,6 +615,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | I Spoke to God |  | [📦 degloved-net/i-spoke-to-god](https://github.com/degloved-net/i-spoke-to-god) |
 | I Wanna Be The Guy | [▶ gn-math.dev](https://gn-math.dev/?id=834) |  |
 | Ignition |  | [📦 xesf/ignition](https://github.com/xesf/ignition) |
+| ⭐ IMA Traveller (SDL2 web port) | [▶ erik-larsen.github.io](https://erik-larsen.github.io/ima-traveller-sdl2-gles2/) | [📦 erik-larsen/ima-traveller-sdl2-gles2](https://github.com/erik-larsen/ima-traveller-sdl2-gles2) |
 | ⭐ In Stars and Time | [▶ gn-math.dev](https://gn-math.dev/?id=667) | [📦 Reeyuki/InStarsAndTime](https://github.com/Reeyuki/InStarsAndTime) |
 | In Stars and Time (2) |  | [📦 web-ports/in-stars-and-time](https://github.com/web-ports/in-stars-and-time) |
 | Incubation: Time Is Running Out (Remake) |  | [📦 n0madic/IncubationRemake](https://github.com/n0madic/IncubationRemake) |
@@ -683,7 +686,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 34</sub>
+## L <sub>· 35</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -711,6 +714,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Lethal Company | [▶ wasm.rip](https://wasm.rip/files/lethal/index.html) |  |
 | Li-Ri |  | [📦 midzer/Li-Ri](https://github.com/midzer/Li-Ri) |
 | Limbo | [▶ truffled.lol](https://truffled.lol/games/limbo/index.html) |  |
+| LinCity-NG (WebAssembly port) |  | [📦 jsckdao/lincity-ng-web](https://github.com/jsckdao/lincity-ng-web) |
 | Lionheart (lionheart-web) |  | [📦 ray77/lionheart-web](https://github.com/ray77/lionheart-web) |
 | Liquidator 3D | [▶ rgc.zone](https://rgc.zone/ports/8778-liquidator/run.html) |  |
 | Little Big Adventure 2 |  | [📦 LBALab/lba2remake](https://github.com/LBALab/lba2remake) |
@@ -862,7 +866,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 19</sub>
+## O <sub>· 20</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -875,6 +879,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | One Potion Please! |  | [📦 ajtabjs/onepotionplease](https://github.com/ajtabjs/onepotionplease) |
 | ⭐ Oneshot (Legacy) | [▶ gn-math.dev](https://gn-math.dev/?id=622) | [📦 67-Factory/oneshotthing](https://github.com/67-Factory/oneshotthing) |
 | ⭐ Oneshot: World Machine Edition | [▶ wasm.rip](https://wasm.rip/files/oneshot-wme/index.html) | [📦 MercuryWorkshop/webshot](https://github.com/MercuryWorkshop/webshot) |
+| ⭐ Oolite (WebGL port) | [▶ antonvtr.github.io](https://antonvtr.github.io/oolite-browser/) | [📦 AntonVTR/oolite-browser](https://github.com/AntonVTR/oolite-browser) |
 | Open Golf |  | [📦 mgerdes/Open-Golf](https://github.com/mgerdes/Open-Golf) |
 | Open Sonic | [▶ clarkeadg.github.io](https://clarkeadg.github.io/opensonic-js/) |  |
 | ⭐ OPEN WORLD (Game Boy web port) | [▶ open-world.win](https://open-world.win/) | [📦 bradflaugher/open-world-web](https://github.com/bradflaugher/open-world-web) |
@@ -1329,12 +1334,13 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="w"></a>
 
-## W <sub>· 37</sub>
+## W <sub>· 38</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | WadCMD | [▶ wadcmd.com](https://wadcmd.com/) |  |
 | Warcraft II (Wargus) | [▶ rgc.zone](https://rgc.zone/ports/Warcraft2web/index.html) |  |
+| ⭐ Warcraft III (OpenRealm mobile web build, requires game files) | [▶ superoles-red.github.io](https://superoles-red.github.io/warcraft3-mobile-web/) | [📦 superoles-red/warcraft3-mobile-web](https://github.com/superoles-red/warcraft3-mobile-web) |
 | Warcraft III: Reign of Chaos / The Frozen Throne (wc3-wasm) |  | [📦 rgnv/wc3-wasm](https://github.com/rgnv/wc3-wasm) |
 | ⭐ Wario Land 3 (WarioLand3Recomp) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/WarioLand3Recomp/) | [📦 GameRecomp/WarioLand3Recomp](https://github.com/GameRecomp/WarioLand3Recomp) |
 | The Warriors | [▶ thewarriors.online](https://thewarriors.online/) |  |
