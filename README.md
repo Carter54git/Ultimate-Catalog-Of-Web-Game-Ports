@@ -6,18 +6,17 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1152-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-656-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-812-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-323-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--14-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1155-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-659-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-815-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-326-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--15-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 14, 2026** · **+4 games**
+> **December 15, 2026** · **+3 games**
 
-- **IMA Traveller (SDL2 web port)** · [Play](https://erik-larsen.github.io/ima-traveller-sdl2-gles2/) · [Source](https://github.com/erik-larsen/ima-traveller-sdl2-gles2)
-- **LinCity-NG (WebAssembly port)** · [Source](https://github.com/jsckdao/lincity-ng-web)
-- **Oolite (WebGL port)** · [Play](https://antonvtr.github.io/oolite-browser/) · [Source](https://github.com/AntonVTR/oolite-browser)
-- **Warcraft III (OpenRealm mobile web build, requires game files)** · [Play](https://superoles-red.github.io/warcraft3-mobile-web/) · [Source](https://github.com/superoles-red/warcraft3-mobile-web)
+- **Sonic 1 Forever (ForeverWebApps)** · [Play](https://foreverwebapps.github.io/s1f-web/) · [Source](https://github.com/ForeverWebApps/s1f-web)
+- **Sonic 2 Absolute (ForeverWebApps)** · [Play](https://foreverwebapps.github.io/s2a-web/) · [Source](https://github.com/ForeverWebApps/s2a-web)
+- **Geometry Dash 2.2 (Geometry Web Dash)** · [Play](https://geometryweb.me/) · [Source](https://github.com/skornuta/geometry-web-dash)
 
 ## How to read this list
 
@@ -480,7 +479,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 59</sub>
+## G <sub>· 60</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -497,6 +496,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Geometry Dash | [▶ gn-math.dev](https://gn-math.dev/?id=785) | [📦 AlexBoops/geometry-dash-webport](https://github.com/AlexBoops/geometry-dash-webport) |
 | ⭐ Geometry Dash (Ale7208) | [▶ gd-webport.pages.dev](https://gd-webport.pages.dev/) | [📦 Ale7208/Geometry-Dash-webport](https://github.com/Ale7208/Geometry-Dash-webport) |
 | ⭐ Geometry Dash (Web Dashers) | [▶ web-dashers.github.io](https://web-dashers.github.io/) | [📦 web-dashers/web-dashers.github.io](https://github.com/web-dashers/web-dashers.github.io) |
+| ⭐ Geometry Dash 2.2 (Geometry Web Dash) | [▶ geometryweb.me](https://geometryweb.me/) | [📦 skornuta/geometry-web-dash](https://github.com/skornuta/geometry-web-dash) |
 | ⭐ Getting Over It | [▶ gn-math.github.io](https://gn-math.github.io/web-port/getting-over-it/) | [📦 genizy/web-port/tree/main/getting-over-it](https://github.com/genizy/web-port/tree/main/getting-over-it) |
 | Getting Over It with Bennett Foddy | [▶ gn-math.dev](https://gn-math.dev/?id=557) |  |
 | Gilbert and the doors |  | [📦 midzer/gilbert](https://github.com/midzer/gilbert) |
@@ -1053,7 +1053,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 164</sub>
+## S <sub>· 166</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1126,6 +1126,8 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Something |  | [📦 gays-studio/something-web](https://github.com/gays-studio/something-web) |
 | Something (2) |  | [📦 googoogoob/SomethingWebPort](https://github.com/googoogoob/SomethingWebPort) |
 | Something (3) |  | [📦 BestSpark687090/bestspark-web-ports/tree/main/actual-something](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/actual-something) |
+| ⭐ Sonic 1 Forever (ForeverWebApps) | [▶ foreverwebapps.github.io](https://foreverwebapps.github.io/s1f-web/) | [📦 ForeverWebApps/s1f-web](https://github.com/ForeverWebApps/s1f-web) |
+| ⭐ Sonic 2 Absolute (ForeverWebApps) | [▶ foreverwebapps.github.io](https://foreverwebapps.github.io/s2a-web/) | [📦 ForeverWebApps/s2a-web](https://github.com/ForeverWebApps/s2a-web) |
 | Sonic 3 A.I.R. |  | [📦 Eukaryot/sonic3air](https://github.com/Eukaryot/sonic3air) |
 | ⭐ Sonic CD | [▶ gn-math.dev](https://gn-math.dev/?id=589) | [📦 TWS2401/Sonic-CD-WASM](https://github.com/TWS2401/Sonic-CD-WASM) |
 | Sonic CD (Sonic-CD-WASM) | [▶ tws2401.github.io](https://tws2401.github.io/Sonic-CD-WASM/) |  |
