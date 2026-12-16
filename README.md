@@ -6,16 +6,23 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1157-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-660-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-817-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-327-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--16-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1166-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-667-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-826-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-334-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--16-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 16, 2026** · **+2 games**
+> **December 16, 2026** · **+9 games**
 
-- **DOOM (GD-DOOM)** · [Play](https://m45sci.xyz/u/dist/GD-DOOM/) · [Source](https://github.com/M45-Software/GD-DOOM)
-- **Dynasty Warriors 5: Empires (WebGPU build)** · [Source](https://github.com/awest813/dwempires-recomp)
+- **Autobahn Raser III (NostalgiaRealm)** · [Play](https://games.nostalgiarealm.com/autobahnraser3/) · [Source](https://github.com/NostalgiaRealm/Autobahn-Raser-III)
+- **Bear in the Big Blue House: Bear's Sense of Adventure** · [Play](https://games.nostalgiarealm.com/bearssenseofadventure/) · [Source](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure)
+- **Barbie Paardrijclub (NostalgiaRealm)** · [Play](https://games.nostalgiarealm.com/barbiepaardrijclub/) · [Source](https://github.com/NostalgiaRealm/Barbie-Paardrijclub)
+- **Brick Blaster (C/raylib preview)** · [Play](https://konsomejona.github.io/brickblaster-c/) · [Source](https://github.com/KonsomeJona/brickblaster-c)
+- **Metal Gear Solid: Integral (mgs1port, pre-alpha)** · [Source](https://github.com/Otacon-spec/mgs1port)
+- **MultiHero 0.96 (Web Port)** · [Play](https://richardyusan.github.io/multihero-web/) · [Source](https://github.com/richardyusan/multihero-web)
+- **Seven Kingdoms: Ancient Adversaries (7kaa-web)** · [Play](https://redlocomotive.itch.io/seven-kingdoms-ancient-adversaries) · [Source](https://github.com/redLocomotive/7kaa-web)
+- **Touhou 8: Imperishable Night (th08-rs, requires game files)** · [Play](https://kauri-off.github.io/th08-rs/) · [Source](https://github.com/kauri-off/th08-rs)
+- **Tyrian 2000 (OpenTyrian2000 PWA, requires game files)** · [Source](https://github.com/InvicTooth/opentyrian2000-pwa)
 
 ## How to read this list
 
@@ -53,7 +60,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 43</sub>
+## A <sub>· 44</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -98,6 +105,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Asylum |  | [📦 GMH-Code/Asylum](https://github.com/GMH-Code/Asylum) |
 | ⭐ Atlantis: The Lost Tales | [▶ ripleyxlr8.github.io](https://ripleyxlr8.github.io/atlantis-native/) | [📦 ripleyXLR8/atlantis-native](https://github.com/ripleyXLR8/atlantis-native) |
 | Atomiks |  | [📦 midzer/atomiks](https://github.com/midzer/atomiks) |
+| ⭐ Autobahn Raser III (NostalgiaRealm) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/autobahnraser3/) | [📦 NostalgiaRealm/Autobahn-Raser-III](https://github.com/NostalgiaRealm/Autobahn-Raser-III) |
 | AXIS (2005) |  | [📦 reikop/axis-web](https://github.com/reikop/axis-web) |
 | Azimuth |  | [📦 midzer/azimuth](https://github.com/midzer/azimuth) |
 
@@ -105,7 +113,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 68</sub>
+## B <sub>· 71</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -120,6 +128,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Baldi's Basics: Minus 3 |  | [📦 aukak/-3](https://github.com/aukak/-3) |
 | Ballerburg SDL | [▶ baller.tuxfamily.org](https://baller.tuxfamily.org/) |  |
 | Banished (unbanished) |  | [📦 tanepiper/unbanished](https://github.com/tanepiper/unbanished) |
+| ⭐ Barbie Paardrijclub (NostalgiaRealm) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/barbiepaardrijclub/) | [📦 NostalgiaRealm/Barbie-Paardrijclub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub) |
 | Barnyard (BarnyardWeb) |  | [📦 TaronJar/BarnyardWeb](https://github.com/TaronJar/BarnyardWeb) |
 | Bat to Bed Demo |  | [📦 gays-studio/BatToBed-DEMO-webport](https://github.com/gays-studio/BatToBed-DEMO-webport) |
 | Bat to the Heavens |  | [📦 gays-studio/bat-to-the-heavens](https://github.com/gays-studio/bat-to-the-heavens) |
@@ -127,6 +136,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Battle Stadium D.O.N | [▶ battlestadium.online](https://battlestadium.online/) |  |
 | BattleTanx (Source64) | [▶ source64.dev](https://source64.dev/) |  |
 | BattleTanx: Global Assault (Source64) | [▶ source64.dev](https://source64.dev/) |  |
+| ⭐ Bear in the Big Blue House: Bear's Sense of Adventure | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/bearssenseofadventure/) | [📦 NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure) |
 | Beat Banger |  | [📦 ajtabjs/bbport](https://github.com/ajtabjs/bbport) |
 | Beatblock | [▶ gn-math.dev](https://gn-math.dev/?id=787) |  |
 | Beatblock | [▶ wasm.rip](https://wasm.rip/files/beatblock/index.html) |  |
@@ -163,6 +173,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | breadbb/genizy |  | [📦 genizy](https://github.com/genizy) |
 | BreakHack |  | [📦 midzer/breakhack](https://github.com/midzer/breakhack) |
 | ⭐ Brian Lara International Cricket 2007 | [▶ games.mickykharbanda.com](https://games.mickykharbanda.com/brian-lara/play/) | [📦 mickykharbanda/brian-lara-2007-browser](https://github.com/mickykharbanda/brian-lara-2007-browser) |
+| ⭐ Brick Blaster (C/raylib preview) | [▶ konsomejona.github.io](https://konsomejona.github.io/brickblaster-c/) | [📦 KonsomeJona/brickblaster-c](https://github.com/KonsomeJona/brickblaster-c) |
 | Brogue |  | [📦 midzer/BrogueCE](https://github.com/midzer/BrogueCE) |
 | ⭐ Brotato | [▶ gn-math.dev](https://gn-math.dev/?id=723) | [📦 BlueGameMC/BrotatoWeb](https://github.com/BlueGameMC/BrotatoWeb) |
 | ⭐ Brotato (2) | [▶ wasm.rip](https://wasm.rip/files/bpac/index.html) | [📦 gays-studio/brotato-webport](https://github.com/gays-studio/brotato-webport/) |
@@ -731,7 +742,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 76</sub>
+## M <sub>· 78</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -762,6 +773,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Meowdoku! |  | [📦 c00lkiddtech/md-](https://github.com/c00lkiddtech/md-) |
 | The Message From Deep Space |  | [📦 dashiellbenton/ports/tree/main/tmfds](https://github.com/dashiellbenton/ports/tree/main/tmfds) |
 | ⭐ Metal Gear Solid (Shadow Moses Web) | [▶ mgs.ravenlight.net](https://mgs.ravenlight.net/) | [📦 vjravenlight/shadow-moses-web](https://github.com/vjravenlight/shadow-moses-web) |
+| Metal Gear Solid: Integral (mgs1port, pre-alpha) |  | [📦 Otacon-spec/mgs1port](https://github.com/Otacon-spec/mgs1port) |
 | Meteor 60 Seconds |  | [📦 ThatWirdGuy/Meteor-60-Seconds-Web](https://github.com/ThatWirdGuy/Meteor-60-Seconds-Web) |
 | Micro Machines (scale-miniatures) |  | [📦 hivvu/scale-miniatures](https://github.com/hivvu/scale-miniatures) |
 | Midnight Club 3: DUB Edition | [▶ midnighhtclub3.online](https://midnighhtclub3.online/) |  |
@@ -802,6 +814,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ MozPong | [▶ yqnn.github.io](https://yqnn.github.io/mozpong-web-port/) | [📦 Yqnn/mozpong-web-port](https://github.com/Yqnn/mozpong-web-port) |
 | Muck (WIP) |  | [📦 gays-studio/muck-webport](https://github.com/gays-studio/muck-webport) |
 | Muddy Heights |  | [📦 gabadagabadgoo/morbidy-obese-chickens](https://github.com/gabadagabadgoo/morbidy-obese-chickens) |
+| ⭐ MultiHero 0.96 (Web Port) | [▶ richardyusan.github.io](https://richardyusan.github.io/multihero-web/) | [📦 richardyusan/multihero-web](https://github.com/richardyusan/multihero-web) |
 | MVP Baseball 2005 |  | [📦 ptitty12/mvp2005-decomp](https://github.com/ptitty12/mvp2005-decomp) |
 | My Baby Talking Hippo |  | [📦 web-ports/talking-hippo](https://github.com/web-ports/talking-hippo) |
 | My Dictator Stalin Can't Be This Cute ?! |  | [📦 degloved-net/my-dictator-stalin-cant-be-this-cute](https://github.com/degloved-net/my-dictator-stalin-cant-be-this-cute) |
@@ -1054,7 +1067,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 166</sub>
+## S <sub>· 167</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1077,6 +1090,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Sesame Street: Elmo’s Letter Adventure (Source64) | [▶ source64.dev](https://source64.dev/) |  |
 | Sesame Street: Elmo’s Number Journey (Source64) | [▶ source64.dev](https://source64.dev/) |  |
 | ⭐ The Seven Games of the Soul | [▶ omnium-games.github.io](https://omnium-games.github.io/faust/) | [📦 Omnium-Games/faust](https://github.com/Omnium-Games/faust) |
+| ⭐ Seven Kingdoms: Ancient Adversaries (7kaa-web) | [▶ redlocomotive.itch.io](https://redlocomotive.itch.io/seven-kingdoms-ancient-adversaries) | [📦 redLocomotive/7kaa-web](https://github.com/redLocomotive/7kaa-web) |
 | Sex with Hitler |  | [📦 ajtabjs/swhport](https://github.com/ajtabjs/swhport) |
 | Sex with Hitler |  | [📦 q-29/swhport-fixed](https://github.com/q-29/swhport-fixed) |
 | ⭐ Shadow Warrior | [▶ rgc.zone](https://rgc.zone/ports/8775-swarrior/run.html) | [📦 midzer/jfsw](https://github.com/midzer/jfsw) |
@@ -1229,7 +1243,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 45</sub>
+## T <sub>· 47</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1248,10 +1262,12 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Tony Hawk's Underground 2 | [▶ tonyhawksunderground2.online](https://tonyhawksunderground2.online/) |  |
 | Tony Hawk's Underground 2 (thug2-web) |  | [📦 Loosemond/thug2-web](https://github.com/Loosemond/thug2-web) |
 | Total Annihilation: Kingdoms (OpenKingdoms) |  | [📦 OpenKingdoms/OpenKingdoms](https://github.com/OpenKingdoms/OpenKingdoms) |
+| ⭐ Touhou 8: Imperishable Night (th08-rs, requires game files) | [▶ kauri-off.github.io](https://kauri-off.github.io/th08-rs/) | [📦 kauri-off/th08-rs](https://github.com/kauri-off/th08-rs) |
 | Turok 2: Seeds of Evil (turok-2-recomp) |  | [📦 n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) |
 | Turok 3: Shadow of Oblivion (turok-3-recomp) |  | [📦 n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) |
 | Turok: Dinosaur Hunter (turok-recomp) |  | [📦 n64hub/turok-recomp](https://github.com/n64hub/turok-recomp) |
 | ⭐ Twisted Metal 4 (Rusty Metal 4) | [▶ rustymetal4.com](https://rustymetal4.com/) | [📦 ediskandarov/rusty-metal-4](https://github.com/ediskandarov/rusty-metal-4) |
+| Tyrian 2000 (OpenTyrian2000 PWA, requires game files) |  | [📦 InvicTooth/opentyrian2000-pwa](https://github.com/InvicTooth/opentyrian2000-pwa) |
 | t³ (T cubed) | [▶ gn-math.dev](https://gn-math.dev/?id=818) |  |
 | Taiko no Tatsujin | [▶ cjdgrevival.com](https://cjdgrevival.com/) |  |
 | ⭐ Tattletail | [▶ gn-math.github.io](https://gn-math.github.io/web-port/tattletail/) | [📦 genizy/web-port/tree/main/tattletail](https://github.com/genizy/web-port/tree/main/tattletail) |
