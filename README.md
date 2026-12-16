@@ -6,17 +6,16 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1155-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-659-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-815-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-326-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--15-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1157-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-660-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-817-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-327-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--16-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 15, 2026** · **+3 games**
+> **December 16, 2026** · **+2 games**
 
-- **Sonic 1 Forever (ForeverWebApps)** · [Play](https://foreverwebapps.github.io/s1f-web/) · [Source](https://github.com/ForeverWebApps/s1f-web)
-- **Sonic 2 Absolute (ForeverWebApps)** · [Play](https://foreverwebapps.github.io/s2a-web/) · [Source](https://github.com/ForeverWebApps/s2a-web)
-- **Geometry Dash 2.2 (Geometry Web Dash)** · [Play](https://geometryweb.me/) · [Source](https://github.com/skornuta/geometry-web-dash)
+- **DOOM (GD-DOOM)** · [Play](https://m45sci.xyz/u/dist/GD-DOOM/) · [Source](https://github.com/M45-Software/GD-DOOM)
+- **Dynasty Warriors 5: Empires (WebGPU build)** · [Source](https://github.com/awest813/dwempires-recomp)
 
 ## How to read this list
 
@@ -281,7 +280,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 88</sub>
+## D <sub>· 90</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -328,6 +327,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Doom (cssDOOM) |  | [📦 NielsLeenheer/cssDOOM](https://github.com/NielsLeenheer/cssDOOM) |
 | Doom (doom-wasm) |  | [📦 cloudflare/doom-wasm](https://github.com/cloudflare/doom-wasm) |
 | Doom (doom.wasm) |  | [📦 jacobenget/doom.wasm](https://github.com/jacobenget/doom.wasm) |
+| ⭐ DOOM (GD-DOOM) | [▶ m45sci.xyz](https://m45sci.xyz/u/dist/GD-DOOM/) | [📦 M45-Software/GD-DOOM](https://github.com/M45-Software/GD-DOOM) |
 | Doom (joeheyming, classic and mods) | [▶ joeheyming.github.io](https://joeheyming.github.io/doom/) |  |
 | Doom (wasm-doom) |  | [📦 lazarv/wasm-doom](https://github.com/lazarv/wasm-doom) |
 | Doom (wasmdoom) |  | [📦 theMagicalKarp/wasmdoom](https://github.com/theMagicalKarp/wasmdoom) |
@@ -373,6 +373,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | DUNE II TG | [▶ rgc.zone](https://rgc.zone/ports/dune2tg/index.html) |  |
 | Dungeon Keeper | [▶ dk-browser.tiiny.site](https://dk-browser.tiiny.site/) |  |
 | Dungeon Rush |  | [📦 midzer/DungeonRush](https://github.com/midzer/DungeonRush) |
+| Dynasty Warriors 5: Empires (WebGPU build) |  | [📦 awest813/dwempires-recomp](https://github.com/awest813/dwempires-recomp) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
