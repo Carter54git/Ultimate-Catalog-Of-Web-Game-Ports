@@ -6,23 +6,23 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1166-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-667-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-826-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-334-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--16-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1175-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-673-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-835-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-340-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 16, 2026** · **+9 games**
+> **December 18, 2026** · **+9 games**
 
-- **Autobahn Raser III (NostalgiaRealm)** · [Play](https://games.nostalgiarealm.com/autobahnraser3/) · [Source](https://github.com/NostalgiaRealm/Autobahn-Raser-III)
-- **Bear in the Big Blue House: Bear's Sense of Adventure** · [Play](https://games.nostalgiarealm.com/bearssenseofadventure/) · [Source](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure)
-- **Barbie Paardrijclub (NostalgiaRealm)** · [Play](https://games.nostalgiarealm.com/barbiepaardrijclub/) · [Source](https://github.com/NostalgiaRealm/Barbie-Paardrijclub)
-- **Brick Blaster (C/raylib preview)** · [Play](https://konsomejona.github.io/brickblaster-c/) · [Source](https://github.com/KonsomeJona/brickblaster-c)
-- **Metal Gear Solid: Integral (mgs1port, pre-alpha)** · [Source](https://github.com/Otacon-spec/mgs1port)
-- **MultiHero 0.96 (Web Port)** · [Play](https://richardyusan.github.io/multihero-web/) · [Source](https://github.com/richardyusan/multihero-web)
-- **Seven Kingdoms: Ancient Adversaries (7kaa-web)** · [Play](https://redlocomotive.itch.io/seven-kingdoms-ancient-adversaries) · [Source](https://github.com/redLocomotive/7kaa-web)
-- **Touhou 8: Imperishable Night (th08-rs, requires game files)** · [Play](https://kauri-off.github.io/th08-rs/) · [Source](https://github.com/kauri-off/th08-rs)
-- **Tyrian 2000 (OpenTyrian2000 PWA, requires game files)** · [Source](https://github.com/InvicTooth/opentyrian2000-pwa)
+- **Antidote (Rust/WebAssembly port)** · [Play](https://larsbrubaker.github.io/antidote/) · [Source](https://github.com/larsbrubaker/antidote)
+- **AstroRock (Rust/WebAssembly port)** · [Play](https://larsbrubaker.github.io/AstroRock/) · [Source](https://github.com/larsbrubaker/AstroRock)
+- **Battlefield 2 (ReBF2, local build)** · [Source](https://github.com/MapleRecompile/ReBF2)
+- **Bear in the Big Blue House: Bear's Imagine That!** · [Play](https://games.nostalgiarealm.com/bearsimaginethat/) · [Source](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That)
+- **Hopmon 2.0 (Browser Edition)** · [Play](https://shishirn21.github.io/hopmon-web/) · [Source](https://github.com/ShishirN21/hopmon-web)
+- **SCP: Containment Breach (q8j-dev WebGPU port)** · [Play](https://q8j-dev.github.io/SCP-Containment-Breach-Web/) · [Source](https://github.com/q8j-dev/SCP-Containment-Breach-Web)
+- **Snatcher (Rust WebAssembly port, requires game files)** · [Play](https://markzuel.com/snatcher-wasm-port/) · [Source](https://github.com/lexmarcos/snatcher-wasm-port)
+- **SSX 3 (therealparmesh WebGPU port, local build)** · [Source](https://github.com/therealparmesh/ssx3)
+- **Zeus: Master of Olympus + Poseidon (eZeus Browser, local build)** · [Source](https://github.com/valinux/ezeus-browser)
 
 ## How to read this list
 
@@ -60,7 +60,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 44</sub>
+## A <sub>· 46</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -87,6 +87,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Animal Crossing (GAMECUBE) | [▶ gn-math.dev](https://gn-math.dev/?id=828) |  |
 | Animal Crossing: City Folk (CrossingWASM) |  | [📦 vmbrz/CrossingWASM](https://github.com/vmbrz/CrossingWASM) |
 | Another World (another-world-suite) |  | [📦 malandrin/another-world-suite](https://github.com/malandrin/another-world-suite) |
+| ⭐ Antidote (Rust/WebAssembly port) | [▶ larsbrubaker.github.io](https://larsbrubaker.github.io/antidote/) | [📦 larsbrubaker/antidote](https://github.com/larsbrubaker/antidote) |
 | Anton Blast Demo |  | [📦 burnedpopcorn/Anton-Blast-Demo-Web-Port](https://github.com/burnedpopcorn/Anton-Blast-Demo-Web-Port) |
 | ⭐ Antonblast | [▶ gn-math.dev](https://gn-math.dev/?id=711) | [📦 web-ports/antonblast](https://github.com/web-ports/antonblast) |
 | ⭐ Apes vs Helium | [▶ gn-math.dev](https://gn-math.dev/?id=783) | [📦 bubbls/UGS-Assets/tree/main/apesvshelium](https://github.com/bubbls/UGS-Assets/tree/main/apesvshelium) |
@@ -102,6 +103,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Assetto Corsa (rustyAC) | [▶ rustyac.com](https://rustyac.com/play/app/) | [📦 thesupersupersigma/rustyAC](https://github.com/thesupersupersigma/rustyAC) |
 | ⭐ Astral Siege | [▶ cel23010997.github.io](https://cel23010997.github.io/astral-siege/) | [📦 Cel23010997/astral-siege](https://github.com/Cel23010997/astral-siege) |
 | AstroMenace |  | [📦 midzer/astromenace](https://github.com/midzer/astromenace) |
+| ⭐ AstroRock (Rust/WebAssembly port) | [▶ larsbrubaker.github.io](https://larsbrubaker.github.io/AstroRock/) | [📦 larsbrubaker/AstroRock](https://github.com/larsbrubaker/AstroRock) |
 | Asylum |  | [📦 GMH-Code/Asylum](https://github.com/GMH-Code/Asylum) |
 | ⭐ Atlantis: The Lost Tales | [▶ ripleyxlr8.github.io](https://ripleyxlr8.github.io/atlantis-native/) | [📦 ripleyXLR8/atlantis-native](https://github.com/ripleyXLR8/atlantis-native) |
 | Atomiks |  | [📦 midzer/atomiks](https://github.com/midzer/atomiks) |
@@ -113,7 +115,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 71</sub>
+## B <sub>· 73</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -134,8 +136,10 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Bat to the Heavens |  | [📦 gays-studio/bat-to-the-heavens](https://github.com/gays-studio/bat-to-the-heavens) |
 | ⭐ Battle City | [▶ battle-city.berrry.app](https://battle-city.berrry.app) | [📦 vgrichina/battlecity](https://github.com/vgrichina/battlecity) |
 | Battle Stadium D.O.N | [▶ battlestadium.online](https://battlestadium.online/) |  |
+| Battlefield 2 (ReBF2, local build) |  | [📦 MapleRecompile/ReBF2](https://github.com/MapleRecompile/ReBF2) |
 | BattleTanx (Source64) | [▶ source64.dev](https://source64.dev/) |  |
 | BattleTanx: Global Assault (Source64) | [▶ source64.dev](https://source64.dev/) |  |
+| ⭐ Bear in the Big Blue House: Bear's Imagine That! | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/bearsimaginethat/) | [📦 NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That) |
 | ⭐ Bear in the Big Blue House: Bear's Sense of Adventure | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/bearssenseofadventure/) | [📦 NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure) |
 | Beat Banger |  | [📦 ajtabjs/bbport](https://github.com/ajtabjs/bbport) |
 | Beatblock | [▶ gn-math.dev](https://gn-math.dev/?id=787) |  |
@@ -560,7 +564,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 50</sub>
+## H <sub>· 51</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -602,6 +606,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Hollow Knight: Silksong (2) |  | [📦 webporting/Hollow-Knight-Silksong](https://github.com/webporting/Hollow-Knight-Silksong) |
 | ⭐ Hollow Knight: Silksong (30nnguyen web port) | [▶ d1qh2ou2210k6v.cloudfront.net](https://d1qh2ou2210k6v.cloudfront.net/) | [📦 30nnguyen/silksong-webport](https://github.com/30nnguyen/silksong-webport) |
 | ⭐ Homeworld | [▶ gardens-of-kadesh.gitlab.io](https://gardens-of-kadesh.gitlab.io/gardens-of-kadesh/) | [📦 GardensOfKadesh/Homeworld](https://github.com/GardensOfKadesh/Homeworld) |
+| ⭐ Hopmon 2.0 (Browser Edition) | [▶ shishirn21.github.io](https://shishirn21.github.io/hopmon-web/) | [📦 ShishirN21/hopmon-web](https://github.com/ShishirN21/hopmon-web) |
 | Horse Magnifier |  | [📦 AlexBoops/horse-magnifier-port](https://github.com/AlexBoops/horse-magnifier-port) |
 | Horsey Game |  | [📦 woahhcrackers/HorseyGameWeb](https://github.com/woahhcrackers/HorseyGameWeb) |
 | ⭐ Hot Shots Tennis (OpenTennis) | [▶ opentennis.dev](https://opentennis.dev/) | [📦 FIZL0/opentennis](https://github.com/FIZL0/opentennis) |
@@ -1067,7 +1072,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 167</sub>
+## S <sub>· 170</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1082,6 +1087,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Schoolboy Runaway | [▶ gn-math.github.io](https://gn-math.github.io/web-port/schoolboy-runaway/) | [📦 genizy/web-port/tree/main/schoolboy-runaway](https://github.com/genizy/web-port/tree/main/schoolboy-runaway) |
 | Scoutdingo |  | [📦 web-ports/scoutdingo](https://github.com/web-ports/scoutdingo) |
 | ⭐ SCP: Containment Breach | [▶ wasm.rip](https://wasm.rip/files/scp/index.html) | [📦 larpinguser/q8j](https://github.com/larpinguser/q8j) |
+| ⭐ SCP: Containment Breach (q8j-dev WebGPU port) | [▶ q8j-dev.github.io](https://q8j-dev.github.io/SCP-Containment-Breach-Web/) | [📦 q8j-dev/SCP-Containment-Breach-Web](https://github.com/q8j-dev/SCP-Containment-Breach-Web) |
 | Scritchy Scratchy |  | [📦 c00lkiddtech/scratchy](https://github.com/c00lkiddtech/scratchy) |
 | SDL Sopwith |  | [📦 fragglet/sdl-sopwith](https://github.com/fragglet/sdl-sopwith) |
 | SDL-Ball |  | [📦 midzer/sdl-ball](https://github.com/midzer/sdl-ball) |
@@ -1135,6 +1141,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | SM Kart ZX |  | [📦 burnedpopcorn/SM-Kart-ZX-Web-Port](https://github.com/burnedpopcorn/SM-Kart-ZX-Web-Port) |
 | sm64plus webport PoC |  | [📦 burnedpopcorn/sm64plus-webport-PoC](https://github.com/burnedpopcorn/sm64plus-webport-PoC) |
 | SNAPTIC |  | [📦 degloved-net/snaptic-web](https://github.com/degloved-net/snaptic-web) |
+| ⭐ Snatcher (Rust WebAssembly port, requires game files) | [▶ markzuel.com](https://markzuel.com/snatcher-wasm-port/) | [📦 lexmarcos/snatcher-wasm-port](https://github.com/lexmarcos/snatcher-wasm-port) |
 | ⭐ Sobosuba | [▶ kn0tzer.work.gd](https://kn0tzer.work.gd/sobosuba) | [📦 Kn0tzer/sobosuba-web](https://github.com/Kn0tzer/sobosuba-web) |
 | ⭐ SOCOM II: U.S. Navy SEALs (SOCOM Legacy) | [▶ socomlegacy.com](https://socomlegacy.com/) | [📦 Scotho/socom-legacy](https://github.com/Scotho/socom-legacy) |
 | Sokoban |  | [📦 midzer/simple-sokoban](https://github.com/midzer/simple-sokoban) |
@@ -1180,6 +1187,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | SRB2 Kart |  | [📦 skyleite/Kart-Public-WASM](https://github.com/skyleite/Kart-Public-WASM/) |
 | SSX 3 | [▶ ssx3.online](https://ssx3.online/) |  |
 | SSX 3 (ssx3-decomp) |  | [📦 andersfischernielsen/ssx3-decomp](https://github.com/andersfischernielsen/ssx3-decomp) |
+| SSX 3 (therealparmesh WebGPU port, local build) |  | [📦 therealparmesh/ssx3](https://github.com/therealparmesh/ssx3) |
 | Star Command (SSI, browser remake) |  | [📦 DrEvil-TitaniumHelix/star-command-remake](https://github.com/DrEvil-TitaniumHelix/star-command-remake) |
 | Star Fox Adventures | [▶ foxhollow.dev](https://foxhollow.dev/) |  |
 | Star Wars Battlefront II (SWBF2O) | [▶ swbf2o.com](https://swbf2o.com/) |  |
@@ -1436,7 +1444,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="z"></a>
 
-## Z <sub>· 6</sub>
+## Z <sub>· 7</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1444,6 +1452,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Zato |  | [📦 z4laxis/ZatoWebport](https://github.com/z4laxis/ZatoWebport) |
 | ⭐ Zelda II: The Adventure of Link (z2rs) | [▶ z2rs.com](https://z2rs.com/) | [📦 troyedwardsjr/z2rs](https://github.com/troyedwardsjr/z2rs) |
 | Zeliard |  | [📦 nolanvenhola/zeliard](https://github.com/nolanvenhola/zeliard) |
+| Zeus: Master of Olympus + Poseidon (eZeus Browser, local build) |  | [📦 valinux/ezeus-browser](https://github.com/valinux/ezeus-browser) |
 | ⭐ Zoeken naar Robot Spot | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/zoekennaarrobotspot/) | [📦 NostalgiaRealm/Zoeken-naar-Robot-Spot](https://github.com/NostalgiaRealm/Zoeken-naar-Robot-Spot) |
 | Zuma Deluxe (ZumaTAS) |  | [📦 9933fa/Zuma-Deluxe-TAS](https://github.com/9933fa/Zuma-Deluxe-TAS) |
 
