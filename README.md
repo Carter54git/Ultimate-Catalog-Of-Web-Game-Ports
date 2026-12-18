@@ -6,23 +6,19 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1175-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-673-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-835-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-340-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1180-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-676-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-840-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-343-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 18, 2026** · **+9 games**
+> **December 18, 2026** · **+5 games**
 
-- **Antidote (Rust/WebAssembly port)** · [Play](https://larsbrubaker.github.io/antidote/) · [Source](https://github.com/larsbrubaker/antidote)
-- **AstroRock (Rust/WebAssembly port)** · [Play](https://larsbrubaker.github.io/AstroRock/) · [Source](https://github.com/larsbrubaker/AstroRock)
-- **Battlefield 2 (ReBF2, local build)** · [Source](https://github.com/MapleRecompile/ReBF2)
-- **Bear in the Big Blue House: Bear's Imagine That!** · [Play](https://games.nostalgiarealm.com/bearsimaginethat/) · [Source](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That)
-- **Hopmon 2.0 (Browser Edition)** · [Play](https://shishirn21.github.io/hopmon-web/) · [Source](https://github.com/ShishirN21/hopmon-web)
-- **SCP: Containment Breach (q8j-dev WebGPU port)** · [Play](https://q8j-dev.github.io/SCP-Containment-Breach-Web/) · [Source](https://github.com/q8j-dev/SCP-Containment-Breach-Web)
-- **Snatcher (Rust WebAssembly port, requires game files)** · [Play](https://markzuel.com/snatcher-wasm-port/) · [Source](https://github.com/lexmarcos/snatcher-wasm-port)
-- **SSX 3 (therealparmesh WebGPU port, local build)** · [Source](https://github.com/therealparmesh/ssx3)
-- **Zeus: Master of Olympus + Poseidon (eZeus Browser, local build)** · [Source](https://github.com/valinux/ezeus-browser)
+- **Critter Stack (Rust/WebAssembly port)** · [Play](https://larsbrubaker.github.io/Critters/) · [Source](https://github.com/larsbrubaker/Critters)
+- **DOOM (Mesmotronic WebDOOM)** · [Play](https://labs.mesmotronic.com/web-doom/) · [Source](https://github.com/mesmotronic/web-doom)
+- **Lizards (Emscripten port)** · [Play](https://ictylor.github.io/lizards/lizardshi.html) · [Source](https://github.com/ICTylor/lizards)
+- **The Last Eichhof (rusty-eichhof, local build)** · [Source](https://github.com/alexheidl/rusty-eichhof)
+- **Super Smash Bros. Melee (Smash Browser, local build)** · [Source](https://github.com/AdamGoodApp/smash-browser)
 
 ## How to read this list
 
@@ -197,7 +193,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 89</sub>
+## C <sub>· 90</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -275,6 +271,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Cripple Smash | [▶ atkins.github.io](https://atkins.github.io/cripple-smash/) | [📦 atkins/cripple-smash](https://github.com/atkins/cripple-smash) |
 | Crisis Core: Final Fantasy VII | [▶ crisiscorefinalfantasy7.online](https://crisiscorefinalfantasy7.online/) |  |
 | ⭐ Critical Mass (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/critical-mass-web-port/) | [📦 Yqnn/critical-mass-web-port](https://github.com/Yqnn/critical-mass-web-port) |
+| ⭐ Critter Stack (Rust/WebAssembly port) | [▶ larsbrubaker.github.io](https://larsbrubaker.github.io/Critters/) | [📦 larsbrubaker/Critters](https://github.com/larsbrubaker/Critters) |
 | ⭐ Cro-Mag Rally | [▶ midzer.de](https://midzer.de/wasm/cromagrally/) | [📦 midzer/CroMagRally](https://github.com/midzer/CroMagRally) |
 | Cross Hermit: Welcome to the Farthest (OpenCrossHermit) |  | [📦 freeze-man-1/OpenCrossHermit](https://github.com/freeze-man-1/OpenCrossHermit) |
 | ⭐ Cruelty Squad | [▶ gn-math.dev](https://gn-math.dev/?id=825) | [📦 imt00dizzy/cruelty-squad](https://github.com/imt00dizzy/cruelty-squad) |
@@ -295,7 +292,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 90</sub>
+## D <sub>· 91</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -344,6 +341,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Doom (doom.wasm) |  | [📦 jacobenget/doom.wasm](https://github.com/jacobenget/doom.wasm) |
 | ⭐ DOOM (GD-DOOM) | [▶ m45sci.xyz](https://m45sci.xyz/u/dist/GD-DOOM/) | [📦 M45-Software/GD-DOOM](https://github.com/M45-Software/GD-DOOM) |
 | Doom (joeheyming, classic and mods) | [▶ joeheyming.github.io](https://joeheyming.github.io/doom/) |  |
+| ⭐ DOOM (Mesmotronic WebDOOM) | [▶ labs.mesmotronic.com](https://labs.mesmotronic.com/web-doom/) | [📦 mesmotronic/web-doom](https://github.com/mesmotronic/web-doom) |
 | Doom (wasm-doom) |  | [📦 lazarv/wasm-doom](https://github.com/lazarv/wasm-doom) |
 | Doom (wasmdoom) |  | [📦 theMagicalKarp/wasmdoom](https://github.com/theMagicalKarp/wasmdoom) |
 | ⭐ Doom (wasoom) | [▶ wasoom.pages.dev](https://wasoom.pages.dev/) | [📦 koimilk/wasoom](https://github.com/koimilk/wasoom) |
@@ -703,13 +701,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 35</sub>
+## L <sub>· 37</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | La Madriguera |  | [📦 web-ports/la-madriguera](https://github.com/web-ports/la-madriguera) |
 | La Madriguera (Lazy Bear Game) | [▶ gn-math.dev](https://gn-math.dev/?id=843) |  |
 | ⭐ Lacey's Flash Games | [▶ gn-math.github.io](https://gn-math.github.io/web-port/laceys-flash-games/) | [📦 genizy/web-port/tree/main/lacysflashgames](https://github.com/genizy/web-port/tree/main/lacysflashgames) |
+| The Last Eichhof (rusty-eichhof, local build) |  | [📦 alexheidl/rusty-eichhof](https://github.com/alexheidl/rusty-eichhof) |
 | LBreakoutHD |  | [📦 midzer/lbreakouthd](https://github.com/midzer/lbreakouthd) |
 | ⭐ Legend of Legaia | [▶ andrewaltimit.github.io](https://andrewaltimit.github.io/legend-of-legaia-re/play.html) | [📦 AndrewAltimit/legend-of-legaia-re](https://github.com/AndrewAltimit/legend-of-legaia-re) |
 | The Legend of Sword and Fairy (SDLPAL) |  | [📦 sdlpal/sdlpal](https://github.com/sdlpal/sdlpal) |
@@ -735,6 +734,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Lionheart (lionheart-web) |  | [📦 ray77/lionheart-web](https://github.com/ray77/lionheart-web) |
 | Liquidator 3D | [▶ rgc.zone](https://rgc.zone/ports/8778-liquidator/run.html) |  |
 | Little Big Adventure 2 |  | [📦 LBALab/lba2remake](https://github.com/LBALab/lba2remake) |
+| ⭐ Lizards (Emscripten port) | [▶ ictylor.github.io](https://ictylor.github.io/lizards/lizardshi.html) | [📦 ICTylor/lizards](https://github.com/ICTylor/lizards) |
 | ⭐ Lobotomy Corporation | [▶ wasm.rip](https://wasm.rip/files/lob-corp/index.html) | [📦 Reeyuki/lobcorp](https://github.com/Reeyuki/lobcorp) |
 | ⭐ Look Outside | [▶ gn-math.dev](https://gn-math.dev/?id=649) | [📦 web-ports/look-outside](https://github.com/web-ports/look-outside) |
 | ⭐ Lords of the Realm II | [▶ 1lk.github.io](https://1lk.github.io/Lords2web/) | [📦 1lk/Lords2web](https://github.com/1lk/Lords2web) |
@@ -1072,7 +1072,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 170</sub>
+## S <sub>· 171</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1239,6 +1239,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Super Smash Bros. (n64hub recomp) |  | [📦 n64hub/super-smash-bros-recomp](https://github.com/n64hub/super-smash-bros-recomp) |
 | ⭐ Super Smash Bros. (smash.fun) | [▶ smash.fun](https://smash.fun/) | [📦 turtlesoupy/opensmash](https://github.com/turtlesoupy/opensmash) |
 | Super Smash Bros. Melee (melee-pc) |  | [📦 999sian/melee-pc](https://github.com/999sian/melee-pc) |
+| Super Smash Bros. Melee (Smash Browser, local build) |  | [📦 AdamGoodApp/smash-browser](https://github.com/AdamGoodApp/smash-browser) |
 | Super Smash Bros. Ultimate (SSBU-port-web) |  | [📦 longurara/SSBU-port-web](https://github.com/longurara/SSBU-port-web) |
 | Superflight |  | [📦 squidward5/superflight-webport](https://github.com/squidward5/superflight-webport) |
 | SuperTux |  | [📦 SuperTux/supertux](https://github.com/SuperTux/supertux) |
