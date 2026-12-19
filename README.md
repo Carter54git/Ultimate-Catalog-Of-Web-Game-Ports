@@ -6,19 +6,19 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1180-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-676-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-840-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-343-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--18-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1185-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-679-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-845-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-346-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--19-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 18, 2026** · **+5 games**
+> **December 19, 2026** · **+5 games**
 
-- **Critter Stack (Rust/WebAssembly port)** · [Play](https://larsbrubaker.github.io/Critters/) · [Source](https://github.com/larsbrubaker/Critters)
-- **DOOM (Mesmotronic WebDOOM)** · [Play](https://labs.mesmotronic.com/web-doom/) · [Source](https://github.com/mesmotronic/web-doom)
-- **Lizards (Emscripten port)** · [Play](https://ictylor.github.io/lizards/lizardshi.html) · [Source](https://github.com/ICTylor/lizards)
-- **The Last Eichhof (rusty-eichhof, local build)** · [Source](https://github.com/alexheidl/rusty-eichhof)
-- **Super Smash Bros. Melee (Smash Browser, local build)** · [Source](https://github.com/AdamGoodApp/smash-browser)
+- **BFDIA 5b (HTML5b)** · [Play](https://coppersalts.github.io/HTML5b/) · [Source](https://github.com/coppersalts/HTML5b)
+- **DOOM (lrusso JavaScript port)** · [Play](https://lrusso.github.io/Doom/Doom.htm?demo) · [Source](https://github.com/lrusso/Doom)
+- **Def Jam: Fight for NY (experimental WebGPU port)** · [Source](https://github.com/ToaBollua/defjam-fight-for-ny-web)
+- **Fireworks! (Andkon HTML5 port)** · [Play](https://andkon.dev/fireworks-html5/) · [Source](https://github.com/andkondev/fireworks-html5)
+- **FusionFall Reborn (WASM/WebGL2)** · [Play](https://fusionfallreborn.com/play/) · [Source](https://github.com/fusionfallreborn/fusionfall-reborn)
 
 ## How to read this list
 
@@ -111,7 +111,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 73</sub>
+## B <sub>· 74</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -151,6 +151,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ BERGENTRUCK 201x | [▶ gn-math.github.io](https://gn-math.github.io/web-port/bergentruck/) | [📦 genizy/web-port/tree/main/bergentruck](https://github.com/genizy/web-port/tree/main/bergentruck) |
 | Bermuda Syndrome |  | [📦 cyxx/bermuda](https://github.com/cyxx/bermuda) |
 | BFDI: Branches |  | [📦 highestage/web-port-games/tree/main/bfdi-branches](https://github.com/highestage/web-port-games/tree/main/bfdi-branches) |
+| ⭐ BFDIA 5b (HTML5b) | [▶ coppersalts.github.io](https://coppersalts.github.io/HTML5b/) | [📦 coppersalts/HTML5b](https://github.com/coppersalts/HTML5b) |
 | ⭐ The Binding of Isaac: Repentance | [▶ tboi.online](https://tboi.online/) | [📦 chiikabu/the-browsing-of-isaac](https://github.com/chiikabu/the-browsing-of-isaac) |
 | Biolab Disaster |  | [📦 phoboslab/high_biolab](https://github.com/phoboslab/high_biolab) |
 | ⭐ A Bite at Freddy's | [▶ gn-math.dev](https://gn-math.dev/?id=258) | [📦 freebuisness/assets/tree/main/258](https://github.com/freebuisness/assets/tree/main/258) |
@@ -292,7 +293,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 91</sub>
+## D <sub>· 93</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -306,6 +307,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ The Deadseat | [▶ gn-math.github.io](https://gn-math.github.io/web-port/deadseat/) | [📦 genizy/web-port/tree/main/deadseat](https://github.com/genizy/web-port/tree/main/deadseat) |
 | The Deadseat |  | [📦 TheBlehLollipop/The-Deadseat-Webport](https://github.com/TheBlehLollipop/The-Deadseat-Webport) |
 | Def Jam: Fight for NY | [▶ def-jam.online](https://def-jam.online/) |  |
+| Def Jam: Fight for NY (experimental WebGPU port) |  | [📦 ToaBollua/defjam-fight-for-ny-web](https://github.com/ToaBollua/defjam-fight-for-ny-web) |
 | Defblade |  | [📦 midzer/paper-world](https://github.com/midzer/paper-world) |
 | ⭐ Deltarune | [▶ gn-math.github.io](https://gn-math.github.io/web-port/deltatraveler/) | [📦 genizy/web-port/tree/main/deltatraveler](https://github.com/genizy/web-port/tree/main/deltatraveler) |
 | Deltarune |  | [📦 Mollomm1/test](https://github.com/Mollomm1/test) |
@@ -341,6 +343,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Doom (doom.wasm) |  | [📦 jacobenget/doom.wasm](https://github.com/jacobenget/doom.wasm) |
 | ⭐ DOOM (GD-DOOM) | [▶ m45sci.xyz](https://m45sci.xyz/u/dist/GD-DOOM/) | [📦 M45-Software/GD-DOOM](https://github.com/M45-Software/GD-DOOM) |
 | Doom (joeheyming, classic and mods) | [▶ joeheyming.github.io](https://joeheyming.github.io/doom/) |  |
+| ⭐ DOOM (lrusso JavaScript port) | [▶ lrusso.github.io](https://lrusso.github.io/Doom/Doom.htm?demo) | [📦 lrusso/Doom](https://github.com/lrusso/Doom) |
 | ⭐ DOOM (Mesmotronic WebDOOM) | [▶ labs.mesmotronic.com](https://labs.mesmotronic.com/web-doom/) | [📦 mesmotronic/web-doom](https://github.com/mesmotronic/web-doom) |
 | Doom (wasm-doom) |  | [📦 lazarv/wasm-doom](https://github.com/lazarv/wasm-doom) |
 | Doom (wasmdoom) |  | [📦 theMagicalKarp/wasmdoom](https://github.com/theMagicalKarp/wasmdoom) |
@@ -411,7 +414,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 73</sub>
+## F <sub>· 75</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -442,6 +445,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | FIFA Street | [▶ fifastreet.online](https://fifastreet.online/) |  |
 | FIFA Street 2 | [▶ fifastreet2.fun](https://fifastreet2.fun/) |  |
 | ⭐ Fih | [▶ gn-math.dev](https://gn-math.dev/?id=797) | [📦 InsayneBoko/fih-port/tree/main/port](https://github.com/InsayneBoko/fih-port/tree/main/port) |
+| ⭐ Fireworks! (Andkon HTML5 port) | [▶ andkon.dev](https://andkon.dev/fireworks-html5/) | [📦 andkondev/fireworks-html5](https://github.com/andkondev/fireworks-html5) |
 | ⭐ FISH | [▶ gn-math.dev](https://gn-math.dev/?id=761) | [📦 web-ports/fish](https://github.com/web-ports/fish) |
 | ⭐ Fish Fillets (Fish Fillets 4ever) | [▶ fishfillets.net](https://fishfillets.net/) | [📦 ff4e/ff4e.github.io](https://github.com/ff4e/ff4e.github.io) |
 | Five Nighs at Epstein's |  | [📦 web-ports/fnae](https://github.com/web-ports/fnae) |
@@ -488,6 +492,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Fundamental Paper Novel | [▶ gn-math.dev](https://gn-math.dev/?id=746) | [📦 bubbls/ports/tree/main/fpn-FULLY_RECRAFTED-web](https://github.com/bubbls/ports/tree/main/fpn-FULLY_RECRAFTED-web) |
 | Fungiman |  | [📦 GrassPorts/Fungiman](https://github.com/GrassPorts/Fungiman) |
 | Fused 240 | [▶ gn-math.dev](https://gn-math.dev/?id=722) |  |
+| ⭐ FusionFall Reborn (WASM/WebGL2) | [▶ fusionfallreborn.com](https://fusionfallreborn.com/play/) | [📦 fusionfallreborn/fusionfall-reborn](https://github.com/fusionfallreborn/fusionfall-reborn) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
@@ -777,7 +782,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Melty Blood Re-Act Final Tuned (Web port) |  | [📦 waifwu/meltyreact](https://github.com/waifwu/meltyreact) |
 | Meowdoku! |  | [📦 c00lkiddtech/md-](https://github.com/c00lkiddtech/md-) |
 | The Message From Deep Space |  | [📦 dashiellbenton/ports/tree/main/tmfds](https://github.com/dashiellbenton/ports/tree/main/tmfds) |
-| ⭐ Metal Gear Solid (Shadow Moses Web) | [▶ mgs.ravenlight.net](https://mgs.ravenlight.net/) | [📦 vjravenlight/shadow-moses-web](https://github.com/vjravenlight/shadow-moses-web) |
+| Metal Gear Solid (Shadow Moses Web) |  | [📦 vjravenlight/shadow-moses-web](https://github.com/vjravenlight/shadow-moses-web) |
 | Metal Gear Solid: Integral (mgs1port, pre-alpha) |  | [📦 Otacon-spec/mgs1port](https://github.com/Otacon-spec/mgs1port) |
 | Meteor 60 Seconds |  | [📦 ThatWirdGuy/Meteor-60-Seconds-Web](https://github.com/ThatWirdGuy/Meteor-60-Seconds-Web) |
 | Micro Machines (scale-miniatures) |  | [📦 hivvu/scale-miniatures](https://github.com/hivvu/scale-miniatures) |
