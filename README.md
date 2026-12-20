@@ -6,19 +6,21 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1185-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-679-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-845-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-346-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--19-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1192-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-683-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-852-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-350-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--20-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 19, 2026** · **+5 games**
+> **December 20, 2026** · **+7 games**
 
-- **BFDIA 5b (HTML5b)** · [Play](https://coppersalts.github.io/HTML5b/) · [Source](https://github.com/coppersalts/HTML5b)
-- **DOOM (lrusso JavaScript port)** · [Play](https://lrusso.github.io/Doom/Doom.htm?demo) · [Source](https://github.com/lrusso/Doom)
-- **Def Jam: Fight for NY (experimental WebGPU port)** · [Source](https://github.com/ToaBollua/defjam-fight-for-ny-web)
-- **Fireworks! (Andkon HTML5 port)** · [Play](https://andkon.dev/fireworks-html5/) · [Source](https://github.com/andkondev/fireworks-html5)
-- **FusionFall Reborn (WASM/WebGL2)** · [Play](https://fusionfallreborn.com/play/) · [Source](https://github.com/fusionfallreborn/fusionfall-reborn)
+- **With Your Destiny (OpenWyd, single-player demo)** · [Play](https://alanpetry.github.io/OpenWyd/) · [Source](https://github.com/alanpetry/OpenWyd)
+- **Road Rash (1996 PC, road-sdl2-rash)** · [Play](https://speedydevil007.github.io/road-sdl2-rash/) · [Source](https://github.com/speedydevil007/road-sdl2-rash)
+- **Pokemon Channel (PkmnChannelRecomp, requires disc image)** · [Play](https://gamerecomp.github.io/PkmnChannelRecomp/) · [Source](https://github.com/GameRecomp/PkmnChannelRecomp)
+- **Prehistorik 2 (Reboot, local build)** · [Source](https://github.com/ZoliQua/Prehistorik-2-Reboot)
+- **SinkSub (TypeScript browser reconstruction)** · [Source](https://github.com/sniebauer/sink-sub-web)
+- **Command & Conquer: Yuri's Revenge (Glasnost, local build)** · [Source](https://github.com/egeozcan/glasnost)
+- **Happy Bird 2.4.1 (WebAssembly edition)** · [Play](https://lgbtlaogiabacti.github.io/web-happy-bird-game/) · [Source](https://github.com/LGBTlaogiabacti/web-happy-bird-game)
 
 ## How to read this list
 
@@ -194,7 +196,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 90</sub>
+## C <sub>· 91</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -250,6 +252,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Command & Conquer: Generals Zero Hour | [▶ generals.wasm.ltd](https://generals.wasm.ltd) | [📦 origami-ltd/wasm-generals](https://github.com/origami-ltd/wasm-generals) |
 | Command & Conquer: Red Alert 2 | [▶ chronodivide.com](https://chronodivide.com/) |  |
 | ⭐ Command & Conquer: Renegade (Open Commando) | [▶ open-commando.netanelgilad.workers.dev](https://open-commando.netanelgilad.workers.dev) | [📦 netanelgilad/open-commando](https://github.com/netanelgilad/open-commando) |
+| Command & Conquer: Yuri's Revenge (Glasnost, local build) |  | [📦 egeozcan/glasnost](https://github.com/egeozcan/glasnost) |
 | ⭐ Commander Keen | [▶ jamesfmackenzie.com](https://www.jamesfmackenzie.com/chocolatekeen/) | [📦 jamesfmackenzie/chocolatekeen](https://github.com/jamesfmackenzie/chocolatekeen) |
 | Counter Strike & Half Life |  | [📦 yohimik/webxash3d-fwgs](https://github.com/yohimik/webxash3d-fwgs) |
 | ⭐ Counter Strike & Half Life (2) | [▶ pixelsuft.github.io](https://pixelsuft.github.io/hl/) | [📦 Pixelsuft/hl](https://github.com/Pixelsuft/hl) |
@@ -567,7 +570,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 51</sub>
+## H <sub>· 52</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -580,6 +583,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Halo: Combat Evolved (halo-ce-web-multiplayer) |  | [📦 GACWR/halo-ce-web-multiplayer](https://github.com/GACWR/halo-ce-web-multiplayer) |
 | ⭐ Halo: Combat Evolved (OpenCE) | [▶ opencommunityedition.com](https://opencommunityedition.com/) | [📦 OpenCommunityEdition/OpenCE](https://github.com/OpenCommunityEdition/OpenCE) |
 | Halo: Combat Evolved Mobile | [▶ hcemobile.com](https://hcemobile.com/) |  |
+| ⭐ Happy Bird 2.4.1 (WebAssembly edition) | [▶ lgbtlaogiabacti.github.io](https://lgbtlaogiabacti.github.io/web-happy-bird-game/) | [📦 LGBTlaogiabacti/web-happy-bird-game](https://github.com/LGBTlaogiabacti/web-happy-bird-game) |
 | ⭐ Happy Room | [▶ wasm.rip](https://wasm.rip/files/happy-room/index.html) | [📦 degloved-net/happy-room](https://github.com/degloved-net/happy-room) |
 | ⭐ Happy Sheepies | [▶ gn-math.github.io](https://gn-math.github.io/web-port/happy-sheepies/) | [📦 genizy/web-port/tree/main/happy-sheepies](https://github.com/genizy/web-port/tree/main/happy-sheepies) |
 | Happy Wheels |  | [📦 Nawsif/host/tree/main/HappyWheels](https://github.com/Nawsif/host/tree/main/HappyWheels) |
@@ -919,7 +923,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="p"></a>
 
-## P <sub>· 71</sub>
+## P <sub>· 73</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -961,6 +965,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Plants vs. Zombies | [▶ rgc.zone](https://rgc.zone/ports/pvzweb/index.html) |  |
 | Please, Don't Touch Anything 3D |  | [📦 3cfl/pdta3d-webport](https://github.com/3cfl/pdta3d-webport) |
 | Plunder & Pillage | [▶ rgc.zone](https://rgc.zone/ports/8786-plunder/run.html) |  |
+| ⭐ Pokemon Channel (PkmnChannelRecomp, requires disc image) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/PkmnChannelRecomp/) | [📦 GameRecomp/PkmnChannelRecomp](https://github.com/GameRecomp/PkmnChannelRecomp) |
 | Pokémon Emerald (pokeemerald-wasm) |  | [📦 tripplyons/pokeemerald-wasm](https://github.com/tripplyons/pokeemerald-wasm) |
 | Pokémon Emerald 3D (pokeemerald-3d) |  | [📦 tripplyons/pokeemerald-3d](https://github.com/tripplyons/pokeemerald-3d) |
 | Pokémon Mystery Dungeon (Web Mystery Dungeon) | [▶ frequentgamer.itch.io](https://frequentgamer.itch.io/pmdweb) |  |
@@ -977,6 +982,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Powermanga |  | [📦 midzer/Powermanga](https://github.com/midzer/Powermanga) |
 | Powerslave | [▶ rgc.zone](https://rgc.zone/ports/8774-powerslave/run.html) |  |
 | Prehistorik (prehistorik_js) |  | [📦 cyxx/prehistorik_js](https://github.com/cyxx/prehistorik_js) |
+| Prehistorik 2 (Reboot, local build) |  | [📦 ZoliQua/Prehistorik-2-Reboot](https://github.com/ZoliQua/Prehistorik-2-Reboot) |
 | Pretend it's not there |  |  |
 | ⭐ Prince of Persia | [▶ princejs.com](https://princejs.com/) | [📦 midzer/SDLPoP](https://github.com/midzer/SDLPoP) |
 | Priston Tale (WebAssembly client) |  | [📦 sungam3d/priston-tale-web](https://github.com/sungam3d/priston-tale-web) |
@@ -1023,7 +1029,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 45</sub>
+## R <sub>· 46</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1059,6 +1065,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Return to Castle Wolfenstein (rtcw.pieter.com) | [▶ rtcw.pieter.com](http://rtcw.pieter.com) |  |
 | ⭐ Rimworld | [▶ wasm.rip](https://wasm.rip/files/rimworld/index.html) | [📦 SomeRandomFella/portsandrips/tree/master/rimworld](https://github.com/SomeRandomFella/portsandrips/tree/master/rimworld) |
 | Rise of the Triad |  | [📦 midzer/rottexpr](https://github.com/midzer/rottexpr) |
+| ⭐ Road Rash (1996 PC, road-sdl2-rash) | [▶ speedydevil007.github.io](https://speedydevil007.github.io/road-sdl2-rash/) | [📦 speedydevil007/road-sdl2-rash](https://github.com/speedydevil007/road-sdl2-rash) |
 | Road Rash (Three.js) | [▶ roadrash.pages.dev](https://roadrash.pages.dev/) |  |
 | Rockbot |  | [📦 midzer/rockbot](https://github.com/midzer/rockbot) |
 | Rocks'n'Diamonds | [▶ artsoft.org](https://www.artsoft.org/rocksndiamonds/) |  |
@@ -1077,7 +1084,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 171</sub>
+## S <sub>· 172</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1128,6 +1135,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ SimTower (benphelps) | [▶ benphelps.github.io](https://benphelps.github.io/simtower/) | [📦 benphelps/simtower](https://github.com/benphelps/simtower) |
 | SimTower (concilia-tower) |  | [📦 Jonahss/concilia-tower](https://github.com/Jonahss/concilia-tower) |
 | Simutrans |  | [📦 midzer/simutrans](https://github.com/midzer/simutrans) |
+| SinkSub (TypeScript browser reconstruction) |  | [📦 sniebauer/sink-sub-web](https://github.com/sniebauer/sink-sub-web) |
 | Skate × Rust (Global Terror) | [▶ global-terror.net](https://global-terror.net/) |  |
 | Skate 3 | [▶ skate.aaddpp.lol](http://skate.aaddpp.lol) |  |
 | ⭐ SkiFree (skifree-wasm) | [▶ ski.becker.foo](https://ski.becker.foo/) | [📦 Cbeck527/skifree-wasm](https://github.com/Cbeck527/skifree-wasm) |
@@ -1367,7 +1375,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="w"></a>
 
-## W <sub>· 38</sub>
+## W <sub>· 39</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1396,6 +1404,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Witch's Heart | [▶ gn-math.github.io](https://gn-math.github.io/web-port/witch-heart/) | [📦 genizy/web-port/tree/main/witch-heart](https://github.com/genizy/web-port/tree/main/witch-heart) |
 | Witchaven | [▶ rgc.zone](https://rgc.zone/ports/8783-witchaven/run.html) |  |
 | Witchaven II | [▶ rgc.zone](https://rgc.zone/ports/8784-witchaven2/run.html) |  |
+| ⭐ With Your Destiny (OpenWyd, single-player demo) | [▶ alanpetry.github.io](https://alanpetry.github.io/OpenWyd/) | [📦 alanpetry/OpenWyd](https://github.com/alanpetry/OpenWyd) |
 | Wizards in Shorts |  | [📦 Reeyuki/WizardsInShorts](https://github.com/Reeyuki/WizardsInShorts) |
 | Wolfenstein 3D |  | [📦 midzer/wolf4sdl](https://github.com/midzer/wolf4sdl) |
 | ⭐ Wolfenstein 3D (HTML5, lazarv) | [▶ wolf3d.wadcmd.com](https://wolf3d.wadcmd.com/) | [📦 lazarv/wolf3d](https://github.com/lazarv/wolf3d) |
