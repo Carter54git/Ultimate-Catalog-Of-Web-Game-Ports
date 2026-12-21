@@ -6,21 +6,18 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1192-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-683-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-852-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-350-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--20-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1196-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-684-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-856-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-351-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--21-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 20, 2026** · **+7 games**
+> **December 21, 2026** · **+4 games**
 
-- **With Your Destiny (OpenWyd, single-player demo)** · [Play](https://alanpetry.github.io/OpenWyd/) · [Source](https://github.com/alanpetry/OpenWyd)
-- **Road Rash (1996 PC, road-sdl2-rash)** · [Play](https://speedydevil007.github.io/road-sdl2-rash/) · [Source](https://github.com/speedydevil007/road-sdl2-rash)
-- **Pokemon Channel (PkmnChannelRecomp, requires disc image)** · [Play](https://gamerecomp.github.io/PkmnChannelRecomp/) · [Source](https://github.com/GameRecomp/PkmnChannelRecomp)
-- **Prehistorik 2 (Reboot, local build)** · [Source](https://github.com/ZoliQua/Prehistorik-2-Reboot)
-- **SinkSub (TypeScript browser reconstruction)** · [Source](https://github.com/sniebauer/sink-sub-web)
-- **Command & Conquer: Yuri's Revenge (Glasnost, local build)** · [Source](https://github.com/egeozcan/glasnost)
-- **Happy Bird 2.4.1 (WebAssembly edition)** · [Play](https://lgbtlaogiabacti.github.io/web-happy-bird-game/) · [Source](https://github.com/LGBTlaogiabacti/web-happy-bird-game)
+- **BFDIA 5b (Smoothbook fork)** · [Play](https://autisticwobbledog.github.io/HTML5b-smoothbook/) · [Source](https://github.com/autisticwobbledog/HTML5b-smoothbook)
+- **Gorilla Tag (Monke Business browser adaptation)** · [Source](https://github.com/GF0RC3Xx/monke-business)
+- **KOHCTPYKTOP: Engineer of the People (OpenFL port)** · [Source](https://github.com/arfelious/kohctpyktop-web-port)
+- **Minecraft 26.4 (WebGL 2, local server)** · [Source](https://github.com/pikmis/minecraft-web-port)
 
 ## How to read this list
 
@@ -113,7 +110,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 74</sub>
+## B <sub>· 75</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -154,6 +151,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Bermuda Syndrome |  | [📦 cyxx/bermuda](https://github.com/cyxx/bermuda) |
 | BFDI: Branches |  | [📦 highestage/web-port-games/tree/main/bfdi-branches](https://github.com/highestage/web-port-games/tree/main/bfdi-branches) |
 | ⭐ BFDIA 5b (HTML5b) | [▶ coppersalts.github.io](https://coppersalts.github.io/HTML5b/) | [📦 coppersalts/HTML5b](https://github.com/coppersalts/HTML5b) |
+| ⭐ BFDIA 5b (Smoothbook fork) | [▶ autisticwobbledog.github.io](https://autisticwobbledog.github.io/HTML5b-smoothbook/) | [📦 autisticwobbledog/HTML5b-smoothbook](https://github.com/autisticwobbledog/HTML5b-smoothbook) |
 | ⭐ The Binding of Isaac: Repentance | [▶ tboi.online](https://tboi.online/) | [📦 chiikabu/the-browsing-of-isaac](https://github.com/chiikabu/the-browsing-of-isaac) |
 | Biolab Disaster |  | [📦 phoboslab/high_biolab](https://github.com/phoboslab/high_biolab) |
 | ⭐ A Bite at Freddy's | [▶ gn-math.dev](https://gn-math.dev/?id=258) | [📦 freebuisness/assets/tree/main/258](https://github.com/freebuisness/assets/tree/main/258) |
@@ -501,7 +499,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 60</sub>
+## G <sub>· 61</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -533,6 +531,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | GoldenEye 007 (GoldenWeb64) | [▶ goldenweb64.com](https://goldenweb64.com/) |  |
 | ⭐ Gorilla Tag | [▶ gn-math.dev](https://gn-math.dev/?id=668) | [📦 web-ports/gorilla-tag](https://github.com/web-ports/gorilla-tag) |
 | Gorilla Tag (2) |  | [📦 aukak/gorrila-tag](https://github.com/aukak/gorrila-tag) |
+| Gorilla Tag (Monke Business browser adaptation) |  | [📦 GF0RC3Xx/monke-business](https://github.com/GF0RC3Xx/monke-business) |
 | Gorky 17 (Горький 17) | [▶ rgc.zone](https://rgc.zone/ports/gorkyweb/index.html) |  |
 | Gran Turismo 2 | [▶ ydubr-gt2.surge.sh](https://ydubr-gt2.surge.sh/) |  |
 | Gran Turismo 2 (gt-2-pc) |  | [📦 dubrovskiy-yevhen-stakelogic/gt-2-pc](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) |
@@ -675,7 +674,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="k"></a>
 
-## K <sub>· 26</sub>
+## K <sub>· 27</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -703,6 +702,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Kirby ~ Soft and Wet |  | [📦 web-ports/soft-and-wet](https://github.com/web-ports/soft-and-wet) |
 | KisakCOD |  | [📦 slqntdevss/kisakcod-port](https://github.com/slqntdevss/kisakcod-port) |
 | Klifur |  | [📦 aukak/klifur](https://github.com/aukak/klifur) |
+| KOHCTPYKTOP: Engineer of the People (OpenFL port) |  | [📦 arfelious/kohctpyktop-web-port](https://github.com/arfelious/kohctpyktop-web-port) |
 | koi/_flixel | [▶ oldgrounds.xyz](https://oldgrounds.xyz/) |  |
 | Konung (Князь: Легенды лесной страны) | [▶ rgc.zone](https://rgc.zone/ports/konungweb/index.html) |  |
 
@@ -756,7 +756,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 78</sub>
+## M <sub>· 79</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -805,6 +805,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Minecraft 0.6.1 | [▶ rgc.zone](https://rgc.zone/ports/minecraft061/index.html) |  |
 | Minecraft 1.8.8 (EaglercraftX) | [▶ wasmarcade.com](https://wasmarcade.com/minecraft) |  |
 | Minecraft 26.2 (WebCraft26) |  | [📦 zht1232/web_mc](https://github.com/zht1232/web_mc) |
+| Minecraft 26.4 (WebGL 2, local server) |  | [📦 pikmis/minecraft-web-port](https://github.com/pikmis/minecraft-web-port) |
 | Minecraft 4k |  | [📦 midzer/m4kc](https://github.com/midzer/m4kc) |
 | Minecraft Classic (ClassiCube) |  | [📦 ClassiCube/ClassiCube](https://github.com/ClassiCube/ClassiCube) |
 | Minecraft LCE |  |  |
