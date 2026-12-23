@@ -6,18 +6,20 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1196-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-684-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-856-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-351-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--21-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1202-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-689-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-862-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-356-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--23-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 21, 2026** · **+4 games**
+> **December 23, 2026** · **+6 games**
 
-- **BFDIA 5b (Smoothbook fork)** · [Play](https://autisticwobbledog.github.io/HTML5b-smoothbook/) · [Source](https://github.com/autisticwobbledog/HTML5b-smoothbook)
-- **Gorilla Tag (Monke Business browser adaptation)** · [Source](https://github.com/GF0RC3Xx/monke-business)
-- **KOHCTPYKTOP: Engineer of the People (OpenFL port)** · [Source](https://github.com/arfelious/kohctpyktop-web-port)
-- **Minecraft 26.4 (WebGL 2, local server)** · [Source](https://github.com/pikmis/minecraft-web-port)
+- **Bomb Runner (TypeScript port)** · [Play](https://www.stockfleth.eu/bombrunner) · [Source](https://github.com/nylssoft/TsBombRunner)
+- **Harry Potter and the Sorcerer's Stone (PC browser port, requires disc image)** · [Play](https://baestheorem.github.io/sorcerers-stone/) · [Source](https://github.com/BaesTheorem/sorcerers-stone)
+- **Midnight Club 3: DUB Edition Remix (MC3DE, local build)** · [Source](https://github.com/KieranDevvs/MC3DE)
+- **Super Mario 68K (calculator game web port)** · [Play](https://sm68k.n8pjl.ca/) · [Source](https://github.com/n8pjl/supermario68k)
+- **Sokoban (but you move the warehouse, not the guy)** · [Play](https://playdeezgames.github.io/move-the-warehouse/) · [Source](https://github.com/playdeezgames/move-the-warehouse)
+- **The Lost Kingdom's Destiny II (Odin/WebAssembly port)** · [Play](https://playdeezgames.github.io/the-lost-kingdoms-destiny-ii/) · [Source](https://github.com/playdeezgames/the-lost-kingdoms-destiny-ii)
 
 ## How to read this list
 
@@ -110,7 +112,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 75</sub>
+## B <sub>· 76</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -166,6 +168,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Blur (blur-web) |  | [📦 kpihx-labs/blur-web](https://github.com/kpihx-labs/blur-web) |
 | bog/aukak |  | [📦 aukak](https://github.com/aukak) |
 | ⭐ boil Noodles at Night | [▶ wasm.rip](https://wasm.rip/files/boilnoodles/index.html) | [📦 SomeRandomFella/portsandrips/tree/master/boilnoodles](https://github.com/SomeRandomFella/portsandrips/tree/master/boilnoodles) |
+| ⭐ Bomb Runner (TypeScript port) | [▶ www.stockfleth.eu](https://www.stockfleth.eu/bombrunner) | [📦 nylssoft/TsBombRunner](https://github.com/nylssoft/TsBombRunner) |
 | Bombermaaan |  | [📦 midzer/Bombermaaan](https://github.com/midzer/Bombermaaan) |
 | BottleShip (NFS Underground 2, XIII, Far Cry, Mafia, The Bard's Tale…) |  | [📦 jenissimo/bottleship](https://github.com/jenissimo/bottleship) |
 | ⭐ Bounce Tales | [▶ prasannaone.github.io](https://prasannaone.github.io/BounceTales/) | [📦 PrasannaOne/BounceTales](https://github.com/PrasannaOne/BounceTales) |
@@ -569,7 +572,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 52</sub>
+## H <sub>· 53</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -588,6 +591,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Happy Wheels |  | [📦 Nawsif/host/tree/main/HappyWheels](https://github.com/Nawsif/host/tree/main/HappyWheels) |
 | Hard Truck / Hard Truck 2 (Дальнобойщики 1 и 2) | [▶ rgc.zone](https://rgc.zone/ports/hardtruck/index.html) |  |
 | ⭐ Harry Potter and the Chamber of Secrets | [▶ hp2.mihaimateias.com](https://hp2.mihaimateias.com/) | [📦 cefege/harry-potter-2-chamber-of-secrets-pc](https://github.com/cefege/harry-potter-2-chamber-of-secrets-pc) |
+| ⭐ Harry Potter and the Sorcerer's Stone (PC browser port, requires disc image) | [▶ baestheorem.github.io](https://baestheorem.github.io/sorcerers-stone/) | [📦 BaesTheorem/sorcerers-stone](https://github.com/BaesTheorem/sorcerers-stone) |
 | Haxima |  | [📦 midzer/nazghul](https://github.com/midzer/nazghul) |
 | HAYAI |  | [📦 degloved-net/HAYAI](https://github.com/degloved-net/HAYAI) |
 | Haze (haze-recomp) |  | [📦 zdiemer/haze-recomp](https://github.com/zdiemer/haze-recomp) |
@@ -710,7 +714,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 37</sub>
+## L <sub>· 38</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -747,6 +751,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Lobotomy Corporation | [▶ wasm.rip](https://wasm.rip/files/lob-corp/index.html) | [📦 Reeyuki/lobcorp](https://github.com/Reeyuki/lobcorp) |
 | ⭐ Look Outside | [▶ gn-math.dev](https://gn-math.dev/?id=649) | [📦 web-ports/look-outside](https://github.com/web-ports/look-outside) |
 | ⭐ Lords of the Realm II | [▶ 1lk.github.io](https://1lk.github.io/Lords2web/) | [📦 1lk/Lords2web](https://github.com/1lk/Lords2web) |
+| ⭐ The Lost Kingdom's Destiny II (Odin/WebAssembly port) | [▶ playdeezgames.github.io](https://playdeezgames.github.io/the-lost-kingdoms-destiny-ii/) | [📦 playdeezgames/the-lost-kingdoms-destiny-ii](https://github.com/playdeezgames/the-lost-kingdoms-destiny-ii) |
 | ⭐ Luanti (Minetest) | [▶ wasmga.me](https://wasmga.me/games/luanti) | [📦 wasmga-me/luanti-wasm](https://github.com/wasmga-me/luanti-wasm) |
 | ⭐ Lugaru | [▶ loganwalkerdev.github.io](https://loganwalkerdev.github.io/lugaru-web/) | [📦 loganwalkerdev/lugaru-web](https://github.com/loganwalkerdev/lugaru-web) |
 | Luigi's Picture Poker | [▶ marcy4000.itch.io](https://marcy4000.itch.io/luigis-picture-poker) |  |
@@ -756,7 +761,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 79</sub>
+## M <sub>· 80</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -793,6 +798,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Midnight Club 3: DUB Edition | [▶ midnighhtclub3.online](https://midnighhtclub3.online/) |  |
 | Midnight Club 3: DUB Edition (mc3-web) |  | [📦 LeandroDettmer/mc3-web](https://github.com/LeandroDettmer/mc3-web) |
 | ⭐ Midnight Club 3: DUB Edition (mc3-web-study) | [▶ dubedition.xyz](https://dubedition.xyz) | [📦 clydejuniorscripts/mc3-web-study](https://github.com/clydejuniorscripts/mc3-web-study) |
+| Midnight Club 3: DUB Edition Remix (MC3DE, local build) |  | [📦 KieranDevvs/MC3DE](https://github.com/KieranDevvs/MC3DE) |
 | Midnight Shift | [▶ gn-math.dev](https://gn-math.dev/?id=658) |  |
 | ⭐ Milk inside a bag of milk inside a bag of milk | [▶ gn-math.dev](https://gn-math.dev/?id=650) | [📦 web-ports/milk-bag-games/tree/main/inside](https://github.com/web-ports/milk-bag-games/tree/main/inside) |
 | ⭐ Milk outside a bag of milk outside a bag of milk | [▶ gn-math.dev](https://gn-math.dev/?id=651) | [📦 web-ports/milk-bag-games/tree/main/outside](https://github.com/web-ports/milk-bag-games/tree/main/outside) |
@@ -1085,7 +1091,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 172</sub>
+## S <sub>· 174</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1159,6 +1165,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Sobosuba | [▶ kn0tzer.work.gd](https://kn0tzer.work.gd/sobosuba) | [📦 Kn0tzer/sobosuba-web](https://github.com/Kn0tzer/sobosuba-web) |
 | ⭐ SOCOM II: U.S. Navy SEALs (SOCOM Legacy) | [▶ socomlegacy.com](https://socomlegacy.com/) | [📦 Scotho/socom-legacy](https://github.com/Scotho/socom-legacy) |
 | Sokoban |  | [📦 midzer/simple-sokoban](https://github.com/midzer/simple-sokoban) |
+| ⭐ Sokoban (but you move the warehouse, not the guy) | [▶ playdeezgames.github.io](https://playdeezgames.github.io/move-the-warehouse/) | [📦 playdeezgames/move-the-warehouse](https://github.com/playdeezgames/move-the-warehouse) |
 | Something |  | [📦 gays-studio/something-web](https://github.com/gays-studio/something-web) |
 | Something (2) |  | [📦 googoogoob/SomethingWebPort](https://github.com/googoogoob/SomethingWebPort) |
 | Something (3) |  | [📦 BestSpark687090/bestspark-web-ports/tree/main/actual-something](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/actual-something) |
@@ -1241,6 +1248,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Super Mario 64 FPS |  | [📦 gays-studio/sm64fps-port](https://github.com/gays-studio/sm64fps-port) |
 | Super Mario 64 in Scratch |  | [📦 naegoxdev/sm64-scratch](https://github.com/naegoxdev/sm64-scratch) |
 | Super Mario 64 Multiplayer | [▶ olivers.tools](https://olivers.tools/play/) |  |
+| ⭐ Super Mario 68K (calculator game web port) | [▶ sm68k.n8pjl.ca](https://sm68k.n8pjl.ca/) | [📦 n8pjl/supermario68k](https://github.com/n8pjl/supermario68k) |
 | ⭐ Super Mario Bros. Remastered | [▶ gn-math.dev](https://gn-math.dev/?id=736) | [📦 bubbls/ports/blob/main/smb-remastered](https://github.com/bubbls/ports/blob/main/smb-remastered) |
 | Super Mario Galaxy |  | [📦 T4ctica1YT/SMGwebport](https://github.com/T4ctica1YT/SMGwebport) |
 | Super Mario Kart (SM-Kart-ZX Web Port) | [▶ burnedpopcorn.github.io](https://burnedpopcorn.github.io/SM-Kart-ZX-Web-Port/index.html) |  |
