@@ -6,20 +6,23 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1202-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-689-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-862-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-356-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--23-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1211-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-697-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-871-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-364-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--24-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 23, 2026** · **+6 games**
+> **December 24, 2026** · **+9 games**
 
-- **Bomb Runner (TypeScript port)** · [Play](https://www.stockfleth.eu/bombrunner) · [Source](https://github.com/nylssoft/TsBombRunner)
-- **Harry Potter and the Sorcerer's Stone (PC browser port, requires disc image)** · [Play](https://baestheorem.github.io/sorcerers-stone/) · [Source](https://github.com/BaesTheorem/sorcerers-stone)
-- **Midnight Club 3: DUB Edition Remix (MC3DE, local build)** · [Source](https://github.com/KieranDevvs/MC3DE)
-- **Super Mario 68K (calculator game web port)** · [Play](https://sm68k.n8pjl.ca/) · [Source](https://github.com/n8pjl/supermario68k)
-- **Sokoban (but you move the warehouse, not the guy)** · [Play](https://playdeezgames.github.io/move-the-warehouse/) · [Source](https://github.com/playdeezgames/move-the-warehouse)
-- **The Lost Kingdom's Destiny II (Odin/WebAssembly port)** · [Play](https://playdeezgames.github.io/the-lost-kingdoms-destiny-ii/) · [Source](https://github.com/playdeezgames/the-lost-kingdoms-destiny-ii)
+- **Ayanami Raising Project: Master Edition** · [Play](https://rei.ayanami.date/) · [Source](https://github.com/waifwu/Rei)
+- **BioShock 3D (BREW emulation, offline HTML release)** · [Source](https://github.com/Trenza1ore/Bioshock-3D-in-Browser)
+- **Chimebound (Blood/WebAssembly)** · [Play](https://janbures.dev/chimebound) · [Source](https://github.com/jan-bures/chimebound-blood)
+- **DiggerWeb (UE5 DiggerDemo browser port)** · [Play](https://eleldavid.github.io/DiggerWeb/) · [Source](https://github.com/ELELDavid/DiggerWeb)
+- **Dungeon Master (Amiga 3.6, English)** · [Play](https://dm.ricky.lu/) · [Source](https://github.com/efrancis/dm-web)
+- **Fish Fillets NG (Web Generation)** · [Play](https://fishfillets.suchan.cz/) · [Source](https://github.com/martinsuchan/ffwg)
+- **Here Come The Cats** · [Play](https://ytsodacan.github.io/here-come-the-cats-web/) · [Source](https://github.com/ytsodacan/here-come-the-cats-web)
+- **Mario 3 (RISC OS prototype demo)** · [Play](https://mysticalg.github.io/mario3-browser/) · [Source](https://github.com/mysticalg/mario3-browser)
+- **Secret of Evangelion** · [Play](https://secret.ayanami.date/) · [Source](https://github.com/waifwu/EvaSecret)
 
 ## How to read this list
 
@@ -57,7 +60,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 46</sub>
+## A <sub>· 47</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -106,13 +109,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Atomiks |  | [📦 midzer/atomiks](https://github.com/midzer/atomiks) |
 | ⭐ Autobahn Raser III (NostalgiaRealm) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/autobahnraser3/) | [📦 NostalgiaRealm/Autobahn-Raser-III](https://github.com/NostalgiaRealm/Autobahn-Raser-III) |
 | AXIS (2005) |  | [📦 reikop/axis-web](https://github.com/reikop/axis-web) |
+| ⭐ Ayanami Raising Project: Master Edition | [▶ rei.ayanami.date](https://rei.ayanami.date/) | [📦 waifwu/Rei](https://github.com/waifwu/Rei) |
 | Azimuth |  | [📦 midzer/azimuth](https://github.com/midzer/azimuth) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
 <a id="b"></a>
 
-## B <sub>· 76</sub>
+## B <sub>· 77</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -157,6 +161,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ The Binding of Isaac: Repentance | [▶ tboi.online](https://tboi.online/) | [📦 chiikabu/the-browsing-of-isaac](https://github.com/chiikabu/the-browsing-of-isaac) |
 | Biolab Disaster |  | [📦 phoboslab/high_biolab](https://github.com/phoboslab/high_biolab) |
 | ⭐ A Bite at Freddy's | [▶ gn-math.dev](https://gn-math.dev/?id=258) | [📦 freebuisness/assets/tree/main/258](https://github.com/freebuisness/assets/tree/main/258) |
+| BioShock 3D (BREW emulation, offline HTML release) |  | [📦 Trenza1ore/Bioshock-3D-in-Browser](https://github.com/Trenza1ore/Bioshock-3D-in-Browser) |
 | BLACK (BLACK Web) |  | [📦 GuiSilva011/black-web](https://github.com/GuiSilva011/black-web) |
 | Black Hole Fishing |  | [📦 mynamescrax/gamesforaetheris/tree/main/blackholefishing](https://github.com/mynamescrax/gamesforaetheris/tree/main/blackholefishing) |
 | ⭐ Blast Corps (DozerEncore) | [▶ doridian.github.io](https://doridian.github.io/DozerEncore/) | [📦 Doridian/DozerEncore](https://github.com/Doridian/DozerEncore) |
@@ -197,7 +202,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 91</sub>
+## C <sub>· 92</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -233,6 +238,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Cheese Rolling | [▶ wasm.rip](https://wasm.rip/files/cheese-rolling/index.html) |  |
 | Cheesed Up 1.3.1 |  | [📦 burnedpopcorn/Cheesed-Up-1.3.1-Web-Port](https://github.com/burnedpopcorn/Cheesed-Up-1.3.1-Web-Port) |
 | Chicken Run (PC and WebAssembly port) |  | [📦 the-dharex/Chicken_Run](https://github.com/the-dharex/Chicken_Run) |
+| ⭐ Chimebound (Blood/WebAssembly) | [▶ janbures.dev](https://janbures.dev/chimebound) | [📦 jan-bures/chimebound-blood](https://github.com/jan-bures/chimebound-blood) |
 | Chip's Challenge (chipdx) |  | [📦 CasualX/chipdx](https://github.com/CasualX/chipdx) |
 | ⭐ Christmas Massacre | [▶ gn-math.dev](https://gn-math.dev/?id=734) | [📦 web-ports/christmas-massacre](https://github.com/web-ports/christmas-massacre) |
 | ⭐ Chromium B.S.U. | [▶ midzer.de](https://midzer.de/wasm/chromium-bsu/) | [📦 midzer/chromium-bsu](https://github.com/midzer/chromium-bsu) |
@@ -297,7 +303,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 93</sub>
+## D <sub>· 95</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -331,6 +337,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Dictators:No Peace Countryballs |  | [📦 web-ports/countryballsdictator](https://github.com/web-ports/countryballsdictator) |
 | ⭐ Diddy Kong Racing (Golden Balloon) | [▶ akratch.github.io](https://akratch.github.io/golden-balloon/) | [📦 akratch/goldenballoon](https://github.com/akratch/goldenballoon) |
 | ⭐ A Difficult Game About Climbing | [▶ gn-math.dev](https://gn-math.dev/?id=672) | [📦 web-ports/adgac](https://github.com/web-ports/adgac) |
+| ⭐ DiggerWeb (UE5 DiggerDemo browser port) | [▶ eleldavid.github.io](https://eleldavid.github.io/DiggerWeb/) | [📦 ELELDavid/DiggerWeb](https://github.com/ELELDavid/DiggerWeb) |
 | Digital Logic Simulator |  | [📦 thecheetoman/DLSWebPort](https://github.com/thecheetoman/DLSWebPort) |
 | ⭐ Dink Smallwood (GNU FreeDink on PlayChive) | [▶ playchive.ir](https://playchive.ir/freedink.html) | [📦 MahanKenway/PlayChive/blob/main/freedink.html](https://github.com/MahanKenway/PlayChive/blob/main/freedink.html) |
 | ⭐ Do NOT Take This Cat Home | [▶ gn-math.github.io](https://gn-math.github.io/web-port/donottakethiscathome/) | [📦 genizy/web-port/tree/main/donottakethiscathome](https://github.com/genizy/web-port/tree/main/donottakethiscathome) |
@@ -392,6 +399,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Dune II | [▶ dune2js.com](https://dune2js.com/) | [📦 midzer/OpenDUNE](https://github.com/midzer/OpenDUNE) |
 | DUNE II TG | [▶ rgc.zone](https://rgc.zone/ports/dune2tg/index.html) |  |
 | Dungeon Keeper | [▶ dk-browser.tiiny.site](https://dk-browser.tiiny.site/) |  |
+| ⭐ Dungeon Master (Amiga 3.6, English) | [▶ dm.ricky.lu](https://dm.ricky.lu/) | [📦 efrancis/dm-web](https://github.com/efrancis/dm-web) |
 | Dungeon Rush |  | [📦 midzer/DungeonRush](https://github.com/midzer/DungeonRush) |
 | Dynasty Warriors 5: Empires (WebGPU build) |  | [📦 awest813/dwempires-recomp](https://github.com/awest813/dwempires-recomp) |
 
@@ -418,7 +426,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 75</sub>
+## F <sub>· 76</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -452,6 +460,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Fireworks! (Andkon HTML5 port) | [▶ andkon.dev](https://andkon.dev/fireworks-html5/) | [📦 andkondev/fireworks-html5](https://github.com/andkondev/fireworks-html5) |
 | ⭐ FISH | [▶ gn-math.dev](https://gn-math.dev/?id=761) | [📦 web-ports/fish](https://github.com/web-ports/fish) |
 | ⭐ Fish Fillets (Fish Fillets 4ever) | [▶ fishfillets.net](https://fishfillets.net/) | [📦 ff4e/ff4e.github.io](https://github.com/ff4e/ff4e.github.io) |
+| ⭐ Fish Fillets NG (Web Generation) | [▶ fishfillets.suchan.cz](https://fishfillets.suchan.cz/) | [📦 martinsuchan/ffwg](https://github.com/martinsuchan/ffwg) |
 | Five Nighs at Epstein's |  | [📦 web-ports/fnae](https://github.com/web-ports/fnae) |
 | Five Nights at Candy's | [▶ gn-math.dev](https://gn-math.dev/?id=503) |  |
 | Five Nights at Candy's 1 |  | [📦 web-ports/fnac/tree/main/1](https://github.com/web-ports/fnac/tree/main/1) |
@@ -572,7 +581,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 53</sub>
+## H <sub>· 54</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -601,6 +610,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Helltaker | [▶ gn-math.dev](https://gn-math.dev/?id=790) | [📦 larpinguser/Helltaker-Web/tree/main/helltakerweb](https://github.com/larpinguser/Helltaker-Web/tree/main/helltakerweb) |
 | ⭐ Helltaker (2) | [▶ wasm.rip](https://wasm.rip/files/Helltaker/helltaker.html) | [📦 reeyuki/Helltaker-Webport](https://github.com/reeyuki/Helltaker-Webport) |
 | Help Hannah's Horse |  | [📦 midzer/hannah](https://github.com/midzer/hannah) |
+| ⭐ Here Come The Cats | [▶ ytsodacan.github.io](https://ytsodacan.github.io/here-come-the-cats-web/) | [📦 ytsodacan/here-come-the-cats-web](https://github.com/ytsodacan/here-come-the-cats-web) |
 | HERETIC / HEXEN | [▶ rgc.zone](https://rgc.zone/ports/heretichex/index.html) |  |
 | Heroes of Might and magic 3 for Web |  | [📦 caiiiycuk/vcmi-wasm](https://github.com/caiiiycuk/vcmi-wasm) |
 | ⭐ Heroes of Might and Magic II | [▶ midzer.de](https://midzer.de/wasm/heroes2/) | [📦 midzer/fheroes2](https://github.com/midzer/fheroes2) |
@@ -761,7 +771,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 80</sub>
+## M <sub>· 81</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -775,6 +785,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Marathon 2 / Infinity (AlephWeb) |  | [📦 TotallyGatsby/AlephWeb](https://github.com/TotallyGatsby/AlephWeb) |
 | Marble Blast Gold & Marble Blast Platinum |  | [📦 Vanilagy/MarbleBlast](https://github.com/Vanilagy/MarbleBlast) |
 | Marble Marcher (WebGPU; early development) |  | [📦 grinstead/MarbleMarcherWebGPU](https://github.com/grinstead/MarbleMarcherWebGPU) |
+| ⭐ Mario 3 (RISC OS prototype demo) | [▶ mysticalg.github.io](https://mysticalg.github.io/mario3-browser/) | [📦 mysticalg/mario3-browser](https://github.com/mysticalg/mario3-browser) |
 | Mario Kart Wii (WebCompiled) |  | [📦 dynamiteswag81/webcompiled](https://github.com/dynamiteswag81/webcompiled) |
 | Mario Party (n64hub recomp) |  | [📦 n64hub/mario-party-recomp](https://github.com/n64hub/mario-party-recomp) |
 | Mario Party 2 (n64hub recomp) |  | [📦 n64hub/mario-party-2-recomp](https://github.com/n64hub/mario-party-2-recomp) |
@@ -1091,7 +1102,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 174</sub>
+## S <sub>· 175</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1111,6 +1122,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | SDL Sopwith |  | [📦 fragglet/sdl-sopwith](https://github.com/fragglet/sdl-sopwith) |
 | SDL-Ball |  | [📦 midzer/sdl-ball](https://github.com/midzer/sdl-ball) |
 | Seafarers of SPLORR!! (Odin port) |  | [📦 playdeezgames/seafarers-of-splorr](https://github.com/playdeezgames/seafarers-of-splorr) |
+| ⭐ Secret of Evangelion | [▶ secret.ayanami.date](https://secret.ayanami.date/) | [📦 waifwu/EvaSecret](https://github.com/waifwu/EvaSecret) |
 | Serial Experiments Lain (lainTSX) |  | [📦 ad044/lainTSX](https://github.com/ad044/lainTSX) |
 | Sesame Street: Elmo’s Letter Adventure (Source64) | [▶ source64.dev](https://source64.dev/) |  |
 | Sesame Street: Elmo’s Number Journey (Source64) | [▶ source64.dev](https://source64.dev/) |  |
