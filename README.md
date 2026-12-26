@@ -6,28 +6,20 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1225-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-706-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-885-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-373-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--25-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1231-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-706-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-885-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-373-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--26-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 25, 2026** · **+14 games**
+> **December 26, 2026** · **+6 games**
 
-- **Brain Age: Train Your Brain in Minutes a Day! (local build, requires US Rev 1 ROM)** · [Source](https://github.com/rustygraham/brainage-decomp-web)
-- **Brave Dwarves 2 Deluxe** · [Play](https://bravedwarves.com/) · [Source](https://github.com/theagon/bd2-web)
-- **D2 Survivors (local build, requires Diablo II or D2R files)** · [Source](https://github.com/smurfiez/d2-survivors-web)
-- **Dungeon Blitz (local server)** · [Source](https://github.com/AO-Miko/dungeon-blitz-web-port)
-- **Extreme Car Driving Simulator 4.0 (Android port, local server)** · [Source](https://github.com/tglsc/ecds-v4.0-webport)
-- **High School Hook Ups** · [Play](https://epictalescoder.github.io/high-school-hook-ups-web/) · [Source](https://github.com/EpicTalesCoder/high-school-hook-ups-web)
-- **Mystic Arts (1998)** · [Play](https://legerdo.github.io/mystic-arts-web/) · [Source](https://github.com/Legerdo/mystic-arts-web)
-- **PNG Rush** · [Play](https://millad456.github.io/png-rush-web/) · [Source](https://github.com/millad456/png-rush-web)
-- **Prehistorik (WebAssembly, requires DOS files)** · [Play](https://www.decompile.tools/re-prehistoric/game.html) · [Source](https://github.com/VorticonCmdr/re-prehistoric)
-- **Serious Sam: The Second Encounter (requires GOG 1.07 files)** · [Play](https://alter-space.biz.ua/serious-sam-tse) · [Source](https://github.com/Sany18/serious-sam-tse-web)
-- **Splatoon 2 (Splattershot, requires game files)** · [Play](https://splattershot.gurtt.net) · [Source](https://github.com/woahhcrackers/Splattershot-Web)
-- **TankTrouble Classic (requires game files)** · [Play](https://nlevi-dev.github.io/TankTrouble) · [Source](https://github.com/nlevi-dev/TankTrouble)
-- **Wonderful World of Eamon, The (Eamon Remastered)** · [Play](https://eamon-remastered.com) · [Source](https://github.com/kdechant/eamon)
-- **You Have 10 Seconds (local HTML)** · [Source](https://github.com/emr09-cmd/You-Have-10-Seconds--Webport)
+- **Five Nights at Treasure Island** · [Play](https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/) · [Source](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport)
+- **Prehistorik** · [Play](https://www.decompile.tools/re-prehistoric/game.html) · [Source](https://github.com/VorticonCmdr/re-prehistoric)
+- **Serious Sam: The Second Encounter** · [Play](https://alter-space.biz.ua/serious-sam-tse) · [Source](https://github.com/Sany18/serious-sam-tse-web)
+- **Splatoon 2** · [Play](https://splattershot.gurtt.net) · [Source](https://github.com/woahhcrackers/Splattershot-Web)
+- **TankTrouble Classic** · [Play](https://nlevi-dev.github.io/TankTrouble) · [Source](https://github.com/nlevi-dev/TankTrouble)
+- **The Wonderful World of Eamon** · [Play](https://eamon-remastered.com) · [Source](https://github.com/kdechant/eamon)
 
 ## How to read this list
 
@@ -1544,3 +1536,4 @@ their licenses and terms of use are defined by the respective repository authors
 - [TWS2401](https://github.com/TWS2401)
 - [q8j](https://github.com/q8j-dev)
 - [wasm.rip](https://wasm.rip)
+
