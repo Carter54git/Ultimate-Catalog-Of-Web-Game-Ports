@@ -6,20 +6,29 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1231-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-706-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-885-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-373-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--26-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1240-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-717-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-900-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-384-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--27-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 26, 2026** · **+6 games**
+> **December 27, 2026** · **+15 games**
 
-- **Five Nights at Treasure Island** · [Play](https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/) · [Source](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport)
-- **Prehistorik** · [Play](https://www.decompile.tools/re-prehistoric/game.html) · [Source](https://github.com/VorticonCmdr/re-prehistoric)
-- **Serious Sam: The Second Encounter** · [Play](https://alter-space.biz.ua/serious-sam-tse) · [Source](https://github.com/Sany18/serious-sam-tse-web)
-- **Splatoon 2** · [Play](https://splattershot.gurtt.net) · [Source](https://github.com/woahhcrackers/Splattershot-Web)
-- **TankTrouble Classic** · [Play](https://nlevi-dev.github.io/TankTrouble) · [Source](https://github.com/nlevi-dev/TankTrouble)
-- **The Wonderful World of Eamon** · [Play](https://eamon-remastered.com) · [Source](https://github.com/kdechant/eamon)
+- **Legend of Zelda: Breath of the Wild, The (requires Wii U game files)** · [Play](https://botw.slqnt.dev/) · [Source](https://github.com/slqntdevss/botw-port)
+- **Subnautica (slqnt, local server)** · [Source](https://github.com/slqntdevss/SubnauticaPort)
+- **Chiki's Chase (local server)** · [Source](https://github.com/gays-studio/chikis-chase)
+- **Roblox (experimental WebGPU client 0.574, local build)** · [Source](https://github.com/q8j-dev/roblox-prebyfron-web)
+- **Scorched Earth 1.5 (Rust/WebAssembly)** · [Play](https://www.decompile.tools/re-scorched-earth/) · [Source](https://github.com/VorticonCmdr/re-scorched-earth)
+- **Flare: Empyrean Campaign** · [Play](https://flare.13ruce.xyz) · [Source](https://github.com/I3ruc3/flare-web)
+- **M.U.G.E.N (wasmugen)** · [Play](https://retoradev.github.io/wasmugen/) · [Source](https://github.com/RetoraDev/wasmugen)
+- **Touhou 6: The Embodiment of Scarlet Devil (th06-wasm)** · [Play](https://th06-wasm.pages.dev/) · [Source](https://github.com/frizzy-cmd/th06-wasm)
+- **Dr Kawashima's Brain Training (requires European DS ROM)** · [Play](https://meneerkrabs.github.io/brainage-eu-web/) · [Source](https://github.com/meneerkrabs/brainage-eu-web)
+- **WinWar II 3.0** · [Play](https://aidyk.github.io/winwar2-web/) · [Source](https://github.com/aidyk/winwar2-web)
+- **Same GNOME** · [Play](https://pkahly.github.io/same-gnome-web/) · [Source](https://github.com/pkahly/same-gnome-web)
+- **FableFlight** · [Play](https://sejuo-kajio.github.io/FableFlight-Web/) · [Source](https://github.com/sejuo-kajio/FableFlight-Web)
+- **Quest (Dragon 32, 1981)** · [Play](https://edwardselby.github.io/quest-dragon32/) · [Source](https://github.com/edwardselby/quest-dragon32)
+- **Impossible Game, The (iOS 1.5.9, local build)** · [Source](https://github.com/slideglide/tig-web)
+- **Five Nights at Treasure Island (v1.2.2)** · [Play](https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/) · [Source](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport)
 
 ## How to read this list
 
@@ -201,7 +210,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 92</sub>
+## C <sub>· 93</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -237,6 +246,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Cheese Rolling | [▶ wasm.rip](https://wasm.rip/files/cheese-rolling/index.html) |  |
 | Cheesed Up 1.3.1 |  | [📦 burnedpopcorn/Cheesed-Up-1.3.1-Web-Port](https://github.com/burnedpopcorn/Cheesed-Up-1.3.1-Web-Port) |
 | Chicken Run (PC and WebAssembly port) |  | [📦 the-dharex/Chicken_Run](https://github.com/the-dharex/Chicken_Run) |
+| Chiki's Chase (local server) |  | [📦 gays-studio/chikis-chase](https://github.com/gays-studio/chikis-chase) |
 | ⭐ Chimebound (Blood/WebAssembly) | [▶ janbures.dev](https://janbures.dev/chimebound) | [📦 jan-bures/chimebound-blood](https://github.com/jan-bures/chimebound-blood) |
 | Chip's Challenge (chipdx) |  | [📦 CasualX/chipdx](https://github.com/CasualX/chipdx) |
 | ⭐ Christmas Massacre | [▶ gn-math.dev](https://gn-math.dev/?id=734) | [📦 web-ports/christmas-massacre](https://github.com/web-ports/christmas-massacre) |
@@ -302,7 +312,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 97</sub>
+## D <sub>· 98</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -373,6 +383,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Downhill Domination | [▶ downhilldomination.online](https://downhilldomination.online/) |  |
 | Downhill Domination (downhill-revived) |  | [📦 skuza-oss/downhill-revived](https://github.com/skuza-oss/downhill-revived) |
 | Downhill Domination (downhill-web) |  | [📦 ekansh28/downhill-web](https://github.com/ekansh28/downhill-web) |
+| ⭐ Dr Kawashima's Brain Training (requires European DS ROM) | [▶ meneerkrabs.github.io](https://meneerkrabs.github.io/brainage-eu-web/) | [📦 meneerkrabs/brainage-eu-web](https://github.com/meneerkrabs/brainage-eu-web) |
 | Dragon Ball Z: Budokai 2 | [▶ budokai2onlline.cc](https://budokai2onlline.cc/) |  |
 | Dragon Ball Z: Budokai 3 | [▶ dragonballbudokai3.online](https://dragonballbudokai3.online/) |  |
 | Dragon Ball Z: Budokai Tenkaichi 2 | [▶ dragonballbt2.online](https://dragonballbt2.online/) |  |
@@ -428,12 +439,13 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 76</sub>
+## F <sub>· 79</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | F-Zero X (n64hub recomp) |  | [📦 n64hub/f-zero-x-recomp](https://github.com/n64hub/f-zero-x-recomp) |
 | ⭐ F1 Race (MTK) | [▶ lab.exlmoto.ru](https://lab.exlmoto.ru/f1/) | [📦 EXL/F1-Race](https://github.com/EXL/F1-Race) |
+| ⭐ FableFlight | [▶ sejuo-kajio.github.io](https://sejuo-kajio.github.io/FableFlight-Web/) | [📦 sejuo-kajio/FableFlight-Web](https://github.com/sejuo-kajio/FableFlight-Web) |
 | Fade To Black |  | [📦 midzer/f2bgl](https://github.com/midzer/f2bgl) |
 | ⭐ Fallout | [▶ gn-math.dev](https://gn-math.dev/?id=585) | [📦 midzer/fallout1-ce](https://github.com/midzer/fallout1-ce) |
 | Fallout 2 |  | [📦 roginvs/fallout2-ce](https://github.com/roginvs/fallout2-ce) |
@@ -484,8 +496,10 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Five Nights at Freddy's: World | [▶ gn-math.dev](https://gn-math.dev/?id=190) | [📦 irv77/hd_fnaf/tree/main/w](https://github.com/irv77/hd_fnaf/tree/main/w) |
 | ⭐ Five Nights at Frickbear's 3 | [▶ gn-math.dev](https://gn-math.dev/?id=813) | [📦 Reeyuki/frickbears3port](https://github.com/Reeyuki/frickbears3port/) |
 | Five Nights at Last Breath | [▶ gn-math.dev](https://gn-math.dev/?id=750) |  |
+| ⭐ Five Nights at Treasure Island (v1.2.2) | [▶ iordbeerus.github.io](https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/) | [📦 IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport) |
 | Five Nights in Anime 3D |  | [📦 Reeyuki/fivenightsanime3dport](https://github.com/Reeyuki/fivenightsanime3dport) |
 | Flare |  | [📦 midzer/flare-engine](https://github.com/midzer/flare-engine) |
+| ⭐ Flare: Empyrean Campaign | [▶ flare.13ruce.xyz](https://flare.13ruce.xyz) | [📦 I3ruc3/flare-web](https://github.com/I3ruc3/flare-web) |
 | Flashback |  | [📦 midzer/reminiscence](https://github.com/midzer/reminiscence) |
 | FlatOut 2 (dezm0n web port) | [▶ itch.io](https://itch.io/event/46481004) |  |
 | FlatOut 2 Derby | [▶ fo2derby.ru](https://fo2derby.ru/) |  |
@@ -647,7 +661,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="i"></a>
 
-## I <sub>· 13</sub>
+## I <sub>· 14</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -656,6 +670,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | I Wanna Be The Guy | [▶ gn-math.dev](https://gn-math.dev/?id=834) |  |
 | Ignition |  | [📦 xesf/ignition](https://github.com/xesf/ignition) |
 | ⭐ IMA Traveller (SDL2 web port) | [▶ erik-larsen.github.io](https://erik-larsen.github.io/ima-traveller-sdl2-gles2/) | [📦 erik-larsen/ima-traveller-sdl2-gles2](https://github.com/erik-larsen/ima-traveller-sdl2-gles2) |
+| Impossible Game, The (iOS 1.5.9, local build) |  | [📦 slideglide/tig-web](https://github.com/slideglide/tig-web) |
 | ⭐ In Stars and Time | [▶ gn-math.dev](https://gn-math.dev/?id=667) | [📦 Reeyuki/InStarsAndTime](https://github.com/Reeyuki/InStarsAndTime) |
 | In Stars and Time (2) |  | [📦 web-ports/in-stars-and-time](https://github.com/web-ports/in-stars-and-time) |
 | Incubation: Time Is Running Out (Remake) |  | [📦 n0madic/IncubationRemake](https://github.com/n0madic/IncubationRemake) |
@@ -727,7 +742,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 38</sub>
+## L <sub>· 39</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -742,6 +757,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ The Legend of Zelda (ZQuest Classic) | [▶ web.zquestclassic.com](https://web.zquestclassic.com/play/) | [📦 ZQuestClassic/ZQuestClassic](https://github.com/ZQuestClassic/ZQuestClassic) |
 | The Legend of Zelda - A Link to the Past |  | [📦 midzer/zelda3](https://github.com/midzer/zelda3) |
 | The Legend of Zelda - A Link to the Past (lttp, WebGL remake) |  | [📦 englercj/lttp](https://github.com/englercj/lttp) |
+| ⭐ Legend of Zelda: Breath of the Wild, The (requires Wii U game files) | [▶ botw.slqnt.dev](https://botw.slqnt.dev/) | [📦 slqntdevss/botw-port](https://github.com/slqntdevss/botw-port) |
 | The Legend of Zelda: Link's Awakening DX (linksawakening-portable) |  | [📦 sp00nznet/linksawakening-portable](https://github.com/sp00nznet/linksawakening-portable) |
 | ⭐ The Legend of Zelda: Ocarina of Time (oot-cleanroom) | [▶ andrewnakas.github.io](https://andrewnakas.github.io/oot-cleanroom/) | [📦 andrewnakas/oot-cleanroom](https://github.com/andrewnakas/oot-cleanroom) |
 | ⭐ The Legend of Zelda: Twilight Princess (Dusklight) | [▶ dusklight.pages.dev](https://dusklight.pages.dev/) | [📦 caribbeansc/dusklight](https://github.com/caribbeansc/dusklight) |
@@ -774,10 +790,11 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 82</sub>
+## M <sub>· 83</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
+| ⭐ M.U.G.E.N (wasmugen) | [▶ retoradev.github.io](https://retoradev.github.io/wasmugen/) | [📦 RetoraDev/wasmugen](https://github.com/RetoraDev/wasmugen) |
 | Madden NFL 08 | [▶ maddennfl08.online](https://maddennfl08.online/) |  |
 | Magic Sushi |  | [📦 EXL/Magic-Sushi](https://github.com/EXL/Magic-Sushi) |
 | Magic Tower: 50 Floors | [▶ wasmarcade.app](https://wasmarcade.app/play/magic-tower) |  |
@@ -1029,7 +1046,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="q"></a>
 
-## Q <sub>· 15</sub>
+## Q <sub>· 16</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1046,6 +1063,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Quake III Arena (q3js) | [▶ q3js.com](https://q3js.com/) | [📦 lklacar/q3js](https://github.com/lklacar/q3js) |
 | Quake TG | [▶ rgc.zone](https://rgc.zone/ports/quaketg/index.html) |  |
 | QuakeWorld | [▶ q1.pieter.com](http://q1.pieter.com) |  |
+| ⭐ Quest (Dragon 32, 1981) | [▶ edwardselby.github.io](https://edwardselby.github.io/quest-dragon32/) | [📦 edwardselby/quest-dragon32](https://github.com/edwardselby/quest-dragon32) |
 | Quest for Al-Qa'eda | [▶ rgc.zone](https://rgc.zone/ports/8790-quest-alqaeda/run.html) |  |
 | Quest for Hussein | [▶ rgc.zone](https://rgc.zone/ports/8789-quest-hussein/run.html) |  |
 
@@ -1053,7 +1071,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 46</sub>
+## R <sub>· 47</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1091,6 +1109,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Rise of the Triad |  | [📦 midzer/rottexpr](https://github.com/midzer/rottexpr) |
 | ⭐ Road Rash (1996 PC, road-sdl2-rash) | [▶ speedydevil007.github.io](https://speedydevil007.github.io/road-sdl2-rash/) | [📦 speedydevil007/road-sdl2-rash](https://github.com/speedydevil007/road-sdl2-rash) |
 | Road Rash (Three.js) | [▶ roadrash.pages.dev](https://roadrash.pages.dev/) |  |
+| Roblox (experimental WebGPU client 0.574, local build) |  | [📦 q8j-dev/roblox-prebyfron-web](https://github.com/q8j-dev/roblox-prebyfron-web) |
 | Rockbot |  | [📦 midzer/rockbot](https://github.com/midzer/rockbot) |
 | Rocks'n'Diamonds | [▶ artsoft.org](https://www.artsoft.org/rocksndiamonds/) |  |
 | RollerCoaster Tycoon 2 (OpenRCT2) | [▶ rgc.zone](https://rgc.zone/ports/openrct2/index.html) |  |
@@ -1108,19 +1127,21 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 177</sub>
+## S <sub>· 180</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | ⭐ S.P.L.I.T | [▶ gn-math.dev](https://gn-math.dev/?id=839) | [📦 degloved-net/s.p.l.i.t](https://github.com/degloved-net/s.p.l.i.t) |
 | ⭐ S.T.A.L.K.E.R.: Call of Pripyat (ZoneVM) | [▶ zonevm.btr.pm](https://zonevm.btr.pm/) | [📦 x8BitRain/zone-vm](https://github.com/x8BitRain/zone-vm) |
 | ⭐ Saihate Station (さいはて駅) | [▶ gn-math.dev](https://gn-math.dev/?id=737) | [📦 web-ports/saihate-station](https://github.com/web-ports/saihate-station) |
+| ⭐ Same GNOME | [▶ pkahly.github.io](https://pkahly.github.io/same-gnome-web/) | [📦 pkahly/same-gnome-web](https://github.com/pkahly/same-gnome-web) |
 | Samogonki (Moonshine Racers) |  | [📦 KD-lab-Open-Source/Samogonki](https://github.com/KD-lab-Open-Source/Samogonki) |
 | Samokatogeddon (Carmageddon II mod) | [▶ rgc.zone](https://rgc.zone/ports/carma2/index.html) |  |
 | San Francisco Rush 2049 (Recomp) |  | [📦 n64hub/rush-2049-recomp](https://github.com/n64hub/rush-2049-recomp) |
 | Saturday Night Slam Masters (ssm-online) |  | [📦 GinoDaza/ssm-online](https://github.com/GinoDaza/ssm-online) |
 | Scampton The Great | [▶ gn-math.dev](https://gn-math.dev/?id=802) |  |
 | ⭐ Schoolboy Runaway | [▶ gn-math.github.io](https://gn-math.github.io/web-port/schoolboy-runaway/) | [📦 genizy/web-port/tree/main/schoolboy-runaway](https://github.com/genizy/web-port/tree/main/schoolboy-runaway) |
+| ⭐ Scorched Earth 1.5 (Rust/WebAssembly) | [▶ www.decompile.tools](https://www.decompile.tools/re-scorched-earth/) | [📦 VorticonCmdr/re-scorched-earth](https://github.com/VorticonCmdr/re-scorched-earth) |
 | Scoutdingo |  | [📦 web-ports/scoutdingo](https://github.com/web-ports/scoutdingo) |
 | ⭐ SCP: Containment Breach | [▶ wasm.rip](https://wasm.rip/files/scp/index.html) | [📦 larpinguser/q8j](https://github.com/larpinguser/q8j) |
 | ⭐ SCP: Containment Breach (q8j-dev WebGPU port) | [▶ q8j-dev.github.io](https://q8j-dev.github.io/SCP-Containment-Breach-Web/) | [📦 q8j-dev/SCP-Containment-Breach-Web](https://github.com/q8j-dev/SCP-Containment-Breach-Web) |
@@ -1247,6 +1268,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Stunt Car Racer (Stunt Car Remake) |  | [📦 ptitSeb/stuntcarremake](https://github.com/ptitSeb/stuntcarremake) |
 | Stunts (PlayStunts) | [▶ playstunts.com](https://playstunts.com/) |  |
 | Stunts (stunts-hd) |  | [📦 mr-finster/stunts-hd](https://github.com/mr-finster/stunts-hd) |
+| Subnautica (slqnt, local server) |  | [📦 slqntdevss/SubnauticaPort](https://github.com/slqntdevss/SubnauticaPort) |
 | ⭐ SubSpace (dare-client) | [▶ subspacefoundation.com](https://subspacefoundation.com/play) | [📦 subspace-foundation/dare-client](https://github.com/subspace-foundation/dare-client) |
 | Subway Surfers: Las Vegas |  | [📦 Toastiest64/Las-Vegas](https://github.com/Toastiest64/Las-Vegas) |
 | Sugary Spire |  | [📦 burnedpopcorn/Sugary-Spire-Web-Port](https://github.com/burnedpopcorn/Sugary-Spire-Web-Port) |
@@ -1294,7 +1316,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 48</sub>
+## T <sub>· 49</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1314,6 +1336,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Tony Hawk's Underground 2 | [▶ tonyhawksunderground2.online](https://tonyhawksunderground2.online/) |  |
 | Tony Hawk's Underground 2 (thug2-web) |  | [📦 Loosemond/thug2-web](https://github.com/Loosemond/thug2-web) |
 | Total Annihilation: Kingdoms (OpenKingdoms) |  | [📦 OpenKingdoms/OpenKingdoms](https://github.com/OpenKingdoms/OpenKingdoms) |
+| ⭐ Touhou 6: The Embodiment of Scarlet Devil (th06-wasm) | [▶ th06-wasm.pages.dev](https://th06-wasm.pages.dev/) | [📦 frizzy-cmd/th06-wasm](https://github.com/frizzy-cmd/th06-wasm) |
 | ⭐ Touhou 8: Imperishable Night (th08-rs, requires game files) | [▶ kauri-off.github.io](https://kauri-off.github.io/th08-rs/) | [📦 kauri-off/th08-rs](https://github.com/kauri-off/th08-rs) |
 | Turok 2: Seeds of Evil (turok-2-recomp) |  | [📦 n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) |
 | Turok 3: Shadow of Oblivion (turok-3-recomp) |  | [📦 n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) |
@@ -1405,7 +1428,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="w"></a>
 
-## W <sub>· 40</sub>
+## W <sub>· 41</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1430,6 +1453,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Wii Forecast Channel (forecast-channel-web) |  | [📦 ravensclawx/forecast-channel-web](https://github.com/ravensclawx/forecast-channel-web) |
 | William Shatner's TekWar | [▶ rgc.zone](https://rgc.zone/ports/8777-tekwar/run.html) |  |
 | Wine Assembly (Windows games in the browser: RollerCoaster Tycoon, Space Cadet…) |  | [📦 Emupedia/wine-assembly](https://github.com/Emupedia/wine-assembly) |
+| ⭐ WinWar II 3.0 | [▶ aidyk.github.io](https://aidyk.github.io/winwar2-web/) | [📦 aidyk/winwar2-web](https://github.com/aidyk/winwar2-web) |
 | ⭐ WipEout | [▶ phoboslab.org](https://phoboslab.org/wipegame/) | [📦 phoboslab/wipeout-rewrite](https://github.com/phoboslab/wipeout-rewrite) |
 | ⭐ Witch's Heart | [▶ gn-math.github.io](https://gn-math.github.io/web-port/witch-heart/) | [📦 genizy/web-port/tree/main/witch-heart](https://github.com/genizy/web-port/tree/main/witch-heart) |
 | Witchaven | [▶ rgc.zone](https://rgc.zone/ports/8783-witchaven/run.html) |  |
@@ -1536,4 +1560,3 @@ their licenses and terms of use are defined by the respective repository authors
 - [TWS2401](https://github.com/TWS2401)
 - [q8j](https://github.com/q8j-dev)
 - [wasm.rip](https://wasm.rip)
-
