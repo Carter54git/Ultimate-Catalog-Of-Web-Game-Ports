@@ -6,29 +6,32 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1240-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-717-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-900-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-384-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--27-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1258-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-734-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-918-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-401-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--28-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 27, 2026** · **+15 games**
+> **December 28, 2026** · **+18 games**
 
-- **Legend of Zelda: Breath of the Wild, The (requires Wii U game files)** · [Play](https://botw.slqnt.dev/) · [Source](https://github.com/slqntdevss/botw-port)
-- **Subnautica (slqnt, local server)** · [Source](https://github.com/slqntdevss/SubnauticaPort)
-- **Chiki's Chase (local server)** · [Source](https://github.com/gays-studio/chikis-chase)
-- **Roblox (experimental WebGPU client 0.574, local build)** · [Source](https://github.com/q8j-dev/roblox-prebyfron-web)
-- **Scorched Earth 1.5 (Rust/WebAssembly)** · [Play](https://www.decompile.tools/re-scorched-earth/) · [Source](https://github.com/VorticonCmdr/re-scorched-earth)
-- **Flare: Empyrean Campaign** · [Play](https://flare.13ruce.xyz) · [Source](https://github.com/I3ruc3/flare-web)
-- **M.U.G.E.N (wasmugen)** · [Play](https://retoradev.github.io/wasmugen/) · [Source](https://github.com/RetoraDev/wasmugen)
-- **Touhou 6: The Embodiment of Scarlet Devil (th06-wasm)** · [Play](https://th06-wasm.pages.dev/) · [Source](https://github.com/frizzy-cmd/th06-wasm)
-- **Dr Kawashima's Brain Training (requires European DS ROM)** · [Play](https://meneerkrabs.github.io/brainage-eu-web/) · [Source](https://github.com/meneerkrabs/brainage-eu-web)
-- **WinWar II 3.0** · [Play](https://aidyk.github.io/winwar2-web/) · [Source](https://github.com/aidyk/winwar2-web)
-- **Same GNOME** · [Play](https://pkahly.github.io/same-gnome-web/) · [Source](https://github.com/pkahly/same-gnome-web)
-- **FableFlight** · [Play](https://sejuo-kajio.github.io/FableFlight-Web/) · [Source](https://github.com/sejuo-kajio/FableFlight-Web)
-- **Quest (Dragon 32, 1981)** · [Play](https://edwardselby.github.io/quest-dragon32/) · [Source](https://github.com/edwardselby/quest-dragon32)
-- **Impossible Game, The (iOS 1.5.9, local build)** · [Source](https://github.com/slideglide/tig-web)
-- **Five Nights at Treasure Island (v1.2.2)** · [Play](https://iordbeerus.github.io/Five-Nights-at-Treasure-Island-V1.2.2-Webport/) · [Source](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport)
+- **Heroes of Might and Magic III (AlterSpace, VCMI)** · [Play](https://alter-space.biz.ua/homm-3/) · [Source](https://github.com/Sany18/homm3-web)
+- **Touhou 7: Perfect Cherry Blossom (th07-wasm)** · [Play](https://th07-wasm.pages.dev/) · [Source](https://github.com/frizzy-cmd/th07-wasm)
+- **Micro Machines 2: Turbo Tournament (requires game files)** · [Play](https://www.decompile.tools/re-mm2/) · [Source](https://github.com/VorticonCmdr/re-mm2)
+- **GODS (requires game files)** · [Play](https://www.decompile.tools/re-gods/) · [Source](https://github.com/VorticonCmdr/re-gods)
+- **Incredible Machine 2, The (requires game files)** · [Play](https://www.decompile.tools/re-tim2/) · [Source](https://github.com/VorticonCmdr/re-tim2)
+- **Ecstatica (requires CD ISO)** · [Play](https://www.decompile.tools/re-estatica/) · [Source](https://github.com/VorticonCmdr/re-estatica)
+- **DuckTales: The Quest for Gold (requires game files)** · [Play](https://www.decompile.tools/re-ducktales/) · [Source](https://github.com/VorticonCmdr/re-ducktales)
+- **Alien Breed (requires game files)** · [Play](https://www.decompile.tools/re-alienbreed/) · [Source](https://github.com/VorticonCmdr/re-alienbreed)
+- **Alley Cat (requires game files)** · [Play](https://www.decompile.tools/re-alleycat/) · [Source](https://github.com/VorticonCmdr/re-alleycat)
+- **Magic Pockets (requires game files)** · [Play](https://www.decompile.tools/re-magicpockets/) · [Source](https://github.com/VorticonCmdr/re-magicpockets)
+- **Duke Nukem (1991) (requires game files)** · [Play](https://www.decompile.tools/re-Duke/) · [Source](https://github.com/VorticonCmdr/re-Duke)
+- **Pushover (requires game files)** · [Play](https://www.decompile.tools/pushover/) · [Source](https://github.com/VorticonCmdr/pushover)
+- **LEGO Island 2: The Brickster's Revenge (Dutch)** · [Play](https://meneerkrabs.github.io/legoisland2-web/) · [Source](https://github.com/meneerkrabs/legoisland2-web)
+- **Een Wonderlijk Avontuur met Pardoes de Tovernar (Dutch)** · [Play](https://meneerkrabs.github.io/pardoes-web/) · [Source](https://github.com/meneerkrabs/pardoes-web)
+- **Ronja de Roversdochter (Dutch)** · [Play](https://meneerkrabs.github.io/ronja-web/) · [Source](https://github.com/meneerkrabs/ronja-web)
+- **Bas de Beer (Dutch)** · [Play](https://meneerkrabs.github.io/basdebeer-web/) · [Source](https://github.com/meneerkrabs/basdebeer-web)
+- **Kingdom of Saldimor** · [Play](https://lefterisxris.github.io/kingdom-of-saldimor/) · [Source](https://github.com/LefterisXris/kingdom-of-saldimor)
+- **Cocolani Island (Eish Safari Islands, local server)** · [Source](https://github.com/void717doll/cocolani)
 
 ## How to read this list
 
@@ -66,7 +69,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 47</sub>
+## A <sub>· 49</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -77,7 +80,9 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Ages of Conflict | [▶ wasm.rip](https://wasm.rip/files/aoc/index.html) |  |
 | Albion |  | [📦 IS4Code/Albion](https://github.com/IS4Code/Albion) |
 | ⭐ Alex Builds His Farm (Playmobil) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/playmobil_alex/) | [📦 NostalgiaRealm/Alex-Builds-His-Farm](https://github.com/NostalgiaRealm/Alex-Builds-His-Farm) |
+| ⭐ Alien Breed (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-alienbreed/) | [📦 VorticonCmdr/re-alienbreed](https://github.com/VorticonCmdr/re-alienbreed) |
 | ⭐ Alley Cat | [▶ petarov.github.io](https://petarov.github.io/alleycat.exe/) | [📦 petarov/alleycat.exe](https://github.com/petarov/alleycat.exe) |
+| ⭐ Alley Cat (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-alleycat/) | [📦 VorticonCmdr/re-alleycat](https://github.com/VorticonCmdr/re-alleycat) |
 | Alone in the Dark (aitd) |  | [📦 xesf/aitd](https://github.com/xesf/aitd) |
 | ⭐ Amanda The Adventurer | [▶ gn-math.github.io](https://gn-math.github.io/web-port/amanda-the-adventurer/) | [📦 genizy/web-port/tree/main/amanda-the-adventurer](https://github.com/genizy/web-port/tree/main/amanda-the-adventurer) |
 | Amazing Alex | [▶ nomadic-ua.itch.io](https://nomadic-ua.itch.io/amazing-alex) |  |
@@ -122,7 +127,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 79</sub>
+## B <sub>· 80</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -139,6 +144,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Banished (unbanished) |  | [📦 tanepiper/unbanished](https://github.com/tanepiper/unbanished) |
 | ⭐ Barbie Paardrijclub (NostalgiaRealm) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/barbiepaardrijclub/) | [📦 NostalgiaRealm/Barbie-Paardrijclub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub) |
 | Barnyard (BarnyardWeb) |  | [📦 TaronJar/BarnyardWeb](https://github.com/TaronJar/BarnyardWeb) |
+| ⭐ Bas de Beer (Dutch) | [▶ meneerkrabs.github.io](https://meneerkrabs.github.io/basdebeer-web/) | [📦 meneerkrabs/basdebeer-web](https://github.com/meneerkrabs/basdebeer-web) |
 | Bat to Bed Demo |  | [📦 gays-studio/BatToBed-DEMO-webport](https://github.com/gays-studio/BatToBed-DEMO-webport) |
 | Bat to the Heavens |  | [📦 gays-studio/bat-to-the-heavens](https://github.com/gays-studio/bat-to-the-heavens) |
 | ⭐ Battle City | [▶ battle-city.berrry.app](https://battle-city.berrry.app) | [📦 vgrichina/battlecity](https://github.com/vgrichina/battlecity) |
@@ -210,7 +216,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 93</sub>
+## C <sub>· 94</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -262,6 +268,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Click to Ten |  | [📦 BestSpark687090/bestspark-web-ports/tree/main/click-to-ten](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/click-to-ten) |
 | ⭐ Clover Pit | [▶ gn-math.dev](https://gn-math.dev/?id=716) | [📦 web-ports/clover-pit](https://github.com/web-ports/clover-pit) |
 | ⭐ Clustertruck | [▶ wasm.rip](https://wasm.rip/files/ClusterTruck/clustertruck.html) | [📦 wasmdotrip/Clustertruck-Port](https://github.com/wasmdotrip/Clustertruck-Port) |
+| Cocolani Island (Eish Safari Islands, local server) |  | [📦 void717doll/cocolani](https://github.com/void717doll/cocolani) |
 | Command & Conquer |  | [📦 midzer/Vanilla-Conquer](https://github.com/midzer/Vanilla-Conquer) |
 | Command & Conquer: Generals (wasm.com.br) | [▶ generals.wasm.com.br](https://generals.wasm.com.br/) |  |
 | ⭐ Command & Conquer: Generals - Zero Hour (GeneralsX for Web) | [▶ generals.fadilabib.com](https://generals.fadilabib.com/) | [📦 fadi-labib/generals-dx8wasm](https://github.com/fadi-labib/generals-dx8wasm) |
@@ -312,7 +319,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="d"></a>
 
-## D <sub>· 98</sub>
+## D <sub>· 100</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -396,10 +403,12 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Duck Life 8 | [▶ gn-math.dev](https://gn-math.dev/?id=695) |  |
 | Duck Life Adventure |  | [📦 aukak/duck-life-adventure](https://github.com/aukak/duck-life-adventure) |
 | Duck Life Adventure (2) |  | [📦 web-ports/duck-8](https://github.com/web-ports/duck-8) |
+| ⭐ DuckTales: The Quest for Gold (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-ducktales/) | [📦 VorticonCmdr/re-ducktales](https://github.com/VorticonCmdr/re-ducktales) |
 | Dude Simulator | [▶ dude-simulator-webgl.netlify.app](https://dude-simulator-webgl.netlify.app/) |  |
 | Dude Simulator 2 | [▶ dude-sim-2-webgl-ported-by-carteryes.netlify.app](https://dude-sim-2-webgl-ported-by-carteryes.netlify.app/) |  |
 | Duke Caribbean: Life's a Beach | [▶ rgc.zone](https://rgc.zone/ports/8779-duke-vacation/run.html) |  |
 | Duke It Out in D.C. | [▶ rgc.zone](https://rgc.zone/ports/8780-duke-dc/run.html) |  |
+| ⭐ Duke Nukem (1991) (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-Duke/) | [📦 VorticonCmdr/re-Duke](https://github.com/VorticonCmdr/re-Duke) |
 | ⭐ Duke Nukem 3D | [▶ midzer.de](https://midzer.de/wasm/duke3d/) | [📦 midzer/BelgianChocolateDuke3D](https://github.com/midzer/BelgianChocolateDuke3D) |
 | ⭐ Duke Nukem 3D (eduke32-wasm) | [▶ digitalcybersoft.github.io](https://digitalcybersoft.github.io/eduke32-wasm/) | [📦 digitalcybersoft/eduke32-wasm](https://github.com/digitalcybersoft/eduke32-wasm) |
 | Duke Nukem 3D TG | [▶ rgc.zone](https://rgc.zone/ports/duke3dtg/index.html) |  |
@@ -419,12 +428,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="e"></a>
 
-## E <sub>· 11</sub>
+## E <sub>· 13</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | ⭐ EA Sports Cricket 07 | [▶ cricket07.dhaiwat.com](https://cricket07.dhaiwat.com/) | [📦 Dhaiwat10/cricket07-browser](https://github.com/Dhaiwat10/cricket07-browser) |
 | Eaglercraft | [▶ rgc.zone](https://rgc.zone/ports/eaglecarftg/index.html) |  |
+| ⭐ Ecstatica (requires CD ISO) | [▶ www.decompile.tools](https://www.decompile.tools/re-estatica/) | [📦 VorticonCmdr/re-estatica](https://github.com/VorticonCmdr/re-estatica) |
+| ⭐ Een Wonderlijk Avontuur met Pardoes de Tovernar (Dutch) | [▶ meneerkrabs.github.io](https://meneerkrabs.github.io/pardoes-web/) | [📦 meneerkrabs/pardoes-web](https://github.com/meneerkrabs/pardoes-web) |
 | Egg Fried Rice |  |  |
 | ⭐ The Elder Scrolls Adventures: Redguard (Cyrus) | [▶ michidk.github.io](https://michidk.github.io/cyrus/game/) | [📦 michidk/cyrus](https://github.com/michidk/cyrus) |
 | ⭐ The Elder Scrolls III: Morrowind (OpenTES3) | [▶ play.opentes3.com](https://play.opentes3.com/) | [📦 Virtastic/OpenTES3](https://github.com/Virtastic/OpenTES3) |
@@ -527,7 +538,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 61</sub>
+## G <sub>· 62</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -554,6 +565,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | God of War: Chains of Olympus | [▶ godofwarchains.online](https://godofwarchains.online/) |  |
 | God of War: Chains of Olympus / Ghost of Sparta (PSP Web Recomp) |  | [📦 snuri00/psp-web-recomp](https://github.com/snuri00/psp-web-recomp) |
 | God of War: Ghost of Sparta | [▶ godofwarsparta.online](https://godofwarsparta.online/) |  |
+| ⭐ GODS (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-gods/) | [📦 VorticonCmdr/re-gods](https://github.com/VorticonCmdr/re-gods) |
 | Gold Miner Special Edition | [▶ wasmarcade.app](https://wasmarcade.app/play/gold-miner) |  |
 | ⭐ Golden Sun | [▶ shmargus.github.io](https://shmargus.github.io/GSRecomp/) | [📦 shmargus/GSRecomp](https://github.com/shmargus/GSRecomp) |
 | GoldenEye 007 (GoldenWeb64) | [▶ goldenweb64.com](https://goldenweb64.com/) |  |
@@ -597,7 +609,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 55</sub>
+## H <sub>· 56</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -631,6 +643,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Heroes of Might and magic 3 for Web |  | [📦 caiiiycuk/vcmi-wasm](https://github.com/caiiiycuk/vcmi-wasm) |
 | ⭐ Heroes of Might and Magic II | [▶ midzer.de](https://midzer.de/wasm/heroes2/) | [📦 midzer/fheroes2](https://github.com/midzer/fheroes2) |
 | Heroes of Might and Magic II (fheroes2, rgc.zone) | [▶ rgc.zone](https://rgc.zone/ports/fheroes2weblast/index.html) |  |
+| ⭐ Heroes of Might and Magic III (AlterSpace, VCMI) | [▶ alter-space.biz.ua](https://alter-space.biz.ua/homm-3/) | [📦 Sany18/homm3-web](https://github.com/Sany18/homm3-web) |
 | ⭐ Heroes of Might and Magic IV (HoMM4Recomp) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/HoMM4Recomp/) | [📦 GameRecomp/HoMM4Recomp](https://github.com/GameRecomp/HoMM4Recomp) |
 | Hexen II | [▶ dos.zone](https://dos.zone/hexen-2-fteqw/) |  |
 | Hexen II (Hexenwail) | [▶ hexenwail.github.io](https://hexenwail.github.io/hexenwail/) |  |
@@ -661,7 +674,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="i"></a>
 
-## I <sub>· 14</sub>
+## I <sub>· 15</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -673,6 +686,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Impossible Game, The (iOS 1.5.9, local build) |  | [📦 slideglide/tig-web](https://github.com/slideglide/tig-web) |
 | ⭐ In Stars and Time | [▶ gn-math.dev](https://gn-math.dev/?id=667) | [📦 Reeyuki/InStarsAndTime](https://github.com/Reeyuki/InStarsAndTime) |
 | In Stars and Time (2) |  | [📦 web-ports/in-stars-and-time](https://github.com/web-ports/in-stars-and-time) |
+| ⭐ Incredible Machine 2, The (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-tim2/) | [📦 VorticonCmdr/re-tim2](https://github.com/VorticonCmdr/re-tim2) |
 | Incubation: Time Is Running Out (Remake) |  | [📦 n0madic/IncubationRemake](https://github.com/n0madic/IncubationRemake) |
 | ⭐ Inscryption | [▶ wasm.rip](https://wasm.rip/files/inscryption/index.html) | [📦 Reeyuki/InscryptionWebport](https://github.com/Reeyuki/InscryptionWebport) |
 | ⭐ Invasiones | [▶ luciavmf.github.io](https://luciavmf.github.io/invasiones-web/) | [📦 luciavmf/invasiones-web](https://github.com/luciavmf/invasiones-web) |
@@ -706,7 +720,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="k"></a>
 
-## K <sub>· 27</sub>
+## K <sub>· 28</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -724,6 +738,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Kindergarten 3 | [▶ gn-math.dev](https://gn-math.dev/?id=501) | [📦 slqntdevss/Kindergarten3Port](https://github.com/slqntdevss/Kindergarten3Port) |
 | Kingdom Hearts: Chain of Memories (ReKHCoM, web alpha) |  | [📦 MatyMeatBoy/ReKHCom](https://github.com/MatyMeatBoy/ReKHCom) |
 | Kingdom Hearts: Chain of Memories (RepliCoM) | [▶ replicom.dev](https://replicom.dev/) |  |
+| ⭐ Kingdom of Saldimor | [▶ lefterisxris.github.io](https://lefterisxris.github.io/kingdom-of-saldimor/) | [📦 LefterisXris/kingdom-of-saldimor](https://github.com/LefterisXris/kingdom-of-saldimor) |
 | Kingdom Rush (Flash Edition) | [▶ wasmarcade.app](https://wasmarcade.app/play/kingdom-rush) |  |
 | KinitoPET |  | [📦 web-ports/kinito-pet](https://github.com/web-ports/kinito-pet) |
 | ⭐ Kino der Toten | [▶ kino-der-toten.pages.dev](http://kino-der-toten.pages.dev) | [📦 GoofyAhhBro69420/COD-ZOMBIES](https://github.com/GoofyAhhBro69420/COD-ZOMBIES) |
@@ -742,7 +757,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 39</sub>
+## L <sub>· 40</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -762,6 +777,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ The Legend of Zelda: Ocarina of Time (oot-cleanroom) | [▶ andrewnakas.github.io](https://andrewnakas.github.io/oot-cleanroom/) | [📦 andrewnakas/oot-cleanroom](https://github.com/andrewnakas/oot-cleanroom) |
 | ⭐ The Legend of Zelda: Twilight Princess (Dusklight) | [▶ dusklight.pages.dev](https://dusklight.pages.dev/) | [📦 caribbeansc/dusklight](https://github.com/caribbeansc/dusklight) |
 | ⭐ LEGO Island | [▶ isle.pizza](https://isle.pizza/) | [📦 isledecomp/isle.pizza](https://github.com/isledecomp/isle.pizza) |
+| ⭐ LEGO Island 2: The Brickster's Revenge (Dutch) | [▶ meneerkrabs.github.io](https://meneerkrabs.github.io/legoisland2-web/) | [📦 meneerkrabs/legoisland2-web](https://github.com/meneerkrabs/legoisland2-web) |
 | LEGO Racers | [▶ steponit.online](https://steponit.online/) |  |
 | ⭐ LEGO Star Wars: The Video Game | [▶ down1oads.github.io](https://down1oads.github.io/LSWWEB/) | [📦 Down1oads/LSWWEB](https://github.com/Down1oads/LSWWEB) |
 | LEGOLAND (1999) |  | [📦 facundosterzerforino/legoland-port](https://github.com/facundosterzerforino/legoland-port) |
@@ -790,12 +806,13 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 83</sub>
+## M <sub>· 85</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | ⭐ M.U.G.E.N (wasmugen) | [▶ retoradev.github.io](https://retoradev.github.io/wasmugen/) | [📦 RetoraDev/wasmugen](https://github.com/RetoraDev/wasmugen) |
 | Madden NFL 08 | [▶ maddennfl08.online](https://maddennfl08.online/) |  |
+| ⭐ Magic Pockets (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-magicpockets/) | [📦 VorticonCmdr/re-magicpockets](https://github.com/VorticonCmdr/re-magicpockets) |
 | Magic Sushi |  | [📦 EXL/Magic-Sushi](https://github.com/EXL/Magic-Sushi) |
 | Magic Tower: 50 Floors | [▶ wasmarcade.app](https://wasmarcade.app/play/magic-tower) |  |
 | ⭐ Maisy's Playhouse | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/maisysplayhouse/) | [📦 NostalgiaRealm/Maisys-Playhouse](https://github.com/NostalgiaRealm/Maisys-Playhouse) |
@@ -826,6 +843,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Metal Gear Solid: Integral (mgs1port, pre-alpha) |  | [📦 Otacon-spec/mgs1port](https://github.com/Otacon-spec/mgs1port) |
 | Meteor 60 Seconds |  | [📦 ThatWirdGuy/Meteor-60-Seconds-Web](https://github.com/ThatWirdGuy/Meteor-60-Seconds-Web) |
 | Micro Machines (scale-miniatures) |  | [📦 hivvu/scale-miniatures](https://github.com/hivvu/scale-miniatures) |
+| ⭐ Micro Machines 2: Turbo Tournament (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/re-mm2/) | [📦 VorticonCmdr/re-mm2](https://github.com/VorticonCmdr/re-mm2) |
 | Midnight Club 3: DUB Edition | [▶ midnighhtclub3.online](https://midnighhtclub3.online/) |  |
 | Midnight Club 3: DUB Edition (mc3-web) |  | [📦 LeandroDettmer/mc3-web](https://github.com/LeandroDettmer/mc3-web) |
 | ⭐ Midnight Club 3: DUB Edition (mc3-web-study) | [▶ dubedition.xyz](https://dubedition.xyz) | [📦 clydejuniorscripts/mc3-web-study](https://github.com/clydejuniorscripts/mc3-web-study) |
@@ -962,7 +980,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="p"></a>
 
-## P <sub>· 75</sub>
+## P <sub>· 76</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1041,6 +1059,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | PT Scoutdigo |  | [📦 burnedpopcorn/PT-Scoutdigo-Web-Port](https://github.com/burnedpopcorn/PT-Scoutdigo-Web-Port) |
 | PTWebLauncher |  | [📦 burnedpopcorn/PTWebLauncher](https://github.com/burnedpopcorn/PTWebLauncher) |
 | ⭐ Purble Place (decomp) | [▶ areshkew.github.io](https://areshkew.github.io/purble-place-decomp/) | [📦 Areshkew/purble-place-decomp](https://github.com/Areshkew/purble-place-decomp) |
+| ⭐ Pushover (requires game files) | [▶ www.decompile.tools](https://www.decompile.tools/pushover/) | [📦 VorticonCmdr/pushover](https://github.com/VorticonCmdr/pushover) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
@@ -1071,7 +1090,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 47</sub>
+## R <sub>· 48</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1115,6 +1134,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | RollerCoaster Tycoon 2 (OpenRCT2) | [▶ rgc.zone](https://rgc.zone/ports/openrct2/index.html) |  |
 | ⭐ Rolling Rob | [▶ advies-ruit.github.io](https://advies-ruit.github.io/rolling-rob/) | [📦 advies-ruit/rolling-rob](https://github.com/advies-ruit/rolling-rob) |
 | ⭐ Rolling Sky (web port) | [▶ rollingsky.3kh0.net](https://rollingsky.3kh0.net) | [📦 3kh0/rolling-sky](https://github.com/3kh0/rolling-sky) |
+| ⭐ Ronja de Roversdochter (Dutch) | [▶ meneerkrabs.github.io](https://meneerkrabs.github.io/ronja-web/) | [📦 meneerkrabs/ronja-web](https://github.com/meneerkrabs/ronja-web) |
 | ROUNDS |  | [📦 Nawsif/host/tree/main/ROUNDS](https://github.com/Nawsif/host/tree/main/ROUNDS) |
 | ⭐ Rugby 08 (mitchivin) | [▶ mitchivin.github.io](https://mitchivin.github.io/rugby08/) | [📦 mitchivin/rugby08](https://github.com/mitchivin/rugby08) |
 | Rugby 08 (rugby08-web) |  | [📦 IFAKA/rugby08-web](https://github.com/IFAKA/rugby08-web) |
@@ -1316,7 +1336,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 49</sub>
+## T <sub>· 50</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1337,6 +1357,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Tony Hawk's Underground 2 (thug2-web) |  | [📦 Loosemond/thug2-web](https://github.com/Loosemond/thug2-web) |
 | Total Annihilation: Kingdoms (OpenKingdoms) |  | [📦 OpenKingdoms/OpenKingdoms](https://github.com/OpenKingdoms/OpenKingdoms) |
 | ⭐ Touhou 6: The Embodiment of Scarlet Devil (th06-wasm) | [▶ th06-wasm.pages.dev](https://th06-wasm.pages.dev/) | [📦 frizzy-cmd/th06-wasm](https://github.com/frizzy-cmd/th06-wasm) |
+| ⭐ Touhou 7: Perfect Cherry Blossom (th07-wasm) | [▶ th07-wasm.pages.dev](https://th07-wasm.pages.dev/) | [📦 frizzy-cmd/th07-wasm](https://github.com/frizzy-cmd/th07-wasm) |
 | ⭐ Touhou 8: Imperishable Night (th08-rs, requires game files) | [▶ kauri-off.github.io](https://kauri-off.github.io/th08-rs/) | [📦 kauri-off/th08-rs](https://github.com/kauri-off/th08-rs) |
 | Turok 2: Seeds of Evil (turok-2-recomp) |  | [📦 n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) |
 | Turok 3: Shadow of Oblivion (turok-3-recomp) |  | [📦 n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) |
