@@ -6,13 +6,13 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1270-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-746-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-930-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-413-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--29-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1272-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-747-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-930-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-413-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--29-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 29, 2026** · **+12 games**
+> **December 29, 2026** · **+14 games**
 
 - **Schedule I** · [Play](https://thirstygithub.github.io/schedule-1-web/) · [Source](https://github.com/thirstygithub/schedule-1-web)
 - **Content Warning** · [Play](https://thirstygithub.github.io/content-warning-web/) · [Source](https://github.com/thirstygithub/content-warning-web)
@@ -26,6 +26,8 @@
 - **Closing Shift, The** · [Play](https://iordbeerus.github.io/The-Closing-Shift-Webport/) · [Source](https://github.com/IordBeerus/The-Closing-Shift-Webport)
 - **Kirubiru (Korean web port)** · [Play](https://legerdo.github.io/kirubiru_kor/) · [Source](https://github.com/Legerdo/kirubiru_kor)
 - **Slingshot (pkahly)** · [Play](https://pkahly.github.io/slingshot-web/) · [Source](https://github.com/pkahly/slingshot-web)
+- **Chronicles of the Early Tang (J2ME, Godot port)** · [Play](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html)
+- **Netherworld Chronicle: The Witch's Tale (J2ME, Godot port)** · [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html)
 
 ## How to read this list
 
@@ -210,7 +212,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 97</sub>
+## C <sub>· 98</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -221,7 +223,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Call of Duty Web Collection | [▶ cod-webports.pages.dev](https://cod-webports.pages.dev/) |  |
 | Call of Duty: Black Ops Zombies | Unavailable (HTTP 451) | [📦 MisaDev4/bo1-zombies-decompiled](https://github.com/MisaDev4/bo1-zombies-decompiled) |
 | ⭐ Call of Duty: Black Ops Zombies (2) | [▶ vel.gg](https://vel.gg/bsz) | [📦 AllanLotta/bo1-zombies-coop](https://github.com/AllanLotta/bo1-zombies-coop) |
-| Call of Duty: Modern Warfare 2 | [▶ ovz-game-production.up.railway.app](https://ovz-game-production.up.railway.app) |  |
+| Call of Duty: Modern Warfare 2 | Offline (DMCA takedown) |  |
 | Call of Mini: Dino Hunter (Revival) | [▶ comdh.krig.games](https://comdh.krig.games/) |  |
 | Candy Crisis |  | [📦 midzer/CandyCrisis](https://github.com/midzer/CandyCrisis) |
 | Capuchin |  | [📦 aukak/Capuchin](https://github.com/aukak/Capuchin) |
@@ -252,6 +254,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Chip's Challenge (chipdx) |  | [📦 CasualX/chipdx](https://github.com/CasualX/chipdx) |
 | ⭐ Christmas Massacre | [▶ gn-math.dev](https://gn-math.dev/?id=734) | [📦 web-ports/christmas-massacre](https://github.com/web-ports/christmas-massacre) |
 | ⭐ Chromium B.S.U. | [▶ midzer.de](https://midzer.de/wasm/chromium-bsu/) | [📦 midzer/chromium-bsu](https://github.com/midzer/chromium-bsu) |
+| Chronicles of the Early Tang (J2ME, Godot port) | [▶ xianliflc.github.io](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html) |  |
 | Circus Linux! |  | [📦 ICTylor/circuslinux](https://github.com/ICTylor/circuslinux) |
 | ⭐ Civilization II: Multiplayer Gold Edition (OpenCiv2) | [▶ openciv2.github.io](https://openciv2.github.io/openciv2/) | [📦 openciv2/openciv2](https://github.com/openciv2/openciv2) |
 | ⭐ Class of '09 | [▶ gn-math.github.io](https://gn-math.github.io/web-port/class-of-09/) | [📦 genizy/web-port/tree/main/class-of-09](https://github.com/genizy/web-port/tree/main/class-of-09) |
@@ -652,7 +655,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Hollow Knight (dezm0n web port) | [▶ dezm0n.itch.io](https://dezm0n.itch.io/hollow-knight-web-port) |  |
 | ⭐ Hollow Knight: Silksong | [▶ gn-math.dev](https://gn-math.dev/?id=771) | [📦 web-ports/hollow-knight-silksong](https://github.com/web-ports/hollow-knight-silksong) |
 | Hollow Knight: Silksong (2) |  | [📦 webporting/Hollow-Knight-Silksong](https://github.com/webporting/Hollow-Knight-Silksong) |
-| ⭐ Hollow Knight: Silksong (30nnguyen web port) | [▶ d1qh2ou2210k6v.cloudfront.net](https://d1qh2ou2210k6v.cloudfront.net/) | [📦 30nnguyen/silksong-webport](https://github.com/30nnguyen/silksong-webport) |
+| ⭐ Hollow Knight: Silksong (30nnguyen, WebGPU/WebGL 2) | [▶ d1qh2ou2210k6v.cloudfront.net](https://d1qh2ou2210k6v.cloudfront.net/) | [📦 30nnguyen/silksong-webport](https://github.com/30nnguyen/silksong-webport) |
 | ⭐ Homeworld | [▶ gardens-of-kadesh.gitlab.io](https://gardens-of-kadesh.gitlab.io/gardens-of-kadesh/) | [📦 GardensOfKadesh/Homeworld](https://github.com/GardensOfKadesh/Homeworld) |
 | ⭐ Hopmon 2.0 (Browser Edition) | [▶ shishirn21.github.io](https://shishirn21.github.io/hopmon-web/) | [📦 ShishirN21/hopmon-web](https://github.com/ShishirN21/hopmon-web) |
 | Horse Magnifier |  | [📦 AlexBoops/horse-magnifier-port](https://github.com/AlexBoops/horse-magnifier-port) |
@@ -838,7 +841,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Melty Blood Re-Act Final Tuned (Web port) |  | [📦 waifwu/meltyreact](https://github.com/waifwu/meltyreact) |
 | Meowdoku! |  | [📦 c00lkiddtech/md-](https://github.com/c00lkiddtech/md-) |
 | The Message From Deep Space |  | [📦 dashiellbenton/ports/tree/main/tmfds](https://github.com/dashiellbenton/ports/tree/main/tmfds) |
-| Metal Gear Solid (Shadow Moses Web) |  | [📦 vjravenlight/shadow-moses-web](https://github.com/vjravenlight/shadow-moses-web) |
+| Metal Gear Solid (Shadow Moses Web) | Demo offline (DNS) | [📦 vjravenlight/shadow-moses-web](https://github.com/vjravenlight/shadow-moses-web) |
 | Metal Gear Solid: Integral (mgs1port, pre-alpha) |  | [📦 Otacon-spec/mgs1port](https://github.com/Otacon-spec/mgs1port) |
 | Meteor 60 Seconds |  | [📦 ThatWirdGuy/Meteor-60-Seconds-Web](https://github.com/ThatWirdGuy/Meteor-60-Seconds-Web) |
 | ⭐ Micro Machines (1994, requires DOS files) | [▶ www.decompile.tools](https://www.decompile.tools/re-micro-machines/) | [📦 VorticonCmdr/re-micro-machines](https://github.com/VorticonCmdr/re-micro-machines) |
@@ -900,7 +903,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="n"></a>
 
-## N <sub>· 42</sub>
+## N <sub>· 43</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -927,6 +930,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Need for Speed: Underground 2 | [▶ nfsu2.xyz](https://nfsu2.xyz/) |  |
 | Need for Speed: Underground 2 (nfsunderground2.site) | [▶ nfsunderground2.site](https://nfsunderground2.site/) |  |
 | ⭐ Needy Streamer Overload | [▶ gn-math.dev](https://gn-math.dev/?id=708) | [📦 web-ports/needy-streamer-overload](https://github.com/web-ports/needy-streamer-overload) |
+| Netherworld Chronicle: The Witch's Tale (J2ME, Godot port) | [▶ xianliflc.github.io](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html) |  |
 | NetQuake.io | [▶ netquake.io](https://www.netquake.io/) |  |
 | ⭐ Neverball | [▶ play.neverball.org](https://play.neverball.org/) | [📦 Neverball/neverball](https://github.com/Neverball/neverball) |
 | New Super Mario Bros. Wii |  | [📦 teaserlua/nsmbw-web-port](https://github.com/teaserlua/nsmbw-web-port) |
