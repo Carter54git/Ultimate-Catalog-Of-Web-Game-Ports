@@ -6,28 +6,31 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1272-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-747-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-930-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-413-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--29-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1289-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-761-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-945-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-425-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--30-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 29, 2026** · **+14 games**
+> **December 30, 2026** · **+17 games**
 
-- **Schedule I** · [Play](https://thirstygithub.github.io/schedule-1-web/) · [Source](https://github.com/thirstygithub/schedule-1-web)
-- **Content Warning** · [Play](https://thirstygithub.github.io/content-warning-web/) · [Source](https://github.com/thirstygithub/content-warning-web)
-- **Penumbra: Overture (WebAssembly/WebGL)** · [Play](https://weaponsmg1.github.io/po-web/) · [Source](https://github.com/weaponsmg1/po-web)
-- **Space Rangers HD: A War Apart (galaxy and text quests)** · [Play](https://alter-space.biz.ua/space-rangers/) · [Source](https://github.com/Sany18/kosmichni-rendzhery-web)
-- **Robinson Crusoe: Shipwrecked (J2ME)** · [Play](https://vawee06.github.io/robinson-crusoe-shipwrecked-web/) · [Source](https://github.com/vawee06/robinson-crusoe-shipwrecked-web)
-- **Micro Machines (1994, requires DOS files)** · [Play](https://www.decompile.tools/re-micro-machines/) · [Source](https://github.com/VorticonCmdr/re-micro-machines)
-- **Donald Duck: Goin' Quackers (GameCube emulation, requires disc image)** · [Play](https://iordbeerus.github.io/Disney-s-Donald-Duck-Goin-Quackers-Webport/) · [Source](https://github.com/IordBeerus/Disney-s-Donald-Duck-Goin-Quackers-Webport)
-- **Casualties: Unknown** · [Play](https://iordbeerus.github.io/casualties-unknown-webport/) · [Source](https://github.com/IordBeerus/casualties-unknown-webport)
-- **Piffle** · [Play](https://iordbeerus.github.io/Piffle-Webport/) · [Source](https://github.com/IordBeerus/Piffle-Webport)
-- **Closing Shift, The** · [Play](https://iordbeerus.github.io/The-Closing-Shift-Webport/) · [Source](https://github.com/IordBeerus/The-Closing-Shift-Webport)
-- **Kirubiru (Korean web port)** · [Play](https://legerdo.github.io/kirubiru_kor/) · [Source](https://github.com/Legerdo/kirubiru_kor)
-- **Slingshot (pkahly)** · [Play](https://pkahly.github.io/slingshot-web/) · [Source](https://github.com/pkahly/slingshot-web)
-- **Chronicles of the Early Tang (J2ME, Godot port)** · [Play](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html)
-- **Netherworld Chronicle: The Witch's Tale (J2ME, Godot port)** · [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html)
+- **Grand Theft Auto: San Andreas (SchoolBros)** · [Play](https://schoolbros.uk/games/gta-san-andreas/)
+- **Need for Speed: Most Wanted (2005, SchoolBros)** · [Play](https://schoolbros.uk/games/nfs-most-wanted/)
+- **Max Payne 2 (MaxPayne2.net)** · [Play](https://maxpayne2.net) · [Source](https://github.com/developwithAhsan/Max-Payne-2-Web-Port)
+- **Melty Blood Act Cadenza Ver.B** · [Play](https://cadenza.arcueid.date/) · [Source](https://github.com/waifwu/ActCadenza)
+- **Theocracy (requires game files)** · [Play](https://theocracy.tihonove.dev/) · [Source](https://github.com/tihonove/theocracy)
+- **Sardoinky** · [Play](https://CoreScripts.github.io/SardoinkyWeb/) · [Source](https://github.com/CoreScripts/SardoinkyWeb)
+- **Speedy Pups** · [Play](https://spotco.github.io/SpeedyPupsWeb/) · [Source](https://github.com/spotco/SpeedyPupsWeb)
+- **Monday Night Monsters** · [Play](https://spotco.github.io/MNMMobileWeb/) · [Source](https://github.com/spotco/MNMMobileWeb)
+- **Cyberpunk Window Cleaner** · [Play](https://spotco.github.io/CyberpunkWindowCleanerWeb/) · [Source](https://github.com/spotco/CyberpunkWindowCleanerWeb)
+- **Moe Moe Rush** · [Play](https://spotco.github.io/MoeMoeRushWeb/) · [Source](https://github.com/spotco/MoeMoeRushWeb)
+- **Pinball Hero (LD31)** · [Play](https://spotco.github.io/PinballHeroWeb/) · [Source](https://github.com/spotco/PinballHeroWeb)
+- **Little Hero (LD30)** · [Play](https://spotco.github.io/LittleHeroWeb/) · [Source](https://github.com/spotco/LittleHeroWeb)
+- **Pingouin Shooter (LD29)** · [Play](https://spotco.github.io/PingouinShooterWeb/) · [Source](https://github.com/spotco/PingouinShooterWeb)
+- **Astroneer (local WebGPU build, requires Windows game files)** · [Source](https://github.com/Kasisondr/astroneer-webport)
+- **Human Fall Flat** · [Play](https://down1oads.github.io/HumanFallFlat-WebPort/) · [Source](https://github.com/Down1oads/HumanFallFlat-WebPort)
+- **One Piece: Pirate Warriors 3 (experimental local build, requires Vita files)** · [Source](https://github.com/Kasisondr/one-piece-pw3-webport)
+- **TrackMania Nations Forever (local runtime, requires game files)** · [Source](https://github.com/rstreefland/tmnf-wasm)
 
 ## How to read this list
 
@@ -65,7 +68,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 49</sub>
+## A <sub>· 50</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -110,6 +113,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Assetto Corsa (rustyAC) | [▶ rustyac.com](https://rustyac.com/play/app/) | [📦 thesupersupersigma/rustyAC](https://github.com/thesupersupersigma/rustyAC) |
 | ⭐ Astral Siege | [▶ cel23010997.github.io](https://cel23010997.github.io/astral-siege/) | [📦 Cel23010997/astral-siege](https://github.com/Cel23010997/astral-siege) |
 | AstroMenace |  | [📦 midzer/astromenace](https://github.com/midzer/astromenace) |
+| Astroneer (local WebGPU build, requires Windows game files) |  | [📦 Kasisondr/astroneer-webport](https://github.com/Kasisondr/astroneer-webport) |
 | ⭐ AstroRock (Rust/WebAssembly port) | [▶ larsbrubaker.github.io](https://larsbrubaker.github.io/AstroRock/) | [📦 larsbrubaker/AstroRock](https://github.com/larsbrubaker/AstroRock) |
 | Asylum |  | [📦 GMH-Code/Asylum](https://github.com/GMH-Code/Asylum) |
 | ⭐ Atlantis: The Lost Tales | [▶ ripleyxlr8.github.io](https://ripleyxlr8.github.io/atlantis-native/) | [📦 ripleyXLR8/atlantis-native](https://github.com/ripleyXLR8/atlantis-native) |
@@ -212,7 +216,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 98</sub>
+## C <sub>· 99</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -314,6 +318,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Cut the Rope DX | [▶ yell0wsuit.github.io](https://yell0wsuit.github.io/cuttherope-dx/) |  |
 | Cuyo |  | [📦 midzer/cuyo](https://github.com/midzer/cuyo) |
 | Cyberpunk 2077 | [▶ cyberpunk2077.lol](https://cyberpunk2077.lol/) |  |
+| ⭐ Cyberpunk Window Cleaner | [▶ spotco.github.io](https://spotco.github.io/CyberpunkWindowCleanerWeb/) | [📦 spotco/CyberpunkWindowCleanerWeb](https://github.com/spotco/CyberpunkWindowCleanerWeb) |
 
 <p align="right"><a href="#jump-to">↑ back to top</a></p>
 
@@ -539,7 +544,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 62</sub>
+## G <sub>· 63</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -583,6 +588,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Grand Theft Auto IV (gta4-web) |  | [📦 itzzace/gta4-web](https://github.com/itzzace/gta4-web) |
 | Grand Theft Auto IV (reGRANDIV-v2) |  | [📦 shadany7824/reGRANDIV-v2](https://github.com/shadany7824/reGRANDIV-v2) |
 | ⭐ Grand Theft Auto: Chinatown Wars (PPSSPP Web) | [▶ gta-chinatown-wars.pages.dev](https://gta-chinatown-wars.pages.dev/) | [📦 root-hunter/ppsspp-web](https://github.com/root-hunter/ppsspp-web) |
+| Grand Theft Auto: San Andreas (SchoolBros) | [▶ schoolbros.uk](https://schoolbros.uk/games/gta-san-andreas/) |  |
 | Grand Theft Auto: Vice City (quenq) | [▶ vc.quenq.com](https://vc.quenq.com/) |  |
 | ⭐ Grand Theft Auto: Vice City (revc.wasm.ltd) | [▶ revc.wasm.ltd](https://revc.wasm.ltd/) | [📦 origami-ltd/wasm-revc](https://github.com/origami-ltd/wasm-revc) |
 | ⭐ Granny | [▶ gn-math.dev](https://gn-math.dev/?id=90) | [📦 web-ports/granny](https://github.com/web-ports/granny) |
@@ -610,7 +616,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 56</sub>
+## H <sub>· 57</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -668,6 +674,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Hoyle Casino (1999, Moreno.Hoyle4) |  | [📦 MorenoLand/Moreno.Hoyle4](https://github.com/MorenoLand/Moreno.Hoyle4) |
 | Hugo (hugo_js) |  | [📦 cyxx/hugo_js](https://github.com/cyxx/hugo_js) |
 | ⭐ Human Expenditure Program | [▶ gn-math.github.io](https://gn-math.github.io/web-port/human-expenditure-program/) | [📦 genizy/web-port/tree/main/human-expenditure-program](https://github.com/genizy/web-port/tree/main/human-expenditure-program) |
+| ⭐ Human Fall Flat | [▶ down1oads.github.io](https://down1oads.github.io/HumanFallFlat-WebPort/) | [📦 Down1oads/HumanFallFlat-WebPort](https://github.com/Down1oads/HumanFallFlat-WebPort) |
 | Hurrican |  | [📦 midzer/hurrican](https://github.com/midzer/hurrican) |
 | HYDROGEN |  | [📦 BestSpark687090/bestspark-web-ports/tree/main/hydrogen](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/hydrogen) |
 
@@ -759,7 +766,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 40</sub>
+## L <sub>· 41</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -794,6 +801,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Lionheart (lionheart-web) |  | [📦 ray77/lionheart-web](https://github.com/ray77/lionheart-web) |
 | Liquidator 3D | [▶ rgc.zone](https://rgc.zone/ports/8778-liquidator/run.html) |  |
 | Little Big Adventure 2 |  | [📦 LBALab/lba2remake](https://github.com/LBALab/lba2remake) |
+| ⭐ Little Hero (LD30) | [▶ spotco.github.io](https://spotco.github.io/LittleHeroWeb/) | [📦 spotco/LittleHeroWeb](https://github.com/spotco/LittleHeroWeb) |
 | ⭐ Lizards (Emscripten port) | [▶ ictylor.github.io](https://ictylor.github.io/lizards/lizardshi.html) | [📦 ICTylor/lizards](https://github.com/ICTylor/lizards) |
 | ⭐ Lobotomy Corporation | [▶ wasm.rip](https://wasm.rip/files/lob-corp/index.html) | [📦 Reeyuki/lobcorp](https://github.com/Reeyuki/lobcorp) |
 | ⭐ Look Outside | [▶ gn-math.dev](https://gn-math.dev/?id=649) | [📦 web-ports/look-outside](https://github.com/web-ports/look-outside) |
@@ -808,7 +816,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 86</sub>
+## M <sub>· 90</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -835,9 +843,11 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Master of Orion |  | [📦 midzer/1oom](https://github.com/midzer/1oom) |
 | The Math Is Leaking |  | [📦 reeyuki/themathisleaking](https://github.com/reeyuki/themathisleaking) |
 | Max Payne 2 (Max Payne 2 Web) |  | [📦 tanmayhutt/max-payne-2-web](https://github.com/tanmayhutt/max-payne-2-web) |
+| ⭐ Max Payne 2 (MaxPayne2.net) | [▶ maxpayne2.net](https://maxpayne2.net) | [📦 developwithAhsan/Max-Payne-2-Web-Port](https://github.com/developwithAhsan/Max-Payne-2-Web-Port) |
 | ⭐ MechCommander 2 (mc2-rust) | [▶ justinbukoski.github.io](https://justinbukoski.github.io/mc2-rust/) | [📦 justinbukoski/mc2-rust](https://github.com/justinbukoski/mc2-rust) |
 | Medabots AX | [▶ medabots-ax.meme.ar](https://medabots-ax.meme.ar/) |  |
 | Mega Mario |  | [📦 midzer/megamario](https://github.com/midzer/megamario) |
+| ⭐ Melty Blood Act Cadenza Ver.B | [▶ cadenza.arcueid.date](https://cadenza.arcueid.date/) | [📦 waifwu/ActCadenza](https://github.com/waifwu/ActCadenza) |
 | Melty Blood Re-Act Final Tuned (Web port) |  | [📦 waifwu/meltyreact](https://github.com/waifwu/meltyreact) |
 | Meowdoku! |  | [📦 c00lkiddtech/md-](https://github.com/c00lkiddtech/md-) |
 | The Message From Deep Space |  | [📦 dashiellbenton/ports/tree/main/tmfds](https://github.com/dashiellbenton/ports/tree/main/tmfds) |
@@ -878,6 +888,8 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ MiSide (2) | [▶ wasm.rip](https://wasm.rip/files/miside/miside.html) | [📦 woahhcrackers/MiSideWeb](https://github.com/woahhcrackers/MiSideWeb) |
 | ⭐ Mobile Suit Gundam: Federation vs. Zeon DX (re-gvs-fvzdx) | [▶ sennett-lau.github.io](https://sennett-lau.github.io/re-gvs-fvzdx/) | [📦 sennett-lau/re-gvs-fvzdx](https://github.com/sennett-lau/re-gvs-fvzdx) |
 | Mobile Suit Gundam: Gundam vs. Zeta Gundam (re-gvs-gvzg) |  | [📦 sennett-lau/re-gvs-gvzg](https://github.com/sennett-lau/re-gvs-gvzg) |
+| ⭐ Moe Moe Rush | [▶ spotco.github.io](https://spotco.github.io/MoeMoeRushWeb/) | [📦 spotco/MoeMoeRushWeb](https://github.com/spotco/MoeMoeRushWeb) |
+| ⭐ Monday Night Monsters | [▶ spotco.github.io](https://spotco.github.io/MNMMobileWeb/) | [📦 spotco/MNMMobileWeb](https://github.com/spotco/MNMMobileWeb) |
 | Monster Hunter Freedom Unite | [▶ mhfu.online](https://mhfu.online/) |  |
 | Moon (Black Ops Zombies, vel.gg) | [▶ vel.gg](https://vel.gg/bo1z/moon) |  |
 | Moon (Zombies) | [▶ moon-zombies.pages.dev](http://moon-zombies.pages.dev) |  |
@@ -903,7 +915,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="n"></a>
 
-## N <sub>· 43</sub>
+## N <sub>· 44</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -922,6 +934,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Need for Speed: Most Wanted (2005) (dezm0n web port) | [▶ dezm0n.itch.io](https://dezm0n.itch.io/nfs-most-wanted-web-port) |  |
 | Need for Speed: Most Wanted (2005) (NFSMW Online web) | [▶ web.nfsmwo.com](https://web.nfsmwo.com/) |  |
 | Need for Speed: Most Wanted (2005) (NFSMW Online) | [▶ nfsmwonline.com](https://nfsmwonline.com) |  |
+| Need for Speed: Most Wanted (2005, SchoolBros) | [▶ schoolbros.uk](https://schoolbros.uk/games/nfs-most-wanted/) |  |
 | Need for Speed: Most Wanted (Most Wanted Revived) | [▶ nfsmw-web.xyz](https://nfsmw-web.xyz/) |  |
 | ⭐ Need for Speed: Most Wanted (nfsmw-webport) | [▶ iker3329.github.io](https://iker3329.github.io/nfsmw-webport/) | [📦 Iker3329/nfsmw-webport](https://github.com/Iker3329/nfsmw-webport) |
 | ⭐ Need for Speed: Porsche Unleashed (NFS5 Reforged) | [▶ nfs5-reforged.duckdns.org](https://nfs5-reforged.duckdns.org/) | [📦 12dm1/nfs5-web](https://github.com/12dm1/nfs5-web) |
@@ -955,7 +968,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 20</sub>
+## O <sub>· 21</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -965,6 +978,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | OMORI (openomori) |  | [📦 dazacode/openomori](https://github.com/dazacode/openomori) |
 | One Must Fall 2097 Remastered |  | [📦 Jared-woodruff/OMF-2097-Remastered](https://github.com/Jared-woodruff/OMF-2097-Remastered) |
 | One Night At Kim Jong Un's |  | [📦 usheje883-maker/One-Night-At-Kim-Jong-Un-s-Webport](https://github.com/usheje883-maker/One-Night-At-Kim-Jong-Un-s-Webport) |
+| One Piece: Pirate Warriors 3 (experimental local build, requires Vita files) |  | [📦 Kasisondr/one-piece-pw3-webport](https://github.com/Kasisondr/one-piece-pw3-webport) |
 | One Potion Please! |  | [📦 ajtabjs/onepotionplease](https://github.com/ajtabjs/onepotionplease) |
 | ⭐ Oneshot (Legacy) | [▶ gn-math.dev](https://gn-math.dev/?id=622) | [📦 67-Factory/oneshotthing](https://github.com/67-Factory/oneshotthing) |
 | ⭐ Oneshot: World Machine Edition | [▶ wasm.rip](https://wasm.rip/files/oneshot-wme/index.html) | [📦 MercuryWorkshop/webshot](https://github.com/MercuryWorkshop/webshot) |
@@ -984,7 +998,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="p"></a>
 
-## P <sub>· 78</sub>
+## P <sub>· 80</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1014,6 +1028,8 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Phineas and Ferb in the Transport-inators of Doooom | [▶ stelight.games](https://stelight.games/play/webports/stellite.games/stellite/doom/index.html) |  |
 | ⭐ Piffle | [▶ iordbeerus.github.io](https://iordbeerus.github.io/Piffle-Webport/) | [📦 IordBeerus/Piffle-Webport](https://github.com/IordBeerus/Piffle-Webport) |
 | Pikmin | [▶ truffled.lol](https://truffled.lol/games/pikmin/index.html) |  |
+| ⭐ Pinball Hero (LD31) | [▶ spotco.github.io](https://spotco.github.io/PinballHeroWeb/) | [📦 spotco/PinballHeroWeb](https://github.com/spotco/PinballHeroWeb) |
+| ⭐ Pingouin Shooter (LD29) | [▶ spotco.github.io](https://spotco.github.io/PingouinShooterWeb/) | [📦 spotco/PingouinShooterWeb](https://github.com/spotco/PingouinShooterWeb) |
 | ⭐ Pizza Tower | [▶ gn-math.github.io](https://gn-math.github.io/web-port/pizza-tower/) | [📦 genizy/web-port/tree/main/pizza-tower](https://github.com/genizy/web-port/tree/main/pizza-tower) |
 | Pizza Tower 1.1.0 |  | [📦 burnedpopcorn/Pizza-Tower-1.1.0-Web-Port](https://github.com/burnedpopcorn/Pizza-Tower-1.1.0-Web-Port) |
 | Pizza Tower: Scoutdigo | [▶ gn-math.dev](https://gn-math.dev/?id=628) |  |
@@ -1154,7 +1170,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 183</sub>
+## S <sub>· 185</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1165,6 +1181,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Samogonki (Moonshine Racers) |  | [📦 KD-lab-Open-Source/Samogonki](https://github.com/KD-lab-Open-Source/Samogonki) |
 | Samokatogeddon (Carmageddon II mod) | [▶ rgc.zone](https://rgc.zone/ports/carma2/index.html) |  |
 | San Francisco Rush 2049 (Recomp) |  | [📦 n64hub/rush-2049-recomp](https://github.com/n64hub/rush-2049-recomp) |
+| ⭐ Sardoinky | [▶ CoreScripts.github.io](https://CoreScripts.github.io/SardoinkyWeb/) | [📦 CoreScripts/SardoinkyWeb](https://github.com/CoreScripts/SardoinkyWeb) |
 | Saturday Night Slam Masters (ssm-online) |  | [📦 GinoDaza/ssm-online](https://github.com/GinoDaza/ssm-online) |
 | Scampton The Great | [▶ gn-math.dev](https://gn-math.dev/?id=802) |  |
 | ⭐ Schedule I | [▶ thirstygithub.github.io](https://thirstygithub.github.io/schedule-1-web/) | [📦 thirstygithub/schedule-1-web](https://github.com/thirstygithub/schedule-1-web) |
@@ -1273,6 +1290,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ The Specialists (Half-Life mod, specialists-browser) | [▶ bulletballet.dev](https://bulletballet.dev/) | [📦 klampatech/specialists-browser](https://github.com/klampatech/specialists-browser) |
 | ⭐ Speed Stars | [▶ gn-math.github.io](https://gn-math.github.io/web-port/speed-stars/) | [📦 genizy/web-port/tree/main/speed-stars](https://github.com/genizy/web-port/tree/main/speed-stars) |
 | ⭐ Speedy Blupi / Speedy Eggbert 2 / Planet Blupi | [▶ speedyblupi.com](https://speedyblupi.com/) | [📦 openeggbert/speedyblupi.com](https://github.com/openeggbert/speedyblupi.com) |
+| ⭐ Speedy Pups | [▶ spotco.github.io](https://spotco.github.io/SpeedyPupsWeb/) | [📦 spotco/SpeedyPupsWeb](https://github.com/spotco/SpeedyPupsWeb) |
 | Spelunky Classic HD | [▶ yancharkin.itch.io](https://yancharkin.itch.io/spelunky-classic-hd) |  |
 | Spider-Man 2 | [▶ spiderman2.online](https://spiderman2.online/) |  |
 | ⭐ Splatoon 2 (Splattershot, requires game files) | [▶ splattershot.gurtt.net](https://splattershot.gurtt.net) | [📦 woahhcrackers/Splattershot-Web](https://github.com/woahhcrackers/Splattershot-Web) |
@@ -1346,7 +1364,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 50</sub>
+## T <sub>· 52</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1361,6 +1379,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Tennis Game | [▶ kyleschichl0x16.github.io](https://kyleschichl0x16.github.io/tennis-online/) | [📦 KyleSchichl0x16/tennis-online](https://github.com/KyleSchichl0x16/tennis-online) |
 | Terraria (3) | [▶ playterraria.lol](https://playterraria.lol/) |  |
 | ⭐ Tetris Max (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/tetris-max-web-port/) | [📦 Yqnn/tetris-max-web-port](https://github.com/Yqnn/tetris-max-web-port) |
+| ⭐ Theocracy (requires game files) | [▶ theocracy.tihonove.dev](https://theocracy.tihonove.dev/) | [📦 tihonove/theocracy](https://github.com/tihonove/theocracy) |
 | Tony Hawk's Pro Skater (thps1-web-port) |  | [📦 nascarfan03/thps1-web-port](https://github.com/nascarfan03/thps1-web-port) |
 | Tony Hawk's Pro Skater 3 | [▶ tonyhawkpro3.online](https://tonyhawkpro3.online/) |  |
 | Tony Hawk's Underground 2 | [▶ tonyhawksunderground2.online](https://tonyhawksunderground2.online/) |  |
@@ -1369,6 +1388,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Touhou 6: The Embodiment of Scarlet Devil (th06-wasm) | [▶ th06-wasm.pages.dev](https://th06-wasm.pages.dev/) | [📦 frizzy-cmd/th06-wasm](https://github.com/frizzy-cmd/th06-wasm) |
 | ⭐ Touhou 7: Perfect Cherry Blossom (th07-wasm) | [▶ th07-wasm.pages.dev](https://th07-wasm.pages.dev/) | [📦 frizzy-cmd/th07-wasm](https://github.com/frizzy-cmd/th07-wasm) |
 | ⭐ Touhou 8: Imperishable Night (th08-rs, requires game files) | [▶ kauri-off.github.io](https://kauri-off.github.io/th08-rs/) | [📦 kauri-off/th08-rs](https://github.com/kauri-off/th08-rs) |
+| TrackMania Nations Forever (local runtime, requires game files) |  | [📦 rstreefland/tmnf-wasm](https://github.com/rstreefland/tmnf-wasm) |
 | Turok 2: Seeds of Evil (turok-2-recomp) |  | [📦 n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) |
 | Turok 3: Shadow of Oblivion (turok-3-recomp) |  | [📦 n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) |
 | Turok: Dinosaur Hunter (turok-recomp) |  | [📦 n64hub/turok-recomp](https://github.com/n64hub/turok-recomp) |
