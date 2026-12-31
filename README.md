@@ -6,31 +6,24 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1289-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-761-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-945-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-425-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--30-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1299-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-766-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-955-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-430-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--31-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **December 30, 2026** · **+17 games**
+> **December 31, 2026** · **+10 games**
 
-- **Grand Theft Auto: San Andreas (SchoolBros)** · [Play](https://schoolbros.uk/games/gta-san-andreas/)
-- **Need for Speed: Most Wanted (2005, SchoolBros)** · [Play](https://schoolbros.uk/games/nfs-most-wanted/)
-- **Max Payne 2 (MaxPayne2.net)** · [Play](https://maxpayne2.net) · [Source](https://github.com/developwithAhsan/Max-Payne-2-Web-Port)
-- **Melty Blood Act Cadenza Ver.B** · [Play](https://cadenza.arcueid.date/) · [Source](https://github.com/waifwu/ActCadenza)
-- **Theocracy (requires game files)** · [Play](https://theocracy.tihonove.dev/) · [Source](https://github.com/tihonove/theocracy)
-- **Sardoinky** · [Play](https://CoreScripts.github.io/SardoinkyWeb/) · [Source](https://github.com/CoreScripts/SardoinkyWeb)
-- **Speedy Pups** · [Play](https://spotco.github.io/SpeedyPupsWeb/) · [Source](https://github.com/spotco/SpeedyPupsWeb)
-- **Monday Night Monsters** · [Play](https://spotco.github.io/MNMMobileWeb/) · [Source](https://github.com/spotco/MNMMobileWeb)
-- **Cyberpunk Window Cleaner** · [Play](https://spotco.github.io/CyberpunkWindowCleanerWeb/) · [Source](https://github.com/spotco/CyberpunkWindowCleanerWeb)
-- **Moe Moe Rush** · [Play](https://spotco.github.io/MoeMoeRushWeb/) · [Source](https://github.com/spotco/MoeMoeRushWeb)
-- **Pinball Hero (LD31)** · [Play](https://spotco.github.io/PinballHeroWeb/) · [Source](https://github.com/spotco/PinballHeroWeb)
-- **Little Hero (LD30)** · [Play](https://spotco.github.io/LittleHeroWeb/) · [Source](https://github.com/spotco/LittleHeroWeb)
-- **Pingouin Shooter (LD29)** · [Play](https://spotco.github.io/PingouinShooterWeb/) · [Source](https://github.com/spotco/PingouinShooterWeb)
-- **Astroneer (local WebGPU build, requires Windows game files)** · [Source](https://github.com/Kasisondr/astroneer-webport)
-- **Human Fall Flat** · [Play](https://down1oads.github.io/HumanFallFlat-WebPort/) · [Source](https://github.com/Down1oads/HumanFallFlat-WebPort)
-- **One Piece: Pirate Warriors 3 (experimental local build, requires Vita files)** · [Source](https://github.com/Kasisondr/one-piece-pw3-webport)
-- **TrackMania Nations Forever (local runtime, requires game files)** · [Source](https://github.com/rstreefland/tmnf-wasm)
+- **Hexic HD** · [Play](https://interloper-mym.github.io/Hexic-hd-web/) · [Source](https://github.com/interloper-mym/Hexic-hd-web)
+- **Katamari Re-Amore** · [Play](https://heyjonanderson.github.io/KatamariReAmore/) · [Source](https://github.com/heyjonanderson/KatamariReAmore)
+- **LSD: Dream Emulator (requires disc image)** · [Play](https://aeen123ai.github.io/lsd-dream-emulator-web/) · [Source](https://github.com/AeEn123AI/lsd-dream-emulator-web)
+- **Roblox 2007 (requires own place file)** · [Play](https://raul488.github.io/roblox2007web/) · [Source](https://github.com/raul488/roblox2007web)
+- **OpenTaiko (WebAssembly)** · [Source](https://github.com/suusuooooojp/opentaiko-06015-yuberz-wasm)
+- **Final Fantasy VI HD-2D (WebGPU, requires SNES ROM)** · [Source](https://github.com/methatswhoyou/ff6hd-wasm)
+- **The Elder Scrolls IV: Oblivion (WebAssembly, requires game files)** · [Source](https://github.com/MapleRecompile/ReOblivion)
+- **ClayHack (NetHack 5.0.1 WebAssembly)** · [Source](https://github.com/ammelto/clayhack)
+- **Juice Galaxy (requires Linux game files)** · [Source](https://github.com/degloved-net/juice-galaxy-web)
+- **Portarium classic PC games gallery** · [Play](https://portarium.github.io/) · [Source](https://github.com/portarium/portarium.github.io)
 
 ## How to read this list
 
@@ -216,7 +209,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 99</sub>
+## C <sub>· 100</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -267,6 +260,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Claude of Duty: Vibe Slops II | [▶ froydinger.github.io](https://froydinger.github.io/claude-of-duty/) | [📦 froydinger/claude-of-duty](https://github.com/froydinger/claude-of-duty) |
 | Claude of Duty: Vibe Slops II (GoofyAhhBro69420 mirror) | [▶ goofyahhbro69420.github.io](https://goofyahhbro69420.github.io/Black-Ops-2/) |  |
 | Claw |  | [📦 midzer/OpenClaw](https://github.com/midzer/OpenClaw) |
+| ClayHack (NetHack 5.0.1 WebAssembly) |  | [📦 ammelto/clayhack](https://github.com/ammelto/clayhack) |
 | Click to Ten |  | [📦 BestSpark687090/bestspark-web-ports/tree/main/click-to-ten](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/click-to-ten) |
 | ⭐ Closing Shift, The | [▶ iordbeerus.github.io](https://iordbeerus.github.io/The-Closing-Shift-Webport/) | [📦 IordBeerus/The-Closing-Shift-Webport](https://github.com/IordBeerus/The-Closing-Shift-Webport) |
 | ⭐ Clover Pit | [▶ gn-math.dev](https://gn-math.dev/?id=716) | [📦 web-ports/clover-pit](https://github.com/web-ports/clover-pit) |
@@ -456,7 +450,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 79</sub>
+## F <sub>· 80</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -488,6 +482,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | FIFA Street | [▶ fifastreet.online](https://fifastreet.online/) |  |
 | FIFA Street 2 | [▶ fifastreet2.fun](https://fifastreet2.fun/) |  |
 | ⭐ Fih | [▶ gn-math.dev](https://gn-math.dev/?id=797) | [📦 InsayneBoko/fih-port/tree/main/port](https://github.com/InsayneBoko/fih-port/tree/main/port) |
+| Final Fantasy VI HD-2D (WebGPU, requires SNES ROM) |  | [📦 methatswhoyou/ff6hd-wasm](https://github.com/methatswhoyou/ff6hd-wasm) |
 | ⭐ Fireworks! (Andkon HTML5 port) | [▶ andkon.dev](https://andkon.dev/fireworks-html5/) | [📦 andkondev/fireworks-html5](https://github.com/andkondev/fireworks-html5) |
 | ⭐ FISH | [▶ gn-math.dev](https://gn-math.dev/?id=761) | [📦 web-ports/fish](https://github.com/web-ports/fish) |
 | ⭐ Fish Fillets (Fish Fillets 4ever) | [▶ fishfillets.net](https://fishfillets.net/) | [📦 ff4e/ff4e.github.io](https://github.com/ff4e/ff4e.github.io) |
@@ -616,7 +611,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 57</sub>
+## H <sub>· 58</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -654,6 +649,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Heroes of Might and Magic IV (HoMM4Recomp) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/HoMM4Recomp/) | [📦 GameRecomp/HoMM4Recomp](https://github.com/GameRecomp/HoMM4Recomp) |
 | Hexen II | [▶ dos.zone](https://dos.zone/hexen-2-fteqw/) |  |
 | Hexen II (Hexenwail) | [▶ hexenwail.github.io](https://hexenwail.github.io/hexenwail/) |  |
+| ⭐ Hexic HD | [▶ interloper-mym.github.io](https://interloper-mym.github.io/Hexic-hd-web/) | [📦 interloper-mym/Hexic-hd-web](https://github.com/interloper-mym/Hexic-hd-web) |
 | ⭐ High School Hook Ups | [▶ epictalescoder.github.io](https://epictalescoder.github.io/high-school-hook-ups-web/) | [📦 EpicTalesCoder/high-school-hook-ups-web](https://github.com/EpicTalesCoder/high-school-hook-ups-web) |
 | Hill Climb Racing |  | [📦 NotRexed/HillClimbRacingPort](https://github.com/NotRexed/HillClimbRacingPort) |
 | ⭐ Hollow Knight | [▶ gn-math.dev](https://gn-math.dev/?id=468) | [📦 aukak/hollow-knight](https://github.com/aukak/hollow-knight) |
@@ -706,7 +702,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="j"></a>
 
-## J <sub>· 13</sub>
+## J <sub>· 14</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -719,6 +715,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | JENNY |  | [📦 MRVAPORWAVE25/JennyGameFiles](https://github.com/MRVAPORWAVE25/JennyGameFiles) |
 | ⭐ Jewelbox (Macintosh) | [▶ yqnn.github.io](https://yqnn.github.io/jewelbox-web-port/) | [📦 Yqnn/jewelbox-web-port](https://github.com/Yqnn/jewelbox-web-port) |
 | JS-DOS |  | [📦 js-dos](https://github.com/js-dos/) |
+| Juice Galaxy (requires Linux game files) |  | [📦 degloved-net/juice-galaxy-web](https://github.com/degloved-net/juice-galaxy-web) |
 | Jumbo Mario | [▶ gn-math.dev](https://gn-math.dev/?id=712) |  |
 | Jump 'n Bump |  | [📦 midzer/jumpnbump](https://github.com/midzer/jumpnbump) |
 | ⭐ Just Shapes & Beats | [▶ gn-math.dev](https://gn-math.dev/?id=826) | [📦 web-ports/jsab](https://github.com/web-ports/jsab) |
@@ -728,7 +725,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="k"></a>
 
-## K <sub>· 29</sub>
+## K <sub>· 30</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -737,6 +734,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Karlson | [▶ gn-math.github.io](https://gn-math.github.io/web-port/karlson/) | [📦 genizy/web-port/tree/main/karlson](https://github.com/genizy/web-port/tree/main/karlson) |
 | Karlson (2) |  | [📦 thecheetoman/KarlsonWebPort](https://github.com/thecheetoman/KarlsonWebPort) |
 | Karlson 2D | [▶ truffled.lol](https://truffled.lol/games/karlson2d/truffledkarlson2d/index.html) |  |
+| ⭐ Katamari Re-Amore | [▶ heyjonanderson.github.io](https://heyjonanderson.github.io/KatamariReAmore/) | [📦 heyjonanderson/KatamariReAmore](https://github.com/heyjonanderson/KatamariReAmore) |
 | Keep Talking and Nobody Explodes |  | [📦 squidward5/ktane-webport](https://github.com/squidward5/ktane-webport) |
 | Kerbal Space Program |  | [📦 woahhcrackers/KSPWeb](https://github.com/woahhcrackers/KSPWeb) |
 | Kill the Ice Age Baby Adventure 2 |  | [📦 SomeRandomFella/kill-ice-age-baby-adventure-2-](https://github.com/SomeRandomFella/kill-ice-age-baby-adventure-2-) |
@@ -766,7 +764,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="l"></a>
 
-## L <sub>· 41</sub>
+## L <sub>· 42</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -807,6 +805,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Look Outside | [▶ gn-math.dev](https://gn-math.dev/?id=649) | [📦 web-ports/look-outside](https://github.com/web-ports/look-outside) |
 | ⭐ Lords of the Realm II | [▶ 1lk.github.io](https://1lk.github.io/Lords2web/) | [📦 1lk/Lords2web](https://github.com/1lk/Lords2web) |
 | ⭐ The Lost Kingdom's Destiny II (Odin/WebAssembly port) | [▶ playdeezgames.github.io](https://playdeezgames.github.io/the-lost-kingdoms-destiny-ii/) | [📦 playdeezgames/the-lost-kingdoms-destiny-ii](https://github.com/playdeezgames/the-lost-kingdoms-destiny-ii) |
+| ⭐ LSD: Dream Emulator (requires disc image) | [▶ aeen123ai.github.io](https://aeen123ai.github.io/lsd-dream-emulator-web/) | [📦 AeEn123AI/lsd-dream-emulator-web](https://github.com/AeEn123AI/lsd-dream-emulator-web) |
 | ⭐ Luanti (Minetest) | [▶ wasmga.me](https://wasmga.me/games/luanti) | [📦 wasmga-me/luanti-wasm](https://github.com/wasmga-me/luanti-wasm) |
 | ⭐ Lugaru | [▶ loganwalkerdev.github.io](https://loganwalkerdev.github.io/lugaru-web/) | [📦 loganwalkerdev/lugaru-web](https://github.com/loganwalkerdev/lugaru-web) |
 | Luigi's Picture Poker | [▶ marcy4000.itch.io](https://marcy4000.itch.io/luigis-picture-poker) |  |
@@ -968,10 +967,11 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 21</sub>
+## O <sub>· 23</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
+| The Elder Scrolls IV: Oblivion (WebAssembly, requires game files) |  | [📦 MapleRecompile/ReOblivion](https://github.com/MapleRecompile/ReOblivion) |
 | ⭐ Ogre Battle 64: Person of Lordly Caliber (experimental web build) | [▶ lfarroco.github.io](https://lfarroco.github.io/ogre-battle-64-recomp/) | [📦 lfarroco/ogre-battle-64-recomp](https://github.com/lfarroco/ogre-battle-64-recomp) |
 | OLD CheesedUP |  | [📦 burnedpopcorn/OLD-CheesedUP-Web-Port](https://github.com/burnedpopcorn/OLD-CheesedUP-Web-Port) |
 | ⭐ OMORI | [▶ gn-math.github.io](https://gn-math.github.io/web-port/omori-fixed/) | [📦 genizy/web-port/tree/main/omori-fixed](https://github.com/genizy/web-port/tree/main/omori-fixed) |
@@ -987,6 +987,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Open Sonic | [▶ clarkeadg.github.io](https://clarkeadg.github.io/opensonic-js/) |  |
 | ⭐ OPEN WORLD (Game Boy web port) | [▶ open-world.win](https://open-world.win/) | [📦 bradflaugher/open-world-web](https://github.com/bradflaugher/open-world-web) |
 | OpenFodder |  | [📦 OpenFodder/openfodder](https://github.com/OpenFodder/openfodder) |
+| OpenTaiko (WebAssembly) |  | [📦 suusuooooojp/opentaiko-06015-yuberz-wasm](https://github.com/suusuooooojp/opentaiko-06015-yuberz-wasm) |
 | ⭐ OpenTTD | [▶ openttdonline.com](https://openttdonline.com/play/) | [📦 OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) |
 | OpenTTD (OpenTTD Online) |  | [📦 swords02/openttd-online](https://github.com/swords02/openttd-online) |
 | OpenTyrian |  | [📦 midzer/opentyrian](https://github.com/midzer/opentyrian) |
@@ -998,7 +999,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="p"></a>
 
-## P <sub>· 80</sub>
+## P <sub>· 81</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1054,6 +1055,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Pokémon Yellow (pokemon-yellow-typescript) |  | [📦 gididaf/pokemon-yellow-typescript](https://github.com/gididaf/pokemon-yellow-typescript) |
 | ⭐ Portal | [▶ yikes.pw](https://yikes.pw/portal/) | [📦 weliveinhell/source-engine](https://github.com/weliveinhell/source-engine) |
 | Portal |  | [📦 AlexBoops/portal-1-port](https://github.com/AlexBoops/portal-1-port) |
+| ⭐ Portarium classic PC games gallery | [▶ portarium.github.io](https://portarium.github.io/) | [📦 portarium/portarium.github.io](https://github.com/portarium/portarium.github.io) |
 | POSTAL |  | [📦 leahanderson1/POSTAL-WASM](https://github.com/leahanderson1/POSTAL-WASM) |
 | POSTAL 2 (KahnStation) | [▶ kahn.lol](https://kahn.lol/gopostal) |  |
 | Potion Craft: Alchemist Simulator |  | [📦 GrassPorts/Potion-Craft-Alchemy-Simulator](https://github.com/GrassPorts/Potion-Craft-Alchemy-Simulator) |
@@ -1112,7 +1114,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="r"></a>
 
-## R <sub>· 49</sub>
+## R <sub>· 50</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1152,6 +1154,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Road Rash (Three.js) | [▶ roadrash.pages.dev](https://roadrash.pages.dev/) |  |
 | ⭐ Robinson Crusoe: Shipwrecked (J2ME) | [▶ vawee06.github.io](https://vawee06.github.io/robinson-crusoe-shipwrecked-web/) | [📦 vawee06/robinson-crusoe-shipwrecked-web](https://github.com/vawee06/robinson-crusoe-shipwrecked-web) |
 | Roblox (experimental WebGPU client 0.574, local build) |  | [📦 q8j-dev/roblox-prebyfron-web](https://github.com/q8j-dev/roblox-prebyfron-web) |
+| ⭐ Roblox 2007 (requires own place file) | [▶ raul488.github.io](https://raul488.github.io/roblox2007web/) | [📦 raul488/roblox2007web](https://github.com/raul488/roblox2007web) |
 | Rockbot |  | [📦 midzer/rockbot](https://github.com/midzer/rockbot) |
 | Rocks'n'Diamonds | [▶ artsoft.org](https://www.artsoft.org/rocksndiamonds/) |  |
 | RollerCoaster Tycoon 2 (OpenRCT2) | [▶ rgc.zone](https://rgc.zone/ports/openrct2/index.html) |  |
