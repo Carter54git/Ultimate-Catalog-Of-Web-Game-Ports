@@ -6,20 +6,14 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1308-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-775-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-964-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-439-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2027--01--01-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1302-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-769-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-958-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-433-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2027--01--01-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **January 1, 2027** · **+10 games**
+> **January 1, 2027** · **+4 games**
 
-- **Arcanum (Portarium, requires game files)** · [Play](https://portarium.github.io/arcanum-web/) · [Source](https://github.com/portarium/arcanum-web)
-- **Fallout (Portarium, requires game files)** · [Play](https://portarium.github.io/fallout1-web/) · [Source](https://github.com/portarium/fallout1-web)
-- **Fallout 2 (Portarium, requires game files)** · [Play](https://portarium.github.io/fallout2-web/) · [Source](https://github.com/portarium/fallout2-web)
-- **Heroes of Might and Magic III (Portarium, requires game files)** · [Play](https://portarium.github.io/heroes3-web/) · [Source](https://github.com/portarium/heroes3-web)
-- **Master of Orion (Portarium, requires game files)** · [Play](https://portarium.github.io/1oom-web/) · [Source](https://github.com/portarium/1oom-web)
-- **Space Rangers HD: A War Apart (Portarium, requires game files)** · [Play](https://portarium.github.io/space-rangers-web/) · [Source](https://github.com/portarium/space-rangers-web)
 - **Nijntje en de school** · [Play](https://games.nostalgiarealm.com/nijntjeendeschool/) · [Source](https://github.com/NostalgiaRealm/Nijntje-en-de-School)
 - **Nijntje in zomer en winter** · [Play](https://games.nostalgiarealm.com/nijntjezomerwinter/) · [Source](https://github.com/NostalgiaRealm/Nijntje-in-Zomer-en-Winter)
 - **Tweenies: Ready to Play** · [Play](https://games.nostalgiarealm.com/tweenies/) · [Source](https://github.com/NostalgiaRealm/Tweenies-Ready-to-Play)
@@ -61,7 +55,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 51</sub>
+## A <sub>· 50</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -97,7 +91,6 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Apotheon |  | [📦 degloved-net/Apotheon](https://github.com/degloved-net/Apotheon) |
 | Apotris |  | [📦 akouzoukos/apotris](https://gitea.com/akouzoukos/apotris) |
 | Arcade games (arcade-js) |  | [📦 qarl/arcade-js](https://github.com/qarl/arcade-js) |
-| ⭐ Arcanum (Portarium, requires game files) | [▶ portarium.github.io](https://portarium.github.io/arcanum-web/) | [📦 portarium/arcanum-web](https://github.com/portarium/arcanum-web) |
 | Arco |  | [📦 degloved-net/arco](https://github.com/degloved-net/arco) |
 | ⭐ Armagetron Advanced (armagetronad-web) | [▶ escapedcat.github.io](https://escapedcat.github.io/armagetronad-web/) | [📦 escapedcat/armagetronad-web](https://github.com/escapedcat/armagetronad-web) |
 | Arthur's Nightmare | [▶ gn-math.dev](https://gn-math.dev/?id=645) |  |
@@ -451,7 +444,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="f"></a>
 
-## F <sub>· 82</sub>
+## F <sub>· 80</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -460,10 +453,8 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ FableFlight | [▶ sejuo-kajio.github.io](https://sejuo-kajio.github.io/FableFlight-Web/) | [📦 sejuo-kajio/FableFlight-Web](https://github.com/sejuo-kajio/FableFlight-Web) |
 | Fade To Black |  | [📦 midzer/f2bgl](https://github.com/midzer/f2bgl) |
 | ⭐ Fallout | [▶ gn-math.dev](https://gn-math.dev/?id=585) | [📦 midzer/fallout1-ce](https://github.com/midzer/fallout1-ce) |
-| ⭐ Fallout (Portarium, requires game files) | [▶ portarium.github.io](https://portarium.github.io/fallout1-web/) | [📦 portarium/fallout1-web](https://github.com/portarium/fallout1-web) |
 | Fallout 2 |  | [📦 roginvs/fallout2-ce](https://github.com/roginvs/fallout2-ce) |
 | ⭐ Fallout 2 (F2 Touch, requires game files) | [▶ play.f2touch.com](https://play.f2touch.com/) | [📦 imbaner/fallout2-ce-mobile](https://github.com/imbaner/fallout2-ce-mobile) |
-| ⭐ Fallout 2 (Portarium, requires game files) | [▶ portarium.github.io](https://portarium.github.io/fallout2-web/) | [📦 portarium/fallout2-web](https://github.com/portarium/fallout2-web) |
 | Fallout: Nevada / Sonora | [▶ fallout-nevada.ru](https://fallout-nevada.ru/#/en) |  |
 | ⭐ Fallout: New Vegas (fnv-web-recomp) | [▶ falloutnewvegasweb.com](https://falloutnewvegasweb.com/) | [📦 SgtMetz/fnv-web-recomp](https://github.com/SgtMetz/fnv-web-recomp) |
 | Faster Than Light: Demo | [▶ rgc.zone](https://rgc.zone/ports/ftldemo/index.html) |  |
@@ -614,7 +605,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 59</sub>
+## H <sub>· 58</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -649,7 +640,6 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Heroes of Might and Magic II | [▶ midzer.de](https://midzer.de/wasm/heroes2/) | [📦 midzer/fheroes2](https://github.com/midzer/fheroes2) |
 | Heroes of Might and Magic II (fheroes2, rgc.zone) | [▶ rgc.zone](https://rgc.zone/ports/fheroes2weblast/index.html) |  |
 | ⭐ Heroes of Might and Magic III (AlterSpace, VCMI) | [▶ alter-space.biz.ua](https://alter-space.biz.ua/homm-3/) | [📦 Sany18/homm3-web](https://github.com/Sany18/homm3-web) |
-| ⭐ Heroes of Might and Magic III (Portarium, requires game files) | [▶ portarium.github.io](https://portarium.github.io/heroes3-web/) | [📦 portarium/heroes3-web](https://github.com/portarium/heroes3-web) |
 | ⭐ Heroes of Might and Magic IV (HoMM4Recomp) | [▶ gamerecomp.github.io](https://gamerecomp.github.io/HoMM4Recomp/) | [📦 GameRecomp/HoMM4Recomp](https://github.com/GameRecomp/HoMM4Recomp) |
 | Hexen II | [▶ dos.zone](https://dos.zone/hexen-2-fteqw/) |  |
 | Hexen II (Hexenwail) | [▶ hexenwail.github.io](https://hexenwail.github.io/hexenwail/) |  |
@@ -820,7 +810,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="m"></a>
 
-## M <sub>· 91</sub>
+## M <sub>· 90</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -845,7 +835,6 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Marvel vs. Capcom 2 | [▶ marvelvscapcom2.online](https://marvelvscapcom2.online/) |  |
 | Master of Defence | [▶ nomadic-ua.itch.io](https://nomadic-ua.itch.io/master-of-defence) |  |
 | Master of Orion |  | [📦 midzer/1oom](https://github.com/midzer/1oom) |
-| ⭐ Master of Orion (Portarium, requires game files) | [▶ portarium.github.io](https://portarium.github.io/1oom-web/) | [📦 portarium/1oom-web](https://github.com/portarium/1oom-web) |
 | The Math Is Leaking |  | [📦 reeyuki/themathisleaking](https://github.com/reeyuki/themathisleaking) |
 | Max Payne 2 (Max Payne 2 Web) |  | [📦 tanmayhutt/max-payne-2-web](https://github.com/tanmayhutt/max-payne-2-web) |
 | ⭐ Max Payne 2 (MaxPayne2.net) | [▶ maxpayne2.net](https://maxpayne2.net) | [📦 developwithAhsan/Max-Payne-2-Web-Port](https://github.com/developwithAhsan/Max-Payne-2-Web-Port) |
@@ -1180,7 +1169,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="s"></a>
 
-## S <sub>· 186</sub>
+## S <sub>· 185</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1293,7 +1282,6 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Space Cadet |  | [📦 k4zmu2a/SpaceCadetPinball](https://github.com/k4zmu2a/SpaceCadetPinball) |
 | Space Game for x64 (Canvas port) |  | [📦 OtherShindo957/spacegamex64-web-port](https://github.com/OtherShindo957/spacegamex64-web-port) |
 | ⭐ Space Rangers HD: A War Apart (galaxy and text quests) | [▶ alter-space.biz.ua](https://alter-space.biz.ua/space-rangers/) | [📦 Sany18/kosmichni-rendzhery-web](https://github.com/Sany18/kosmichni-rendzhery-web) |
-| ⭐ Space Rangers HD: A War Apart (Portarium, requires game files) | [▶ portarium.github.io](https://portarium.github.io/space-rangers-web/) | [📦 portarium/space-rangers-web](https://github.com/portarium/space-rangers-web) |
 | Space Rangers: Quests | [▶ spacerangers.gitlab.io](https://spacerangers.gitlab.io/) |  |
 | ⭐ Space Station 13 (ss13.live) | [▶ ss13.live](https://ss13.live) | [📦 Greytide-inc/ss13.live](https://github.com/Greytide-inc/ss13.live) |
 | ⭐ Space Trader (Space Peddlers of SPLORR!!) | [▶ playdeezgames.github.io](https://playdeezgames.github.io/space-peddlers-of-splorr/) | [📦 playdeezgames/space-peddlers-of-splorr](https://github.com/playdeezgames/space-peddlers-of-splorr) |
@@ -1599,7 +1587,6 @@ their licenses and terms of use are defined by the respective repository authors
 
 ## Special thanks for great work
 
-- [Portarium](https://portarium.github.io/) · [Gallery source](https://github.com/portarium/portarium.github.io)
 - [breadbb/genizy](https://github.com/genizy)
 - [98Corbins](https://98.c0rbin.fun/)
 - [bog/aukak](https://github.com/aukak)
