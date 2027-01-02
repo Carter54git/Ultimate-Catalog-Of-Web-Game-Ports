@@ -6,18 +6,24 @@
 
 **Games you can play right in the browser — WebAssembly, WebGL, Emscripten, Unity, Godot, Flash/Ruffle and pure JavaScript ports.**
 
-![games](https://img.shields.io/badge/games-1302-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-769-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-958-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-433-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2027--01--01-555?style=for-the-badge)
+![games](https://img.shields.io/badge/games-1312-8A2BE2?style=for-the-badge) ![playable demos](https://img.shields.io/badge/playable%20demos-778-2ea44f?style=for-the-badge) ![with source](https://img.shields.io/badge/with%20source-966-1f6feb?style=for-the-badge) ![demo + source](https://img.shields.io/badge/demo%20+%20source-440-f59e0b?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2027--01--02-555?style=for-the-badge)
 
 </div>
 
 ## Latest additions
 
-> **January 1, 2027** · **+4 games**
+> **January 2, 2027** · **+10 games**
 
-- **Nijntje en de school** · [Play](https://games.nostalgiarealm.com/nijntjeendeschool/) · [Source](https://github.com/NostalgiaRealm/Nijntje-en-de-School)
-- **Nijntje in zomer en winter** · [Play](https://games.nostalgiarealm.com/nijntjezomerwinter/) · [Source](https://github.com/NostalgiaRealm/Nijntje-in-Zomer-en-Winter)
-- **Tweenies: Ready to Play** · [Play](https://games.nostalgiarealm.com/tweenies/) · [Source](https://github.com/NostalgiaRealm/Tweenies-Ready-to-Play)
-- **I Wanna Lockpick (offline HTML, requires Windows game executable)** · [Source](https://github.com/Xnogsis/IWannaLockpickWebPort)
+- **Gothic 1 & 2 and The Chronicles of Myrtana: Archolos (GothicDroid, Archolos beta)** · [Play](https://gothicplay.fun/)
+- **Counter-Strike 1.6 (Counter-Strike.UK)** · [Play](https://counter-strike.uk/)
+- **Age of Empires: The Rise of Rome (requires ISO or game files)** · [Play](https://www.playaoe.com/) · [Source](https://github.com/justinl1996/aoe-ror-crossplatform)
+- **Tremulous (multiplayer, Tremulous Online)** · [Play](https://www.tremulous.online/) · [Source](https://github.com/justinl1996/tremulous)
+- **Hot Dog Stand: The Works (requires v1.1 CD image or files)** · [Play](https://twoncreations.github.io/hotdog-stand-recomp/) · [Source](https://github.com/TwonCreations/hotdog-stand-recomp)
+- **NS-SHAFT (local multiplayer)** · [Play](https://wangrunji0408.github.io/NS-SHAFT/) · [Source](https://github.com/wangrunji0408/NS-SHAFT)
+- **Oh My Git!** · [Play](https://oh-my-git-web.23p.workers.dev/) · [Source](https://github.com/bilalbox/oh-my-git-web)
+- **Pathogenic (Godot web port)** · [Play](https://mightyhammerheadtree.github.io/pathogenic/) · [Source](https://github.com/mightyhammerheadtree/pathogenic)
+- **Badland 2 (CoreScripts)** · [Play](https://corescripts.github.io/Badland2Wasm/) · [Source](https://github.com/CoreScripts/Badland2Wasm)
+- **Quake II (Q2PRO-X, local server, requires game files)** · [Source](https://github.com/q2trek/Q2PRO-X-Web)
 
 ## How to read this list
 
@@ -55,7 +61,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="a"></a>
 
-## A <sub>· 50</sub>
+## A <sub>· 51</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -63,6 +69,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | A2 Racer IV: De Politie slaat terug |  | [📦 NostalgiaRealm/A2-Racer-4](https://github.com/NostalgiaRealm/A2-Racer-4) |
 | Abuse |  | [📦 midzer/abuse](https://github.com/midzer/abuse) |
 | The Ace of Penguins (ace-online) |  | [📦 wooky/ace-online](https://github.com/wooky/ace-online) |
+| ⭐ Age of Empires: The Rise of Rome (requires ISO or game files) | [▶ www.playaoe.com](https://www.playaoe.com/) | [📦 justinl1996/aoe-ror-crossplatform](https://github.com/justinl1996/aoe-ror-crossplatform) |
 | Ages of Conflict | [▶ wasm.rip](https://wasm.rip/files/aoc/index.html) |  |
 | Albion |  | [📦 IS4Code/Albion](https://github.com/IS4Code/Albion) |
 | ⭐ Alex Builds His Farm (Playmobil) | [▶ games.nostalgiarealm.com](https://games.nostalgiarealm.com/playmobil_alex/) | [📦 NostalgiaRealm/Alex-Builds-His-Farm](https://github.com/NostalgiaRealm/Alex-Builds-His-Farm) |
@@ -114,13 +121,14 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="b"></a>
 
-## B <sub>· 80</sub>
+## B <sub>· 81</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | Backyard Baseball '97 |  | [📦 degloved-net/backyard-baseball-97](https://github.com/degloved-net/backyard-baseball-97) |
 | Bad Parenting 1 | [▶ gn-math.dev](https://gn-math.dev/?id=166) |  |
 | Bad Piggies | [▶ gn-math.dev](https://gn-math.dev/?id=752) |  |
+| ⭐ Badland 2 (CoreScripts) | [▶ corescripts.github.io](https://corescripts.github.io/Badland2Wasm/) | [📦 CoreScripts/Badland2Wasm](https://github.com/CoreScripts/Badland2Wasm) |
 | Balatro |  | [📦 W0W53R/web-balatro](https://github.com/W0W53R/web-balatro) |
 | Baldi Balds The Universe |  | [📦 reeyuki/baldiBaldsTheUniverse](https://github.com/reeyuki/baldiBaldsTheUniverse) |
 | ⭐ Baldi's Basics Birthday Bash | [▶ wasm.rip](https://wasm.rip/files/birthdaybash/index.html) | [📦 woahhcrackers/BirthdayBashWeb](https://github.com/woahhcrackers/BirthdayBashWeb) |
@@ -203,7 +211,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="c"></a>
 
-## C <sub>· 100</sub>
+## C <sub>· 101</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -276,6 +284,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Counter Strike 1.6 (2) | [▶ csjs.live](https://csjs.live) |  |
 | Counter Strike 2019 | [▶ webstrike.me](https://webstrike.me) |  |
 | Counter-Strike (GStrike) | [▶ wasm.rip](https://wasm.rip/files/gstrike/index.html) |  |
+| Counter-Strike 1.6 (Counter-Strike.UK) | [▶ counter-strike.uk](https://counter-strike.uk/) |  |
 | ⭐ Counter-Strike 2 (cs2go, Three.js) | [▶ cs2go.3kh0.net](https://cs2go.3kh0.net) | [📦 3kh0/cs2go](https://github.com/3kh0/cs2go) |
 | Counter-Strike: Source Bunnyhop | [▶ bunnyhop.lol](https://bunnyhop.lol) |  |
 | Counter-Strike: Source Surf | [▶ surfd.net](http://surfd.net) |  |
@@ -533,7 +542,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="g"></a>
 
-## G <sub>· 63</sub>
+## G <sub>· 64</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -568,6 +577,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Gorilla Tag (2) |  | [📦 aukak/gorrila-tag](https://github.com/aukak/gorrila-tag) |
 | Gorilla Tag (Monke Business browser adaptation) |  | [📦 GF0RC3Xx/monke-business](https://github.com/GF0RC3Xx/monke-business) |
 | Gorky 17 (Горький 17) | [▶ rgc.zone](https://rgc.zone/ports/gorkyweb/index.html) |  |
+| Gothic 1 & 2 and The Chronicles of Myrtana: Archolos (GothicDroid, Archolos beta) | [▶ gothicplay.fun](https://gothicplay.fun/) |  |
 | Gran Turismo 2 | [▶ ydubr-gt2.surge.sh](https://ydubr-gt2.surge.sh/) |  |
 | Gran Turismo 2 (gt-2-pc) |  | [📦 dubrovskiy-yevhen-stakelogic/gt-2-pc](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) |
 | Gran Turismo 4 | [▶ granturismo4.online](https://granturismo4.online/) |  |
@@ -605,7 +615,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="h"></a>
 
-## H <sub>· 58</sub>
+## H <sub>· 59</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -656,6 +666,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Hopmon 2.0 (Browser Edition) | [▶ shishirn21.github.io](https://shishirn21.github.io/hopmon-web/) | [📦 ShishirN21/hopmon-web](https://github.com/ShishirN21/hopmon-web) |
 | Horse Magnifier |  | [📦 AlexBoops/horse-magnifier-port](https://github.com/AlexBoops/horse-magnifier-port) |
 | Horsey Game |  | [📦 woahhcrackers/HorseyGameWeb](https://github.com/woahhcrackers/HorseyGameWeb) |
+| ⭐ Hot Dog Stand: The Works (requires v1.1 CD image or files) | [▶ twoncreations.github.io](https://twoncreations.github.io/hotdog-stand-recomp/) | [📦 TwonCreations/hotdog-stand-recomp](https://github.com/TwonCreations/hotdog-stand-recomp) |
 | ⭐ Hot Shots Tennis (OpenTennis) | [▶ opentennis.dev](https://opentennis.dev/) | [📦 FIZL0/opentennis](https://github.com/FIZL0/opentennis) |
 | ⭐ Hotline Miami | [▶ gn-math.github.io](https://gn-math.github.io/web-port/hotline-miami/) | [📦 genizy/web-port/tree/main/hotline-miami](https://github.com/genizy/web-port/tree/main/hotline-miami) |
 | The House of the Dead (PC 1998, recomp web) |  | [📦 un4ckn0wl3z/house-of-the-dead-recomp-web](https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web) |
@@ -909,7 +920,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="n"></a>
 
-## N <sub>· 46</sub>
+## N <sub>· 47</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -957,6 +968,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Nothing |  | [📦 gays-studio/nothing-wasm-web](https://github.com/gays-studio/nothing-wasm-web) |
 | Nothing (2) |  | [📦 googoogoob/NothingWebPort](https://github.com/googoogoob/NothingWebPort) |
 | Nothing (3) |  | [📦 BestSpark687090/bestspark-web-ports/tree/main/actual-nothing](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/actual-nothing) |
+| ⭐ NS-SHAFT (local multiplayer) | [▶ wangrunji0408.github.io](https://wangrunji0408.github.io/NS-SHAFT/) | [📦 wangrunji0408/NS-SHAFT](https://github.com/wangrunji0408/NS-SHAFT) |
 | ⭐ Nubby's Number Factory | [▶ gn-math.dev](https://gn-math.dev/?id=517) | [📦 genizy/biologyexams/tree/main/nubbys-number-factory](https://github.com/genizy/biologyexams/tree/main/nubbys-number-factory) |
 | Numpty Physics |  | [📦 midzer/numptyphysics](https://github.com/midzer/numptyphysics) |
 
@@ -964,12 +976,13 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="o"></a>
 
-## O <sub>· 23</sub>
+## O <sub>· 24</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
 | Oblivion, The Elder Scrolls IV (experimental local WebGPU build, requires English PC 1.0.228 files) |  | [📦 MapleRecompile/ReOblivion](https://github.com/MapleRecompile/ReOblivion) |
 | ⭐ Ogre Battle 64: Person of Lordly Caliber (experimental web build) | [▶ lfarroco.github.io](https://lfarroco.github.io/ogre-battle-64-recomp/) | [📦 lfarroco/ogre-battle-64-recomp](https://github.com/lfarroco/ogre-battle-64-recomp) |
+| ⭐ Oh My Git! | [▶ oh-my-git-web.23p.workers.dev](https://oh-my-git-web.23p.workers.dev/) | [📦 bilalbox/oh-my-git-web](https://github.com/bilalbox/oh-my-git-web) |
 | OLD CheesedUP |  | [📦 burnedpopcorn/OLD-CheesedUP-Web-Port](https://github.com/burnedpopcorn/OLD-CheesedUP-Web-Port) |
 | ⭐ OMORI | [▶ gn-math.github.io](https://gn-math.github.io/web-port/omori-fixed/) | [📦 genizy/web-port/tree/main/omori-fixed](https://github.com/genizy/web-port/tree/main/omori-fixed) |
 | OMORI (openomori) |  | [📦 dazacode/openomori](https://github.com/dazacode/openomori) |
@@ -996,7 +1009,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="p"></a>
 
-## P <sub>· 80</sub>
+## P <sub>· 81</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1005,6 +1018,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Pang (pang-web) |  | [📦 ray77/pang-web](https://github.com/ray77/pang-web) |
 | Paper Mario (n64hub recomp) |  | [📦 n64hub/paper-mario-recomp](https://github.com/n64hub/paper-mario-recomp) |
 | ⭐ Passage | [▶ judooochp.github.io](https://judooochp.github.io/Passage/) | [📦 judooochp/Passage](https://github.com/judooochp/Passage) |
+| ⭐ Pathogenic (Godot web port) | [▶ mightyhammerheadtree.github.io](https://mightyhammerheadtree.github.io/pathogenic/) | [📦 mightyhammerheadtree/pathogenic](https://github.com/mightyhammerheadtree/pathogenic) |
 | Patrician III: Rise of the Hanse (requires GOG game files) | [▶ pat3.online](https://pat3.online/) |  |
 | Patrick’s Parabox |  | [📦 puffrs/patrickparaboxweb](https://github.com/puffrs/patrickparaboxweb) |
 | ⭐ PEAK (VERY wip) | [▶ wasm.rip](https://wasm.rip/files/peak/PEAK.html) | [📦 wasmdotrip/Peak-Port](https://github.com/wasmdotrip/Peak-Port) |
@@ -1085,7 +1099,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="q"></a>
 
-## Q <sub>· 16</sub>
+## Q <sub>· 17</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1095,6 +1109,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | Quake 3 |  | [📦 lrusso/Quake3](https://github.com/lrusso/Quake3) |
 | Quake II | [▶ rgc.zone](https://rgc.zone/ports/Q2web/index.html) |  |
 | Quake II (q2.pieter.com) | [▶ q2.pieter.com](http://q2.pieter.com) |  |
+| Quake II (Q2PRO-X, local server, requires game files) |  | [📦 q2trek/Q2PRO-X-Web](https://github.com/q2trek/Q2PRO-X-Web) |
 | Quake II (Quake WASM2) | [▶ qwasm2.m-h.org.uk](https://qwasm2.m-h.org.uk/) |  |
 | Quake II (qwasm2-rs; alpha) |  | [📦 athola/qwasm2-rs](https://github.com/athola/qwasm2-rs) |
 | Quake III Arena | [▶ gn-math.dev](https://gn-math.dev/?id=263) |  |
@@ -1363,7 +1378,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 
 <a id="t"></a>
 
-## T <sub>· 53</sub>
+## T <sub>· 54</sub>
 
 | Game | Play | Source |
 | --- | --- | --- |
@@ -1388,6 +1403,7 @@ Many ports need your own game files (they ask you to upload the original data). 
 | ⭐ Touhou 7: Perfect Cherry Blossom (th07-wasm) | [▶ th07-wasm.pages.dev](https://th07-wasm.pages.dev/) | [📦 frizzy-cmd/th07-wasm](https://github.com/frizzy-cmd/th07-wasm) |
 | ⭐ Touhou 8: Imperishable Night (th08-rs, requires game files) | [▶ kauri-off.github.io](https://kauri-off.github.io/th08-rs/) | [📦 kauri-off/th08-rs](https://github.com/kauri-off/th08-rs) |
 | TrackMania Nations Forever (local runtime, requires game files) |  | [📦 rstreefland/tmnf-wasm](https://github.com/rstreefland/tmnf-wasm) |
+| ⭐ Tremulous (multiplayer, Tremulous Online) | [▶ www.tremulous.online](https://www.tremulous.online/) | [📦 justinl1996/tremulous](https://github.com/justinl1996/tremulous) |
 | Turok 2: Seeds of Evil (turok-2-recomp) |  | [📦 n64hub/turok-2-recomp](https://github.com/n64hub/turok-2-recomp) |
 | Turok 3: Shadow of Oblivion (turok-3-recomp) |  | [📦 n64hub/turok-3-recomp](https://github.com/n64hub/turok-3-recomp) |
 | Turok: Dinosaur Hunter (turok-recomp) |  | [📦 n64hub/turok-recomp](https://github.com/n64hub/turok-recomp) |
